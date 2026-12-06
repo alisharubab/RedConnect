@@ -1,0 +1,216 @@
+"""Message catalogue (FRD section 8). Short, sentence case, no emoji, no exclamation marks.
+
+English, Roman Urdu and Urdu script. The Urdu script text needs a native-speaker proofread before the demo.
+"""
+
+from __future__ import annotations
+
+from typing import Literal
+
+Lang = Literal["en", "roman_ur", "ur"]
+
+C: dict[str, dict[str, str]] = {
+    "understood": {
+        "en": "I understood: {units} bag(s) of {group} at {hospital}, needed {when}. {reason}. If a donor accepts, your number is shared with them. Is this right?",
+        "roman_ur": "Maine samjha: {hospital} mein {units} bag {group}, {when}. {reason}. Agar koi donor haan karega to uske sath aap ka number share hoga. Sahi hai?",
+        "ur": "میں نے یہ سمجھا ہے: {hospital} میں {units} بیگ {group}، {when}۔ {reason}۔ اگر کوئی ڈونر ہاں کہے گا تو آپ کا نمبر اس کے ساتھ شیئر ہوگا۔ کیا یہ درست ہے؟",
+    },
+    "btn_confirm": {"en": "Looks right, send", "roman_ur": "Sahi hai, bhejein", "ur": "ٹھیک ہے، بھیجیں"},
+    "btn_fix": {"en": "Fix something", "roman_ur": "Kuch theek karein", "ur": "کچھ درست کریں"},
+    "fix_prompt": {
+        "en": "Send the corrected message in one line, for example: PIMS, O+, 2 bags, tomorrow morning.",
+        "roman_ur": "Theek kiya hua paigham ek line mein bhejein, masalan: PIMS, O+, 2 bag, kal subah.",
+        "ur": "درست کیا ہوا پیغام ایک سطر میں بھیجیں، مثلاً: PIMS, O+, 2 بیگ، کل صبح۔",
+    },
+    "ambiguous_hospital": {
+        "en": "Which hospital do you mean: {options}? Reply with the name.",
+        "roman_ur": "Aap kis hospital ki baat kar rahe hain: {options}? Naam likh kar bhejein.",
+        "ur": "آپ کس ہسپتال کی بات کر رہے ہیں: {options}؟ نام لکھ کر بھیجیں۔",
+    },
+    "request_open": {
+        "en": "Request {code} is open. We are asking donors near {hospital}. Track it: {url}",
+        "roman_ur": "Request {code} khul gayi hai. Hum {hospital} ke qareeb donors se pooch rahe hain. Dekhein: {url}",
+        "ur": "درخواست {code} کھل گئی ہے۔ ہم {hospital} کے قریب ڈونرز سے پوچھ رہے ہیں۔ دیکھیں: {url}",
+    },
+    "held_review": {
+        "en": "Request {code} is waiting for a coordinator to check it before donors are asked. Blood cannot be bought or sold on Red Connect.",
+        "roman_ur": "Request {code} ko pehle coordinator dekhega, phir donors se poocha jayega. Red Connect par khoon ki khareed o farokht nahi hoti.",
+        "ur": "درخواست {code} کو پہلے کوآرڈینیٹر دیکھے گا، پھر ڈونرز سے پوچھا جائے گا۔ ریڈ کنیکٹ پر خون کی خرید و فروخت نہیں ہوتی۔",
+    },
+    "wave": {
+        "en": "We asked {n} donors within {km} km.",
+        "roman_ur": "Humne {km} km ke andar {n} donors se poocha hai.",
+        "ur": "ہم نے {km} کلومیٹر کے اندر {n} ڈونرز سے پوچھا ہے۔",
+    },
+    "donor_confirmed": {
+        "en": "{name} has confirmed and is about {eta} minutes away. Call: {phone}. After the donation, tap Donated.",
+        "roman_ur": "{name} ne haan kar di hai, taqreeban {eta} minute mein pohanch jayenge. Number: {phone}. Donation ke baad Donated dabayein.",
+        "ur": "{name} نے ہاں کہہ دی ہے، تقریباً {eta} منٹ میں پہنچ جائیں گے۔ نمبر: {phone}۔ عطیے کے بعد Donated دبائیں۔",
+    },
+    "btn_donated": {"en": "Donated", "roman_ur": "Donate kar diya", "ur": "عطیہ دے دیا"},
+    "btn_noshow": {"en": "Did not come", "roman_ur": "Nahi aaye", "ur": "نہیں آئے"},
+    "covered": {
+        "en": "All {n} bags are covered. Thank you for using Red Connect.",
+        "roman_ur": "Sab {n} bag ka intezam ho gaya hai. Red Connect istemal karne ka shukriya.",
+        "ur": "ضرورت کے مطابق خون کا انتظام ہو گیا ہے۔ شکریہ۔",
+    },
+    "fulfilled": {
+        "en": "All donations are confirmed. Thank you.",
+        "roman_ur": "Tamam donations ki tasdeeq ho gayi hai. Shukriya.",
+        "ur": "تمام عطیات کی تصدیق ہو گئی ہے۔ شکریہ۔",
+    },
+    "still_looking": {
+        "en": "We are still looking and have widened the search. A coordinator has been told.",
+        "roman_ur": "Hum abhi dhoond rahe hain, search barha di hai. Coordinator ko bata diya gaya hai.",
+        "ur": "ہم ابھی تلاش کر رہے ہیں، دائرہ بڑھا دیا ہے۔ کوآرڈینیٹر کو بتا دیا گیا ہے۔",
+    },
+    "cancelled": {
+        "en": "Request {code} is closed. Donors will not be asked again.",
+        "roman_ur": "Request {code} band ho gayi hai. Donors se dobara nahi poocha jayega.",
+        "ur": "درخواست {code} بند ہو گئی ہے۔ ڈونرز سے دوبارہ نہیں پوچھا جائے گا۔",
+    },
+    "offer": {
+        "en": "{group} blood is needed at {hospital}, {km} km from you, {when}. {reason}. Your number will be shared if you accept. Can you donate?",
+        "roman_ur": "{hospital} mein {group} khoon ki zaroorat hai, aap se {km} km door, {when}. {reason}. Agar aap haan karein to aap ka number share hoga. Kya aap de sakte hain?",
+        "ur": "{hospital} میں {group} خون کی ضرورت ہے، آپ سے {km} کلومیٹر دور، {when}۔ {reason}۔ اگر آپ ہاں کہیں گے تو آپ کا نمبر شیئر کیا جائے گا۔ کیا آپ عطیہ دے سکتے ہیں؟",
+    },
+    "btn_donate": {"en": "I can donate", "roman_ur": "Haan, de sakta hun", "ur": "ہاں، دے سکتا ہوں"},
+    "btn_cant": {"en": "I can't", "roman_ur": "Nahi de sakta", "ur": "نہیں دے سکتا"},
+    "offer_accepted": {
+        "en": "Thank you. {hospital}, {area}. The location pin is below. {contact}",
+        "roman_ur": "Shukriya. {hospital}, {area}. Location pin neeche hai. {contact}",
+        "ur": "شکریہ۔ {hospital}، {area}۔ لوکیشن پن نیچے ہے۔ {contact}",
+    },
+    "contact_shared": {
+        "en": "The requester will call you.",
+        "roman_ur": "Requester aap ko call karega.",
+        "ur": "درخواست دینے والا آپ کو کال کرے گا۔",
+    },
+    "contact_number": {
+        "en": "Requester number: {phone}.",
+        "roman_ur": "Requester ka number: {phone}.",
+        "ur": "درخواست دینے والے کا نمبر: {phone}۔",
+    },
+    "offer_declined": {
+        "en": "Understood, thank you. We will ask again only when it fits.",
+        "roman_ur": "Theek hai, shukriya. Hum sirf munasib waqt par dobara poochenge.",
+        "ur": "ٹھیک ہے، شکریہ۔ ہم مناسب وقت پر ہی دوبارہ پوچھیں گے۔",
+    },
+    "offer_closed": {
+        "en": "Thank you. This request is already covered.",
+        "roman_ur": "Shukriya. Is request ka intezam ho chuka hai.",
+        "ur": "شکریہ۔ اس درخواست کا انتظام ہو چکا ہے۔",
+    },
+    "offer_unclear": {
+        "en": "Please tap a button, or reply 1 to donate and 2 if you cannot.",
+        "roman_ur": "Button dabayein, ya donate karne ke liye 1 aur na kar sakne ke liye 2 likhein.",
+        "ur": "بٹن دبائیں، یا عطیے کے لیے 1 اور نہ دے سکنے کے لیے 2 لکھیں۔",
+    },
+    "donation_thanks": {
+        "en": "Thank you for donating. You can donate again from {date}.",
+        "roman_ur": "Donate karne ka shukriya. Aap {date} se dobara donate kar sakte hain.",
+        "ur": "عطیہ دینے کا شکریہ۔ آپ {date} سے دوبارہ عطیہ دے سکتے ہیں۔",
+    },
+    "stop_ack": {
+        "en": "You will not get more messages from Red Connect. Send JOIN to start again.",
+        "roman_ur": "Ab Red Connect se paigham nahi aayenge. Dobara shuru karne ke liye JOIN likhein.",
+        "ur": "اب ریڈ کنیکٹ سے پیغام نہیں آئیں گے۔ دوبارہ شروع کرنے کے لیے JOIN لکھیں۔",
+    },
+    "help": {
+        "en": "Tell us what blood you need, for example: PIMS mein kal subah tak 2 bag O+ chahiye. To donate, send JOIN.",
+        "roman_ur": "Bataiye kis group ka khoon chahiye, masalan: PIMS mein kal subah tak 2 bag O+ chahiye. Donor banne ke liye JOIN likhein.",
+        "ur": "بتائیں کس گروپ کا خون چاہیے، مثلاً: PIMS میں کل صبح تک 2 بیگ O+ چاہیے۔ ڈونر بننے کے لیے JOIN لکھیں۔",
+    },
+    "text_only": {
+        "en": "We can only read text messages for now. Please type your request.",
+        "roman_ur": "Abhi hum sirf likha hua paigham parh sakte hain. Barah e karam likh kar bhejein.",
+        "ur": "ابھی ہم صرف لکھا ہوا پیغام پڑھ سکتے ہیں۔ براہِ کرم لکھ کر بھیجیں۔",
+    },
+    "no_offer": {
+        "en": "There is no open request waiting for your answer.",
+        "roman_ur": "Abhi koi request aap ke jawab ka intezar nahi kar rahi.",
+        "ur": "اس وقت کوئی درخواست آپ کے جواب کی منتظر نہیں۔",
+    },
+    "status": {
+        "en": "Request {code}: {covered} of {needed} bags covered, {onway} donor(s) on the way. Status: {status}.",
+        "roman_ur": "Request {code}: {needed} mein se {covered} bag poore, {onway} donor raaste mein. Halat: {status}.",
+        "ur": "درخواست {code}: {needed} میں سے {covered} بیگ پورے، {onway} ڈونر راستے میں۔ حالت: {status}۔",
+    },
+    "status_none": {
+        "en": "You have no open request. Send your need in one message to start one.",
+        "roman_ur": "Aap ki koi request khuli nahi hai. Nayi request ke liye ek paigham mein zaroorat likhein.",
+        "ur": "آپ کی کوئی درخواست کھلی نہیں۔ نئی درخواست کے لیے ایک پیغام میں ضرورت لکھیں۔",
+    },
+    # donor onboarding (FR-102)
+    "join_name": {
+        "en": "Welcome to Red Connect. We will message you when your blood group is needed nearby, and your number is shared only if you accept. By continuing you agree to this. What is your full name?",
+        "roman_ur": "Red Connect mein khush amdeed. Aap ke qareeb aap ke group ki zaroorat par paigham aayega, aur number sirf haan karne par share hoga. Aage barhne ka matlab aap ki razamandi hai. Aap ka poora naam?",
+        "ur": "ریڈ کنیکٹ میں خوش آمدید۔ آپ کے قریب آپ کے گروپ کی ضرورت پر پیغام آئے گا، اور نمبر صرف ہاں کہنے پر شیئر ہوگا۔ آگے بڑھنے کا مطلب آپ کی رضامندی ہے۔ آپ کا پورا نام؟",
+    },
+    "join_group": {
+        "en": "Which blood group are you? Reply like O+ or AB-. If you do not know, reply SKIP and ask the blood bank at your next visit.",
+        "roman_ur": "Aap ka blood group? O+ ya AB- ki tarah likhein. Agar nahi pata to SKIP likhein.",
+        "ur": "آپ کا بلڈ گروپ؟ O+ یا AB- کی طرح لکھیں۔ اگر معلوم نہیں تو SKIP لکھیں۔",
+    },
+    "join_group_skip": {
+        "en": "We need your blood group to match you safely. Please ask the blood bank, then send JOIN again.",
+        "roman_ur": "Mehfooz match ke liye blood group chahiye. Blood bank se pooch kar dobara JOIN likhein.",
+        "ur": "محفوظ میچ کے لیے بلڈ گروپ ضروری ہے۔ بلڈ بینک سے پوچھ کر دوبارہ JOIN لکھیں۔",
+    },
+    "join_sex": {"en": "Are you male or female? Reply M or F.", "roman_ur": "Aap mard hain ya aurat? M ya F likhein.", "ur": "آپ مرد ہیں یا عورت؟ M یا F لکھیں۔"},
+    "join_dob": {
+        "en": "What is your date of birth? Reply like 14-03-1994.",
+        "roman_ur": "Aap ki tareekh e paidaish? 14-03-1994 ki tarah likhein.",
+        "ur": "آپ کی تاریخِ پیدائش؟ 14-03-1994 کی طرح لکھیں۔",
+    },
+    "join_weight": {
+        "en": "Do you weigh 50 kg or more? Reply YES or NO.",
+        "roman_ur": "Kya aap ka wazan 50 kg ya zyada hai? YES ya NO likhein.",
+        "ur": "کیا آپ کا وزن 50 کلو یا زیادہ ہے؟ YES یا NO لکھیں۔",
+    },
+    "join_last": {
+        "en": "When did you last donate blood? Reply like 20-09-2026, or NEVER.",
+        "roman_ur": "Aakhri baar kab donate kiya? 20-09-2026 ki tarah likhein, ya NEVER.",
+        "ur": "آخری بار کب عطیہ دیا؟ 20-09-2026 کی طرح لکھیں، یا NEVER۔",
+    },
+    "join_location": {
+        "en": "Please share your location so we can find requests near you. Tap the button below. We store only an approximate area.",
+        "roman_ur": "Apni location share karein taake aap ke qareeb ki requests mil sakein. Neeche button dabayein.",
+        "ur": "اپنی لوکیشن شیئر کریں تاکہ آپ کے قریب کی درخواستیں مل سکیں۔ نیچے بٹن دبائیں۔",
+    },
+    "join_location_only": {
+        "en": "Please use the Send location button. A typed address is not enough.",
+        "roman_ur": "Barah e karam Send location button istemal karein.",
+        "ur": "براہِ کرم Send location بٹن استعمال کریں۔",
+    },
+    "join_done": {
+        "en": "You are registered, {name}. We will message you when your blood group is needed near you and you are eligible. This is a pre-check. The blood bank makes the final decision.",
+        "roman_ur": "Aap register ho gaye, {name}. Jab aap ke qareeb aap ke group ki zaroorat hogi to hum paigham denge. Yeh ibtidai jaanch hai, aakhri faisla blood bank karta hai.",
+        "ur": "آپ رجسٹر ہو گئے، {name}۔ جب آپ کے قریب آپ کے گروپ کی ضرورت ہوگی تو ہم پیغام دیں گے۔ یہ ابتدائی جانچ ہے، حتمی فیصلہ بلڈ بینک کرتا ہے۔",
+    },
+    "join_bad": {
+        "en": "I could not read that. {hint}",
+        "roman_ur": "Yeh samajh nahi aaya. {hint}",
+        "ur": "یہ سمجھ نہیں آیا۔ {hint}",
+    },
+    "join_exists": {
+        "en": "This number is already registered. Open the web app to change your details.",
+        "roman_ur": "Yeh number pehle se registered hai.",
+        "ur": "یہ نمبر پہلے سے رجسٹر ہے۔",
+    },
+}
+
+WHEN_NOW = {"en": "now", "roman_ur": "abhi", "ur": "ابھی"}
+WHEN_UNSPECIFIED = {"en": "soon", "roman_ur": "jald", "ur": "جلد"}
+
+
+def norm_lang(lang: str | None) -> Lang:
+    if lang in ("ur", "roman_ur"):
+        return lang  # type: ignore[return-value]
+    return "en"
+
+
+def msg(key: str, lang: str | None = "en", **vars: object) -> str:
+    table = C[key]
+    text = table.get(norm_lang(lang)) or table["en"]
+    return text.format(**vars) if vars else text
