@@ -1,0 +1,4958 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-06T07:18:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 66344252,
+  "lat": 33.7154283,
+  "lon": 73.0856414,
+  "tags": {
+    "name": "جی-6",
+    "name:ar": "جي-6",
+    "name:en": "G-6",
+    "name:hi": "जी-6",
+    "name:ur": "جی-6",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66344722,
+  "lat": 33.7066035,
+  "lon": 73.0690179,
+  "tags": {
+    "name": "جی-7",
+    "name:ar": "جي-7",
+    "name:en": "G-7",
+    "name:hi": "जी-7",
+    "name:ur": "جی-7",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66345055,
+  "lat": 33.6966781,
+  "lon": 73.0508972,
+  "tags": {
+    "name": "جی-8",
+    "name:ar": "جي-8",
+    "name:de": "G-8",
+    "name:en": "G-8",
+    "name:es": "G-8",
+    "name:hi": "जी-8",
+    "name:ur": "جی-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66345710,
+  "lat": 33.6777223,
+  "lon": 73.0187007,
+  "tags": {
+    "name": "جی-10",
+    "name:ar": "جي-10",
+    "name:de": "G-10",
+    "name:en": "G-10",
+    "name:es": "G-10",
+    "name:hi": "जी-10",
+    "name:ur": "جی-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66346140,
+  "lat": 33.6687238,
+  "lon": 72.9987376,
+  "tags": {
+    "name": "جی-11",
+    "name:ar": "جي-11",
+    "name:de": "G-11",
+    "name:en": "G-11",
+    "name:es": "G-11",
+    "name:hi": "जी-11",
+    "name:ur": "جی-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66346679,
+  "lat": 33.6843932,
+  "lon": 72.9895440,
+  "tags": {
+    "name": "ایف-11",
+    "name:ar": "إف-11",
+    "name:de": "F-11",
+    "name:en": "F-11",
+    "name:es": "F-11",
+    "name:hi": "एफ-11",
+    "name:ur": "ایف-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66347043,
+  "lat": 33.6918206,
+  "lon": 73.0066844,
+  "tags": {
+    "name": "ایف-10",
+    "name:ar": "إف-10",
+    "name:de": "F-10",
+    "name:en": "F-10",
+    "name:es": "F-10",
+    "name:hi": "एफ-10",
+    "name:ur": "ایف-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66348263,
+  "lat": 33.7204333,
+  "lon": 73.0561174,
+  "tags": {
+    "name": "ایف-7",
+    "name:ar": "إف-7",
+    "name:en": "F-7",
+    "name:hi": "एफ-7",
+    "name:ur": "ایف-7",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66348680,
+  "lat": 33.7286213,
+  "lon": 73.0735239,
+  "tags": {
+    "name": "ایف-6",
+    "name:ar": "إف-6",
+    "name:en": "F-6",
+    "name:hi": "एफ-6",
+    "name:ur": "ایف-6",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 66349814,
+  "lat": 33.7155267,
+  "lon": 73.0200684,
+  "tags": {
+    "name": "ای-9",
+    "name:ar": "إي-9",
+    "name:en": "E-9",
+    "name:hi": "ई-9",
+    "name:ur": "ای-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67235921,
+  "lat": 33.6803071,
+  "lon": 73.0620483,
+  "tags": {
+    "name": "ایچ-8",
+    "name:ar": "إتش-8",
+    "name:de": "H-8",
+    "name:en": "H-8",
+    "name:es": "H-8",
+    "name:hi": "एच-8",
+    "name:ur": "ایچ-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67236864,
+  "lat": 33.6625278,
+  "lon": 73.0254905,
+  "tags": {
+    "name": "ایچ-10",
+    "name:ar": "إتش-10",
+    "name:de": "H-10",
+    "name:en": "H-10",
+    "name:es": "H-10",
+    "name:hi": "एच-10",
+    "name:ur": "ایچ-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67237197,
+  "lat": 33.6543909,
+  "lon": 73.0091541,
+  "tags": {
+    "name": "ایچ-11",
+    "name:ar": "إتش-11",
+    "name:de": "H-11",
+    "name:en": "H-11",
+    "name:es": "H-11",
+    "name:hi": "एच-11",
+    "name:ur": "ایچ-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67238377,
+  "lat": 33.6575480,
+  "lon": 73.0555648,
+  "tags": {
+    "name": "آئ-9",
+    "name:ar": "آي-9",
+    "name:de": "I-9",
+    "name:en": "I-9",
+    "name:es": "I-9",
+    "name:hi": "आई-9",
+    "name:ur": "آئ-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67238871,
+  "lat": 33.6482061,
+  "lon": 73.0369194,
+  "tags": {
+    "name": "آئی-10",
+    "name:ar": "آي-10",
+    "name:de": "I-10",
+    "name:en": "I-10",
+    "name:es": "I-10",
+    "name:hi": "आई-10",
+    "name:ur": "آئی-10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 67239215,
+  "lat": 33.6406724,
+  "lon": 73.0206898,
+  "tags": {
+    "name": "آئ-11",
+    "name:ar": "آي-11",
+    "name:de": "I-11",
+    "name:en": "I-11",
+    "name:es": "I-11",
+    "name:hi": "आई-11",
+    "name:ur": "آئ-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 81842063,
+  "lat": 33.4575233,
+  "lon": 72.9955939,
+  "tags": {
+    "is_in": "Pakistan, Punjab, Rawalpindi District",
+    "name": "اڈیالہ",
+    "name:en": "Adiala",
+    "name:hi": "अडियाला",
+    "name:ml": "അഡിയാല",
+    "name:ur": "اڈیالہ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 96897717,
+  "lat": 33.7424963,
+  "lon": 73.0692593,
+  "tags": {
+    "name": "سیدپور",
+    "name:en": "Saidpur",
+    "name:fa": "سیدپور",
+    "name:hi": "सईदपुर",
+    "name:pnb": "سید پور",
+    "name:ur": "صیدپور",
+    "place": "village",
+    "wikidata": "Q7399985",
+    "wikimedia_commons": "Category:Saidpur, Islamabad",
+    "wikipedia": "ur:سیدپور، اسلام آباد"
+  }
+},
+{
+  "type": "node",
+  "id": 104592878,
+  "lat": 33.6384026,
+  "lon": 73.0696929,
+  "tags": {
+    "name": "سٹلائٹ ٹاؤن",
+    "name:ar": "ستلايت تون",
+    "name:en": "Satellite Town",
+    "name:fa": "ستلایت تاون",
+    "name:hi": "सैटेलाइट टाउन",
+    "name:ur": "سٹلائٹ ٹاؤن",
+    "place": "suburb",
+    "postal_code": "46300",
+    "wikidata": "Q7426072",
+    "wikipedia": "ur:سٹلائٹ ٹاؤن، راولپنڈی",
+    "wikipedia:ur": "سٹلائٹ ٹاؤن، راولپنڈی"
+  }
+},
+{
+  "type": "node",
+  "id": 104596678,
+  "lat": 33.7380683,
+  "lon": 73.1854949,
+  "tags": {
+    "name": "بھارہ کہو",
+    "name:en": "Bhara Kahu",
+    "name:hi": "भारा कहू",
+    "name:ru": "Бхаракао",
+    "name:ur": "بھارہ کہو",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 115969607,
+  "lat": 33.5163423,
+  "lon": 72.9841716,
+  "tags": {
+    "is_in": "Pakistan, Punjab",
+    "name": "مصریوٹ",
+    "name:en": "Misriot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 242111683,
+  "lat": 33.6642585,
+  "lon": 73.1399976,
+  "tags": {
+    "addr:city": "Islamabad",
+    "name": "چک شہزاد",
+    "name:en": "Chak Shahzad",
+    "name:fa": "چک شهزاد",
+    "name:ur": "چک شہزاد",
+    "place": "village",
+    "wikidata": "Q5068251",
+    "wikimedia_commons": "Category:Chak Shahzad",
+    "wikipedia": "en:Chak Shahzad"
+  }
+},
+{
+  "type": "node",
+  "id": 248176354,
+  "lat": 33.6727621,
+  "lon": 73.0443667,
+  "tags": {
+    "name": "ایچ-9",
+    "name:ar": "إتش-9",
+    "name:de": "H-9",
+    "name:en": "H-9",
+    "name:es": "H-9",
+    "name:hi": "एच-9",
+    "name:ur": "ایچ-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 248546565,
+  "lat": 33.5402975,
+  "lon": 72.9104767,
+  "tags": {
+    "is_in": "Pakistan, Punjab, Rawalpindi District",
+    "name": "ٹھلیاں",
+    "name:en": "Thalian",
+    "name:hi": "ठलियां",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 248548512,
+  "lat": 33.5505849,
+  "lon": 73.0196743,
+  "tags": {
+    "is_in": "Pakistan, Punjab, Rawalpindi District",
+    "name": "دھمیال",
+    "name:en": "Dhamial",
+    "name:hi": "धमियाल",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 248573630,
+  "lat": 33.7298980,
+  "lon": 73.1274206,
+  "tags": {
+    "name": "جی-4",
+    "name:ar": "جي-4",
+    "name:en": "G-4",
+    "name:hi": "जी-4",
+    "name:ur": "جی-4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 249752500,
+  "lat": 33.5952524,
+  "lon": 73.1025396,
+  "tags": {
+    "name": "غریب آباد",
+    "name:ar": "غريب آباد",
+    "name:en": "Gharibabad",
+    "name:fa": "غريب آباد",
+    "name:hi": "ग़रीबाबाद",
+    "name:ur": "غریب آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 249755874,
+  "lat": 33.5963780,
+  "lon": 73.0769979,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "چکلالہ سکیم 1",
+    "name:en": "Chaklala Scheme 1",
+    "name:hi": "चकलाला स्कीम 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 255914091,
+  "lat": 33.6688574,
+  "lon": 73.0729600,
+  "tags": {
+    "name": "آئی 8 مرکزگراؤنڈ",
+    "name:ar": "آي-8",
+    "name:de": "I-8",
+    "name:en": "I-8 Markaz Ground",
+    "name:es": "I-8",
+    "name:hi": "आई-8 मरकज़ ग्राउंड",
+    "name:ur": "آئ-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 259671447,
+  "lat": 33.7218933,
+  "lon": 73.0349231,
+  "tags": {
+    "name": "ای-8",
+    "name:ar": "إي-8",
+    "name:en": "E-8",
+    "name:hi": "ई-8",
+    "name:ur": "ای-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 260280998,
+  "lat": 33.6514525,
+  "lon": 72.9620722,
+  "tags": {
+    "name": "جی-13",
+    "name:ar": "جي-13",
+    "name:de": "G-13",
+    "name:en": "G-13",
+    "name:es": "G-13",
+    "name:hi": "जी-13",
+    "name:ur": "جی-13",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 263746839,
+  "lat": 33.7472709,
+  "lon": 73.1094023,
+  "tags": {
+    "name": "نور پورشاہاں",
+    "name:en": "Nurpur Shahan",
+    "name:hi": "नूरपुर शाहान",
+    "name:pnb": "نور پور شاہاں",
+    "name:ur": "نور پورشاہاں",
+    "place": "village",
+    "wikidata": "Q28223554",
+    "wikipedia": "ur:نور پورشاہاں"
+  }
+},
+{
+  "type": "node",
+  "id": 264987892,
+  "lat": 33.4968449,
+  "lon": 73.1944282,
+  "tags": {
+    "is_in": "Rawalpindi District, Punjab, Pakistan",
+    "name": "روات",
+    "name:en": "Rawat",
+    "name:hi": "रवात",
+    "name:ml": "റവാത്ത്",
+    "name:pl": "Riwat",
+    "name:ru": "Риват",
+    "name:ur": "روات",
+    "place": "town",
+    "wikidata": "Q61074672",
+    "wikipedia": "ur:روات"
+  }
+},
+{
+  "type": "node",
+  "id": 264990115,
+  "lat": 33.6509259,
+  "lon": 72.9104127,
+  "tags": {
+    "name": "ترنول",
+    "name:ar": "ترنول",
+    "name:en": "Tarnol",
+    "name:hi": "तरनोल",
+    "name:ks": "ترنول",
+    "name:ur": "ترنول",
+    "place": "village",
+    "wikidata": "Q19898578",
+    "wikipedia": "en:Tarnol, Islamabad"
+  }
+},
+{
+  "type": "node",
+  "id": 264990284,
+  "lat": 33.6192741,
+  "lon": 72.8772409,
+  "tags": {
+    "name": "نوغازی",
+    "name:en": "Naughazi",
+    "name:fr": "Naughazi",
+    "name:hi": "नौग़ाज़ी",
+    "name:ur": "نوغازی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 264990310,
+  "lat": 33.6112687,
+  "lon": 72.8620489,
+  "tags": {
+    "name": "ڈھوک منڈا",
+    "name:en": "Dhok Minda",
+    "name:fr": "Dhok Minda",
+    "name:ur": "ڈھوک منڈا",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 274766983,
+  "lat": 33.6621606,
+  "lon": 73.0834394,
+  "tags": {
+    "name": "فیض آباد",
+    "name:ar": "فيض آباد",
+    "name:en": "Faizabad",
+    "name:hi": "फ़ैज़ाबाद",
+    "name:ur": "فیض آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 274769318,
+  "lat": 33.6517124,
+  "lon": 73.0814514,
+  "tags": {
+    "is_in": "Rawalpindi, Rawalpindi District, Punjab, Pakistan",
+    "name": "شمس آباد",
+    "name:en": "Shamsabad",
+    "name:hi": "शम्साबाद",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 274771800,
+  "lat": 33.6244510,
+  "lon": 73.0724306,
+  "tags": {
+    "name": "چاہ سلطان",
+    "name:ar": "شاه سلطان",
+    "name:en": "Chah Sultan",
+    "name:hi": "चाह सुल्तान",
+    "name:ml": "ചാ സുൽത്താൻ",
+    "name:ur": "چاہ سلطان",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 274773175,
+  "lat": 33.6130114,
+  "lon": 73.0727604,
+  "tags": {
+    "is_in": "Rawalpindi, Rawalpindi District, Punjab, Pakistan",
+    "name": "ڈھوک کھبہ",
+    "name:en": "Dhok Khabba",
+    "name:hi": "ढ़ोक खब्बा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 278062233,
+  "lat": 33.5616137,
+  "lon": 72.9810339,
+  "tags": {
+    "is_in": "Rawalpindi, Punjab, Pakistan",
+    "name": "ڈھوک گرجا",
+    "name:en": "Dhok Girja",
+    "name:hi": "ढोक गिरजा",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 303160948,
+  "lat": 33.8374757,
+  "lon": 72.9954410,
+  "tags": {
+    "created_by": "Potlatch 0.10d",
+    "is_in": "Haripur",
+    "name": "Khohi Kaman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 303164508,
+  "lat": 33.8045179,
+  "lon": 73.0640970,
+  "tags": {
+    "created_by": "Potlatch 0.10d",
+    "is_in": "Haripur. NWFP",
+    "name": "Baghpur Dheri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 303171949,
+  "lat": 33.8026803,
+  "lon": 72.9125888,
+  "tags": {
+    "name": "خانپور",
+    "name:ar": "خانبور",
+    "name:en": "Khanpur",
+    "name:hi": "खानपुर",
+    "name:ks": "خانپور",
+    "name:ml": "ഖാൻപൂർ",
+    "name:ps": "خانپور",
+    "name:ur": "خانپور",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 303176770,
+  "lat": 33.7741800,
+  "lon": 72.8799558,
+  "tags": {
+    "is_in": "Punjab",
+    "name": "جولین",
+    "name:en": "Julian",
+    "name:hi": "जूलियन",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 458337738,
+  "lat": 33.5989124,
+  "lon": 73.1300409,
+  "tags": {
+    "name": "Gulzar-e-Quaid",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 835513527,
+  "lat": 33.8080566,
+  "lon": 73.2330575,
+  "tags": {
+    "is_in": "Pakistan",
+    "name": "Baroha",
+    "name:en": "Baroha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951495,
+  "lat": 33.6874892,
+  "lon": 73.0409191,
+  "tags": {
+    "name": "جی-9/4",
+    "name:ar": "جي-9/4",
+    "name:en": "G-9/4",
+    "name:ur": "جی-9/4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951544,
+  "lat": 33.6825349,
+  "lon": 73.0304365,
+  "tags": {
+    "name": "جی-9/1",
+    "name:ar": "جي-9/1",
+    "name:en": "G-9/1",
+    "name:ur": "جی-9/1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341951847,
+  "lat": 33.6899218,
+  "lon": 73.0273944,
+  "tags": {
+    "name": "جی-9/2",
+    "name:ar": "جي-9/2",
+    "name:en": "G-9/2",
+    "name:ur": "جی-9/2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1341952622,
+  "lat": 33.6931761,
+  "lon": 73.0365090,
+  "tags": {
+    "name": "جی-9/3",
+    "name:ar": "جي-9/3",
+    "name:en": "G-9/3",
+    "name:ur": "جی-9/3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1344109499,
+  "lat": 33.7013939,
+  "lon": 73.0530643,
+  "tags": {
+    "name": "جی-8/3",
+    "name:ar": "جي-8/3",
+    "name:de": "G-8/3",
+    "name:en": "G-8/3",
+    "name:es": "G-8/3",
+    "name:ks": "جی-8/3",
+    "name:ur": "جی-8/3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 1389216425,
+  "lat": 33.6233032,
+  "lon": 73.1001477,
+  "tags": {
+    "name": "AFOHS Falcon Complex",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1548376188,
+  "lat": 33.5774252,
+  "lon": 73.1387351,
+  "tags": {
+    "name": "کورنگ ٹاؤن",
+    "name:en": "Korang Town",
+    "name:hi": "कोरंग टाउन",
+    "name:ur": "کورنگ ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2095788934,
+  "lat": 33.5380290,
+  "lon": 73.1083068,
+  "tags": {
+    "name": "سفاری ولاز بحریہ ٹاؤن",
+    "name:en": "Safari Villas Bahria Town",
+    "name:ur": "سفاری ولاز بحریہ ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2247170346,
+  "lat": 33.7322095,
+  "lon": 73.0887796,
+  "tags": {
+    "name": "ایف-5",
+    "name:ar": "إف-5",
+    "name:en": "F-5",
+    "name:hi": "एफ-5",
+    "name:ur": "ایف-5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2247171393,
+  "lat": 33.7208069,
+  "lon": 73.0982644,
+  "tags": {
+    "name": "جی-5",
+    "name:ar": "جي-5",
+    "name:en": "G-5",
+    "name:es": "G-5",
+    "name:hi": "जी-5",
+    "name:ur": "جی-5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2308454370,
+  "lat": 33.6253736,
+  "lon": 73.0351055,
+  "tags": {
+    "name": "ڈھوک حسّو",
+    "name:en": "Dhoke Hassu",
+    "name:ur": "ڈھوک حسّو",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2308457813,
+  "lat": 33.6252030,
+  "lon": 73.0281240,
+  "tags": {
+    "name": "Dhoke Hasu Chowk",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2389177070,
+  "lat": 33.4592134,
+  "lon": 73.1692372,
+  "tags": {
+    "name": "موضع گنگال",
+    "name:en": "Moza Gangal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2389361978,
+  "lat": 33.4764789,
+  "lon": 73.0331298,
+  "tags": {
+    "name": "گورکھپور",
+    "name:en": "Gorakhpur",
+    "name:hi": "गोरखपुर",
+    "place": "village",
+    "wikidata": "Q111169953",
+    "wikipedia": "ur:گورکھپور ،راولپنڈی"
+  }
+},
+{
+  "type": "node",
+  "id": 2389362175,
+  "lat": 33.4924604,
+  "lon": 73.0482295,
+  "tags": {
+    "name": "Dahgal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391181890,
+  "lat": 33.4640838,
+  "lon": 72.9221119,
+  "tags": {
+    "name": "میرا شریف",
+    "name:en": "Maira Sharif",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391181893,
+  "lat": 33.4765530,
+  "lon": 72.9345282,
+  "tags": {
+    "name": "میرا کلاں",
+    "name:en": "Maira Kalan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391181898,
+  "lat": 33.4891881,
+  "lon": 72.9569085,
+  "tags": {
+    "alt_name:en": "Kalas Shair Khan",
+    "name": "کالس",
+    "name:en": "Kalas",
+    "place": "village",
+    "wikidata": "Q24951878",
+    "wikipedia": "en:Kalas Shair Khan"
+  }
+},
+{
+  "type": "node",
+  "id": 2391181931,
+  "lat": 33.5163313,
+  "lon": 72.9402574,
+  "tags": {
+    "name": "ڈھوک چٹھہ",
+    "name:en": "Dhoke Chattha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304186,
+  "lat": 33.5291308,
+  "lon": 72.9725297,
+  "tags": {
+    "name": "کوہالہ",
+    "name:en": "Kohala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304189,
+  "lat": 33.5350600,
+  "lon": 72.9872497,
+  "tags": {
+    "alt_name:en": "Lar",
+    "name": "پینگ لڑ",
+    "name:en": "Pinglar",
+    "name:hi": "पींग लड़",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304192,
+  "lat": 33.5351136,
+  "lon": 72.9678520,
+  "tags": {
+    "name": "پنڈ دادو",
+    "name:en": "Pind Dadu",
+    "name:hi": "पिंड दादू",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304196,
+  "lat": 33.5392452,
+  "lon": 72.9794606,
+  "tags": {
+    "name": "رنیال",
+    "name:en": "Ranial",
+    "name:hi": "रनियाल",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304199,
+  "lat": 33.5468461,
+  "lon": 72.9992445,
+  "tags": {
+    "name": "پیر مہر علی شاہ ٹاؤن",
+    "name:en": "Pir Mehr Ali Shah Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2391304203,
+  "lat": 33.5506015,
+  "lon": 73.0113467,
+  "tags": {
+    "name": "خالد کالونی",
+    "name:en": "Khalid Colony",
+    "name:ur": "خالد کالونی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089312,
+  "lat": 33.6159726,
+  "lon": 73.0026081,
+  "tags": {
+    "name": "Allah Abad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089315,
+  "lat": 33.6153863,
+  "lon": 72.9984327,
+  "tags": {
+    "name": "Meharabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089316,
+  "lat": 33.6062360,
+  "lon": 73.0031290,
+  "tags": {
+    "name": "چوہڑہڑپل",
+    "name:en": "Chour Harpal",
+    "name:hi": "चौड़ हड़पल",
+    "name:ur": "چوہڑہڑپل",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2441089887,
+  "lat": 33.5990203,
+  "lon": 73.0270762,
+  "tags": {
+    "name": "عسکری 11",
+    "name:ar": "عسكري 11",
+    "name:en": "Askari 11",
+    "name:hi": "अस्करी 11",
+    "name:ur": "عسکری 11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442157543,
+  "lat": 33.5312921,
+  "lon": 73.0606595,
+  "tags": {
+    "name": "گلشن آباد",
+    "name:en": "Gulshanabad",
+    "name:hi": "गुलशनाबाद",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348568,
+  "lat": 33.6084412,
+  "lon": 73.0501194,
+  "tags": {
+    "name": "موہن پور",
+    "name:en": "Mohanpura",
+    "name:hi": "मोहनपुरा",
+    "name:ur": "موہن پور",
+    "place": "suburb",
+    "wikidata": "Q24952540",
+    "wikipedia": "en:Mohan Pura"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348569,
+  "lat": 33.6139511,
+  "lon": 73.0439536,
+  "tags": {
+    "name": "ڈھوک رتہ",
+    "name:en": "Dhoke Ratta",
+    "name:hi": "ढ़ोक रत्ता",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348570,
+  "lat": 33.6321934,
+  "lon": 73.0393809,
+  "tags": {
+    "name": "پیرودھائی",
+    "name:en": "Pirwadhai",
+    "name:hi": "पीरवधाई",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442348571,
+  "lat": 33.6202961,
+  "lon": 73.0427066,
+  "tags": {
+    "name": "ڈھوک منگتال",
+    "name:en": "Dhoke Mangtal",
+    "name:hi": "ढ़ोक मंगताल",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366500,
+  "lat": 33.5816849,
+  "lon": 73.0879320,
+  "tags": {
+    "name": "عسکری 1",
+    "name:ar": "عسكري 1",
+    "name:en": "Askari 1",
+    "name:hi": "अस्करी 1",
+    "name:ur": "عسکری 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366501,
+  "lat": 33.5873157,
+  "lon": 73.0816449,
+  "tags": {
+    "name": "عسکری 3",
+    "name:ar": "عسكري 3",
+    "name:en": "Askari 3",
+    "name:hi": "अस्करी 3",
+    "name:ur": "عسکری 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366502,
+  "lat": 33.5868819,
+  "lon": 73.0770936,
+  "tags": {
+    "name": "عسکری 10",
+    "name:ar": "عسكري 10",
+    "name:en": "Askari 10",
+    "name:hi": "अस्करी 10",
+    "name:ur": "عسکری 10",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442366503,
+  "lat": 33.5838668,
+  "lon": 73.0803286,
+  "tags": {
+    "name": "عسکری 4",
+    "name:ar": "عسكري 4",
+    "name:en": "Askari 4",
+    "name:hi": "अस्करी 4",
+    "name:ur": "عسکری 4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442375347,
+  "lat": 33.5707080,
+  "lon": 73.0920455,
+  "tags": {
+    "name": "گلستان کالونی",
+    "name:en": "Gulistan Colony",
+    "name:hi": "गुलिस्तान कॉलोनी",
+    "name:ur": "گلستان کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2442381901,
+  "lat": 33.5511361,
+  "lon": 73.1142504,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 3",
+    "name:en": "Bahria Town Phase 3",
+    "name:hi": "बहरिया टाउन फेज़-3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2620154373,
+  "lat": 33.5818650,
+  "lon": 73.1111450,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "Palm City",
+    "name:ur": "پام سٹی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2622182420,
+  "lat": 33.5976580,
+  "lon": 73.0697816,
+  "tags": {
+    "addr:city": "Rawalpindi, Pakistan",
+    "name": "Dhoke Chiragh Din",
+    "name:ur": "ڈھوک چراغد ین",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2629440907,
+  "lat": 33.4613885,
+  "lon": 73.2642477,
+  "tags": {
+    "name": "ساگری",
+    "name:en": "Sagri",
+    "place": "village",
+    "wikidata": "Q55641668",
+    "wikipedia": "en:Sagri (Rawalpindi)"
+  }
+},
+{
+  "type": "node",
+  "id": 2630110602,
+  "lat": 33.4544995,
+  "lon": 73.2464118,
+  "tags": {
+    "name": "توپ منکیالہ",
+    "name:en": "Tope Mankiala",
+    "place": "village",
+    "wikidata": "Q6750529"
+  }
+},
+{
+  "type": "node",
+  "id": 2630227961,
+  "lat": 33.4817350,
+  "lon": 73.2027794,
+  "tags": {
+    "addr:city": "Rawat, Punjab, Pakistan",
+    "name": "PAEC Employees Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2630230945,
+  "lat": 33.4738350,
+  "lon": 73.1990285,
+  "tags": {
+    "name": "Police Foundation Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2630241126,
+  "lat": 33.4743172,
+  "lon": 73.2252043,
+  "tags": {
+    "name": "سرائے شاہ والا",
+    "name:en": "Serai Shah Wala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2630241131,
+  "lat": 33.4644366,
+  "lon": 73.2358686,
+  "tags": {
+    "name": "Dhakala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2630241134,
+  "lat": 33.4620831,
+  "lon": 73.2768499,
+  "tags": {
+    "name": "صاحب دھامیال",
+    "name:en": "Sahib Dhamial",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2630241136,
+  "lat": 33.4646543,
+  "lon": 73.2798860,
+  "tags": {
+    "name": "Dhoke Babu Bostan Khan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2630241137,
+  "lat": 33.4727573,
+  "lon": 73.2848548,
+  "tags": {
+    "name": "Shah Bagh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2632543708,
+  "lat": 33.5969259,
+  "lon": 73.0655301,
+  "tags": {
+    "name": "Marir Hassan",
+    "name:hi": "मारिर हसन",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2642083734,
+  "lat": 33.5941022,
+  "lon": 73.1307386,
+  "tags": {
+    "name": "Airport Housing Society",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087225,
+  "lat": 33.5943576,
+  "lon": 73.1253783,
+  "tags": {
+    "name": "Nawaz Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087226,
+  "lat": 33.6015698,
+  "lon": 73.1213851,
+  "tags": {
+    "name": "Khyabaan-e-Faisel",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087227,
+  "lat": 33.6033554,
+  "lon": 73.1181020,
+  "tags": {
+    "name": "Fazal Town Phase 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087228,
+  "lat": 33.6044829,
+  "lon": 73.1138749,
+  "tags": {
+    "name": "شاہ خالد کالونی",
+    "name:en": "Shah Khalid Colony",
+    "name:ur": "شاہ خالد کالونی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087229,
+  "lat": 33.6056405,
+  "lon": 73.1095298,
+  "tags": {
+    "name": "Fazal Town Phase 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2642087230,
+  "lat": 33.6088792,
+  "lon": 73.1067080,
+  "tags": {
+    "name": "Dhoke Raja Mohammad Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2645560040,
+  "lat": 33.6674235,
+  "lon": 73.2114888,
+  "tags": {
+    "name": "نو غزی",
+    "name:en": "Nogazi",
+    "name:pa": "ਨੋਗਜ਼ੀ",
+    "name:pnb": "نو غزی",
+    "name:ur": "نو غزی",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2645560061,
+  "lat": 33.6737775,
+  "lon": 73.2130154,
+  "tags": {
+    "name": "Jagiot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2645882348,
+  "lat": 33.4546763,
+  "lon": 73.2849291,
+  "tags": {
+    "name": "Gohra",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2645882350,
+  "lat": 33.4553776,
+  "lon": 73.2776626,
+  "tags": {
+    "name": "ڈھوکہ راجہ مدد خان",
+    "name:en": "Dhoke Raja Madad Khan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2645882353,
+  "lat": 33.4510448,
+  "lon": 73.2835281,
+  "tags": {
+    "name": "Ruppar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2688395893,
+  "lat": 33.7018078,
+  "lon": 72.9486249,
+  "tags": {
+    "name": "ڈی-12",
+    "name:ar": "دي-12",
+    "name:de": "D-12",
+    "name:en": "D-12",
+    "name:es": "D-12",
+    "name:ks": "ڈی-12",
+    "name:ur": "ڈی-12",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2688558594,
+  "lat": 33.6903984,
+  "lon": 72.8286389,
+  "tags": {
+    "name": "B 17",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2688680238,
+  "lat": 33.5904574,
+  "lon": 73.0741677,
+  "tags": {
+    "name": "جھنڈا",
+    "name:en": "Jhanda",
+    "name:hi": "झंडा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2688680244,
+  "lat": 33.5875259,
+  "lon": 73.0716787,
+  "tags": {
+    "name": "پولیس لائنز",
+    "name:en": "Police Lines",
+    "name:ur": "پولیس لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2689598769,
+  "lat": 33.6326284,
+  "lon": 72.9230238,
+  "tags": {
+    "name": "جی-15",
+    "name:ar": "جي-15",
+    "name:de": "G-15",
+    "name:en": "G-15",
+    "name:es": "G-15",
+    "name:hi": "जी-15",
+    "name:ur": "جی-15",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2689598773,
+  "lat": 33.6263457,
+  "lon": 72.9146691,
+  "tags": {
+    "name": "جی-16",
+    "name:ar": "جي-16",
+    "name:de": "G-16",
+    "name:en": "G-16",
+    "name:es": "G-16",
+    "name:ur": "جی-16",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309635,
+  "lat": 33.6523786,
+  "lon": 72.8830284,
+  "tags": {
+    "name": "E 16",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309636,
+  "lat": 33.6571475,
+  "lon": 72.8546185,
+  "tags": {
+    "name": "D 17",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309637,
+  "lat": 33.6503602,
+  "lon": 72.8456063,
+  "tags": {
+    "name": "D 18",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691309639,
+  "lat": 33.6394636,
+  "lon": 72.8539318,
+  "tags": {
+    "name": "E 18",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2691310243,
+  "lat": 33.6312813,
+  "lon": 72.8802819,
+  "tags": {
+    "name": "ایف-17",
+    "name:ar": "إف-17",
+    "name:de": "F-17",
+    "name:en": "F-17",
+    "name:es": "F-17",
+    "name:ur": "ایف-17",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2691454100,
+  "lat": 33.5695810,
+  "lon": 73.1959189,
+  "tags": {
+    "name": "Naval Anchorage",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2715729342,
+  "lat": 33.5017372,
+  "lon": 73.2222154,
+  "tags": {
+    "name": "موھڑا داروغہ",
+    "name:en": "Mohra Daroga",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2718685360,
+  "lat": 33.7242944,
+  "lon": 72.8024925,
+  "tags": {
+    "name": "Wahdat Colony",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2787108354,
+  "lat": 33.7275046,
+  "lon": 72.8006671,
+  "tags": {
+    "name": "Kohsar Colony",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 2922185262,
+  "lat": 33.6914356,
+  "lon": 73.0307196,
+  "tags": {
+    "name": "جی-9",
+    "name:ar": "جي-9",
+    "name:de": "G-9",
+    "name:en": "G-9",
+    "name:es": "G-9",
+    "name:hi": "जी-9",
+    "name:ur": "جی-9",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944484963,
+  "lat": 33.6123094,
+  "lon": 73.0563396,
+  "tags": {
+    "name": "Raja Bazaar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2944484964,
+  "lat": 33.5984110,
+  "lon": 73.0558376,
+  "tags": {
+    "name": "کامران چوک",
+    "name:en": "Kamran Chowk",
+    "name:hi": "कामरान चौक",
+    "name:ur": "کامران چوک",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944485967,
+  "lat": 33.5878597,
+  "lon": 73.0872416,
+  "tags": {
+    "name": "چکلالہ سکیم 3",
+    "name:en": "Chaklala Scheme 3",
+    "name:hi": "चकलाला स्कीम 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 2944506437,
+  "lat": 33.5807570,
+  "lon": 73.1011803,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "یوسف کالونی",
+    "name:en": "Yousaf Colony",
+    "name:hi": "यूसुफ़ कॉलोनी",
+    "name:ur": "یوسف کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3240487329,
+  "lat": 33.5671580,
+  "lon": 73.1325328,
+  "tags": {
+    "name": "پولیس فاؤنڈیشن",
+    "name:en": "Police Foundation",
+    "name:hi": "पुलिस फाउंडेशन",
+    "name:ur": "پولیس فاؤنڈیشن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3240487331,
+  "lat": 33.5469728,
+  "lon": 73.1189173,
+  "tags": {
+    "name": "Executive Lodges",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3240487332,
+  "lat": 33.5447615,
+  "lon": 73.0936736,
+  "tags": {
+    "name": "DHA Phase I",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3240487974,
+  "lat": 33.5306585,
+  "lon": 73.1570314,
+  "tags": {
+    "name": "ڈی ایچ اے فیز II",
+    "name:en": "DHA Phase II",
+    "name:hi": "डीएचए फेज़ II",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 3240509974,
+  "lat": 33.5625350,
+  "lon": 73.1534991,
+  "tags": {
+    "name": "Soan Garden",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 3596984270,
+  "lat": 33.8224533,
+  "lon": 73.2751637,
+  "tags": {
+    "name": "Salgran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 3791063888,
+  "lat": 33.7426924,
+  "lon": 73.0788989,
+  "tags": {
+    "name": "بھیری گاؤں",
+    "name:en": "Bheri Village",
+    "name:hi": "भेरी गाँव",
+    "name:ur": "بھیری گاؤں",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4254348181,
+  "lat": 33.5738471,
+  "lon": 73.2824927,
+  "tags": {
+    "name": "آڑی سیداں",
+    "name:en": "Aari Sayedan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4259626890,
+  "lat": 33.5495883,
+  "lon": 73.1686188,
+  "tags": {
+    "addr:postcode": "44000",
+    "name": "ریور گارڈن",
+    "name:en": "River Garden",
+    "name:ur": "ریور گارڈن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4411449996,
+  "lat": 33.6019273,
+  "lon": 73.1564021,
+  "tags": {
+    "name": "Gulberg Green",
+    "name:ur": "گلبرگ گرین",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4421993096,
+  "lat": 33.8337696,
+  "lon": 72.8086008,
+  "tags": {
+    "name": "Bhoi Ghar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4471996350,
+  "lat": 33.6988827,
+  "lon": 73.1435055,
+  "tags": {
+    "name": "لکھوال",
+    "name:en": "Lakhwal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 4471996351,
+  "lat": 33.7100588,
+  "lon": 73.1535951,
+  "tags": {
+    "alt_name:ur": "بنی گالا، اسلام آباد",
+    "name": "بنی گالا",
+    "name:ar": "بني غالا",
+    "name:en": "Bani Gala",
+    "name:ur": "بنی گالا",
+    "place": "village",
+    "wikidata": "Q4855677",
+    "wikipedia": "ur:بنی گالا، اسلام آباد"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904036,
+  "lat": 33.6981983,
+  "lon": 72.9845288,
+  "tags": {
+    "name": "E-11/4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904037,
+  "lat": 33.7025879,
+  "lon": 72.9776753,
+  "tags": {
+    "name": "E-11/3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904038,
+  "lat": 33.7009580,
+  "lon": 72.9728034,
+  "tags": {
+    "name": "E-11/2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4662904039,
+  "lat": 33.6952316,
+  "lon": 72.9709790,
+  "tags": {
+    "name": "E-11/1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4710765694,
+  "lat": 33.5519447,
+  "lon": 73.0926590,
+  "tags": {
+    "name": "Sector B1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 4710765695,
+  "lat": 33.5413531,
+  "lon": 73.0974306,
+  "tags": {
+    "name": "ڈی ایچ اے فیز 1",
+    "name:en": "DHA Phase 1",
+    "name:hi": "डीएचए फेज़-1",
+    "name:ur": "ڈی ایچ اے فیز 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4744468523,
+  "lat": 33.5181133,
+  "lon": 73.1575152,
+  "tags": {
+    "name": "زراج ٹاؤن",
+    "name:en": "Zaraj Town",
+    "name:hi": "ज़राज टाउन",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 4857890719,
+  "lat": 33.6850000,
+  "lon": 73.2716900,
+  "tags": {
+    "name": "Tamair",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5042022809,
+  "lat": 33.6347470,
+  "lon": 72.9215813,
+  "tags": {
+    "name": "خیابان کشمیر",
+    "name:en": "Khayaban-e-Kashmir",
+    "name:hi": "ख़याबान-ए-कश्मीर",
+    "name:ur": "خیابان کشمیر",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5042022811,
+  "lat": 33.6370851,
+  "lon": 72.9176974,
+  "tags": {
+    "name": "Khayaban-e-Kashmir F-15/1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5201866878,
+  "lat": 33.7853774,
+  "lon": 73.2793799,
+  "tags": {
+    "name": "بحریہ گالف سٹی",
+    "name:en": "Bahria Golf City",
+    "name:ur": "بحریہ گالف سٹی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5219422694,
+  "lat": 33.5988041,
+  "lon": 73.2118180,
+  "tags": {
+    "name": "Gulberg Markaz",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891408,
+  "lat": 33.6178496,
+  "lon": 73.1344603,
+  "tags": {
+    "name": "Ghauri Town Phase 4-A",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891409,
+  "lat": 33.6191758,
+  "lon": 73.1427698,
+  "tags": {
+    "name": "Ghauri Town Phase 4-B",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891410,
+  "lat": 33.6205695,
+  "lon": 73.1406884,
+  "tags": {
+    "name": "Ghauri Town Phase 5-B",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220891411,
+  "lat": 33.6152803,
+  "lon": 73.1378989,
+  "tags": {
+    "name": "Ghauri Town Phase 5-A",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220894755,
+  "lat": 33.6159292,
+  "lon": 73.1288760,
+  "tags": {
+    "name": "Ghauri Town Phase 3",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220894756,
+  "lat": 33.6118371,
+  "lon": 73.1312900,
+  "tags": {
+    "name": "Ghauri Town Phase 5",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220899781,
+  "lat": 33.6185248,
+  "lon": 73.1263395,
+  "tags": {
+    "name": "Ghauri Town Phase 2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5220899782,
+  "lat": 33.6230097,
+  "lon": 73.1249233,
+  "tags": {
+    "name": "Ghauri Town Phase 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5221162949,
+  "lat": 33.5498633,
+  "lon": 73.1331083,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 4",
+    "name:en": "Bahria Town Phase 4",
+    "name:hi": "बहरिया टाउन फेज़-4",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5221669024,
+  "lat": 33.5820038,
+  "lon": 73.0989371,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "Jan Colony",
+    "name:ur": "جان کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5230429434,
+  "lat": 33.5060426,
+  "lon": 73.0768677,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "Bahria Green",
+    "name:ur": "بحریہ گرین",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5230429435,
+  "lat": 33.5079344,
+  "lon": 73.0710048,
+  "tags": {
+    "name": "Sector 6",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5230429436,
+  "lat": 33.4951747,
+  "lon": 73.0717608,
+  "tags": {
+    "name": "Sector B, Phase 8",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5230429437,
+  "lat": 33.4942621,
+  "lon": 73.0798074,
+  "tags": {
+    "name": "Sector C, Phase 8",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5230474032,
+  "lat": 33.4808182,
+  "lon": 73.1011122,
+  "tags": {
+    "name": "Sector F, Phase 8",
+    "place": "quarter"
+  }
+},
+{
+  "type": "node",
+  "id": 5230478072,
+  "lat": 33.4884823,
+  "lon": 73.0916922,
+  "tags": {
+    "name": "Bahria Town Usman Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5275635307,
+  "lat": 33.5680007,
+  "lon": 73.1748605,
+  "tags": {
+    "name": "جناح گارڈن",
+    "name:en": "Jinnah Garden",
+    "name:ur": "جناح گارڈن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5282295884,
+  "lat": 33.5876127,
+  "lon": 72.8536302,
+  "tags": {
+    "name": "ایچ-19",
+    "name:ar": "إتش-19",
+    "name:de": "H-19",
+    "name:en": "H-19",
+    "name:es": "H-19",
+    "name:ur": "ایچ-19",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5410263993,
+  "lat": 33.6951189,
+  "lon": 72.9724180,
+  "tags": {
+    "name": "ای-11",
+    "name:ar": "إي-11",
+    "name:de": "E-11",
+    "name:en": "E-11",
+    "name:es": "E-11",
+    "name:hi": "ई-11",
+    "name:ur": "ای-11",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553309466,
+  "lat": 33.6021499,
+  "lon": 73.0172466,
+  "tags": {
+    "name": "نئی اعوان ٹاؤن",
+    "name:ar": "بلدة أعوان الجديدة",
+    "name:en": "New Awan Town",
+    "name:hi": "नई अवान टाउन",
+    "name:ur": "نئی اعوان ٹاؤن",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 5553664079,
+  "lat": 33.5964391,
+  "lon": 73.0127033,
+  "tags": {
+    "name": "شیلی ویلی",
+    "name:en": "Shalley Valley",
+    "name:hi": "शेली वैली",
+    "name:ur": "شیلی ویلی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553667672,
+  "lat": 33.6020173,
+  "lon": 73.0069571,
+  "tags": {
+    "name": "پی آی اے کالونی",
+    "name:en": "Pia Colony",
+    "name:ur": "پی آی اے کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553669833,
+  "lat": 33.6094685,
+  "lon": 73.0221843,
+  "tags": {
+    "name": "ویسٹریج",
+    "name:ar": "وسترج",
+    "name:en": "Westridge",
+    "name:ur": "ویسٹریج",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5553673190,
+  "lat": 33.5954056,
+  "lon": 73.0512473,
+  "tags": {
+    "name": "صدر",
+    "name:ar": "صدر",
+    "name:en": "Saddar",
+    "name:hi": "सदर",
+    "name:ks": "صدر",
+    "name:ur": "صدر",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 5557712389,
+  "lat": 33.5949800,
+  "lon": 73.0253413,
+  "tags": {
+    "addr:city": "راولپنڈی",
+    "addr:city:en": "Rawalpindi",
+    "addr:city:fr": "Rawalpindi",
+    "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+    "addr:city:pnb": "راولپنڈی",
+    "addr:city:ur": "راولپنڈی",
+    "name": "افشاں کالونی",
+    "name:en": "Afshan Colony",
+    "name:hi": "अफ़शान कॉलोनी",
+    "name:ur": "افشاں کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5590809085,
+  "lat": 33.5164007,
+  "lon": 72.8200911,
+  "tags": {
+    "name": "جنگل",
+    "name:en": "Jangal",
+    "name:ur": "جنگل",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5615853719,
+  "lat": 33.6454522,
+  "lon": 73.0560615,
+  "tags": {
+    "name": "نئی کٹاریان",
+    "name:en": "New Katarian",
+    "name:hi": "नई कटारियां",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615881092,
+  "lat": 33.6333300,
+  "lon": 73.0326858,
+  "tags": {
+    "name": "فوجی کالونی",
+    "name:en": "Fouji Colony",
+    "name:hi": "फौजी कॉलोनी",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615885433,
+  "lat": 33.6399419,
+  "lon": 73.0487309,
+  "tags": {
+    "name": "خیابان سر سید",
+    "name:en": "Khayaban-e-Sir Syed",
+    "name:hi": "ख़याबान-ए सर सैयद",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615887341,
+  "lat": 33.6372368,
+  "lon": 73.0570373,
+  "tags": {
+    "name": "سید پور",
+    "name:ar": "سيد بور",
+    "name:en": "Syed Pur",
+    "name:hi": "सैयदपुर",
+    "name:ks": "سید پور",
+    "name:ur": "سید پور",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5615889573,
+  "lat": 33.6455173,
+  "lon": 73.0591648,
+  "tags": {
+    "name": "Satellite Town F Block",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5615898208,
+  "lat": 33.6265999,
+  "lon": 73.0553613,
+  "tags": {
+    "name": "عید گاہ",
+    "name:en": "Eid Gah",
+    "name:ur": "عید گاہ",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 5616286248,
+  "lat": 33.6545694,
+  "lon": 73.0723399,
+  "tags": {
+    "name": "ڈھوک بابو عرفان",
+    "name:en": "Dhoke Babu Irfan",
+    "name:hi": "ढोक बाबू इरफ़ान",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616289337,
+  "lat": 33.6496971,
+  "lon": 73.0689093,
+  "tags": {
+    "name": "پنڈورہ",
+    "name:en": "Pindora",
+    "name:hi": "पिंडोरा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616289926,
+  "lat": 33.6311422,
+  "lon": 73.0636599,
+  "tags": {
+    "name": "اصغر مال",
+    "name:en": "Asghar Mall",
+    "name:hi": "असगर मॉल",
+    "name:ur": "اصغر مال",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616291269,
+  "lat": 33.6528249,
+  "lon": 73.0913380,
+  "tags": {
+    "name": "ڈھوک کالا خان",
+    "name:en": "Dhoke Kala Khan",
+    "name:hi": "ढ़ोक काला खान",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292179,
+  "lat": 33.6426141,
+  "lon": 73.0976132,
+  "tags": {
+    "name": "قیوم آباد",
+    "name:ar": "قيوم آباد",
+    "name:bal": "قیوم آباد",
+    "name:de": "Qayyum Abad",
+    "name:en": "Qayyum Abad",
+    "name:fa": "قیوم آباد",
+    "name:hi": "कय्यूमाबाद",
+    "name:ps": "قیوم آباد",
+    "name:sd": "قيوم آباد",
+    "name:ur": "قیوم آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292412,
+  "lat": 33.6357971,
+  "lon": 73.0934138,
+  "tags": {
+    "name": "ڈھوک علی اکبر",
+    "name:en": "Dhoke Ali Akbar",
+    "name:hi": "ढ़ोक अली अकबर",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292960,
+  "lat": 33.6307372,
+  "lon": 73.0770401,
+  "tags": {
+    "name": "آفندی کالونی",
+    "name:en": "Afandi Colony",
+    "name:hi": "अफंदी कॉलोनी",
+    "name:ur": "آفندی کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616292969,
+  "lat": 33.6312317,
+  "lon": 73.0929353,
+  "tags": {
+    "name": "مسلم ٹاون",
+    "name:ar": "مسلم تَون",
+    "name:en": "Muslim Town",
+    "name:hi": "मुस्लिम टाउन",
+    "name:ur": "مسلم ٹاون",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5616296524,
+  "lat": 33.6250946,
+  "lon": 73.0924251,
+  "tags": {
+    "name": "خرم کالونی",
+    "name:en": "Khurram Colony",
+    "name:hi": "खुर्रम कॉलोनी",
+    "place": "suburb",
+    "wikidata": "Q6403107",
+    "wikipedia": "en:Khurram Colony"
+  }
+},
+{
+  "type": "node",
+  "id": 5810413679,
+  "lat": 33.8309969,
+  "lon": 73.1859397,
+  "tags": {
+    "name": "Neela Botho",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5810413681,
+  "lat": 33.8145744,
+  "lon": 73.1497139,
+  "tags": {
+    "name": "Khariyan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 5901494356,
+  "lat": 33.6207147,
+  "lon": 73.0686411,
+  "tags": {
+    "name": "امرپورہ",
+    "name:azb": "آمارپورا",
+    "name:en": "Amarpura",
+    "name:es": "Amarpura",
+    "name:fa": "امارپورا",
+    "name:hi": "अमरपुरा",
+    "name:ur": "امرپورہ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6131288585,
+  "lat": 33.7200819,
+  "lon": 73.0616415,
+  "tags": {
+    "name": "French Colony Slum",
+    "place": "neighbourhood",
+    "population": "7000",
+    "population:date": "2025-11-12",
+    "source:population": "census"
+  }
+},
+{
+  "type": "node",
+  "id": 6321956647,
+  "lat": 33.6601120,
+  "lon": 73.0967671,
+  "tags": {
+    "name": "سوہن",
+    "name:en": "Sohan",
+    "name:fa": "سوهن",
+    "name:hi": "सोहन",
+    "name:ur": "سوہن",
+    "place": "village",
+    "wikidata": "Q7554649",
+    "wikipedia": "ur:سوہن، اسلام آباد"
+  }
+},
+{
+  "type": "node",
+  "id": 6447039516,
+  "lat": 33.5032412,
+  "lon": 73.2846249,
+  "tags": {
+    "name": "Mohra Bakhtan",
+    "place": "village",
+    "wikidata": "Q24945673",
+    "wikimedia_commons": "Category:Mohra Bakhtan",
+    "wikipedia": "en:Mohra Bakhtan"
+  }
+},
+{
+  "type": "node",
+  "id": 7737247293,
+  "lat": 33.7341467,
+  "lon": 73.2642608,
+  "tags": {
+    "name": "Maira Begwal",
+    "place": "village",
+    "wikidata": "Q17009237",
+    "wikipedia": "en:Maira Begwal"
+  }
+},
+{
+  "type": "node",
+  "id": 7765147825,
+  "lat": 33.6239160,
+  "lon": 72.9889895,
+  "tags": {
+    "name": "اعوان ٹاؤن",
+    "name:ar": "أعوان تون",
+    "name:en": "Awan Town",
+    "name:hi": "अवान टाउन",
+    "name:ur": "اعوان ٹاؤن",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7783458015,
+  "lat": 33.6175114,
+  "lon": 73.0609600,
+  "tags": {
+    "name": "پرانا شہر",
+    "name:ar": "المدينة القديمة",
+    "name:de": "Altstadt",
+    "name:en": "Old City",
+    "name:es": "Ciudad Vieja",
+    "name:hi": "पुराना शहर",
+    "name:ps": "زوړ ښار",
+    "name:ur": "پرانا شہر",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7783576659,
+  "lat": 33.6252229,
+  "lon": 73.0663250,
+  "tags": {
+    "name": "فیروز پور محلہ",
+    "name:en": "Ferozepur Mohallah",
+    "name:hi": "फिरोज़पुर मोहल्ला",
+    "name:ur": "فیروز پور محلہ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7783580041,
+  "lat": 33.6147846,
+  "lon": 73.0696617,
+  "tags": {
+    "name": "ملت کالونی",
+    "name:en": "Millat Colony",
+    "name:hi": "मिल्लत कॉलोनी",
+    "name:ur": "ملت کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7783636106,
+  "lat": 33.5502173,
+  "lon": 73.1239422,
+  "tags": {
+    "name": "بحریہ ٹاؤن",
+    "name:ar": "بحرية تون",
+    "name:en": "Bahria Town",
+    "name:hi": "बहरिया टाउन",
+    "name:ml": "ബഹ്റിയ ടൗൺ",
+    "name:pnb": "بحریہ ٹاؤن",
+    "name:ur": "بحریہ ٹاؤن‬‎",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7783656895,
+  "lat": 33.6101302,
+  "lon": 73.0219467,
+  "tags": {
+    "name": "ویسٹریج",
+    "name:ar": "وسترج",
+    "name:en": "Westridge",
+    "name:hi": "वेस्ट्रिज",
+    "name:ur": "ویسٹریج",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858347,
+  "lat": 33.6439765,
+  "lon": 73.0892001,
+  "tags": {
+    "name": "ڈھوک کشمیریاں",
+    "name:en": "Dhoke Kashmirian",
+    "name:hi": "ढ़ोक कश्मीरियां",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858348,
+  "lat": 33.6417767,
+  "lon": 73.0841159,
+  "tags": {
+    "name": "ڈھوک پراچہ",
+    "name:en": "Dhoke Paracha",
+    "name:hi": "ढ़ोक पराचा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785858349,
+  "lat": 33.6343091,
+  "lon": 73.0845025,
+  "tags": {
+    "name": "صادق آباد",
+    "name:ar": "صادق آباد",
+    "name:en": "Sadiqabad",
+    "name:hi": "सादिकाबाद",
+    "name:ks": "صادق آباد",
+    "name:ur": "صادق آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7785862859,
+  "lat": 33.7220531,
+  "lon": 73.0787936,
+  "tags": {
+    "name": "بلیو ایریا",
+    "name:ar": "المنطقة الزرقاء",
+    "name:en": "Blue Area",
+    "name:es": "Zona Azul",
+    "name:hi": "ब्लू एरिया",
+    "name:ur": "نیلا علاقہ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7785876562,
+  "lat": 33.7236061,
+  "lon": 73.1118305,
+  "tags": {
+    "name": "ڈپلومیٹک انکلیو",
+    "name:ar": "المنطقة الدبلوماسية",
+    "name:de": "Diplomatische Enklave",
+    "name:en": "Diplomatic Enclave",
+    "name:es": "Enclave Diplomático",
+    "name:fr": "Enclave Diplomatique",
+    "name:hi": "डिप्लोमैटिक एन्क्लेव",
+    "name:ur": "ڈپلومیٹک انکلیو",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996117,
+  "lat": 33.5882421,
+  "lon": 73.0479912,
+  "tags": {
+    "alt_name": "راولپنڈی کینٹ",
+    "alt_name:ur": "راولپنڈی کینٹ",
+    "name": "راولپنڈی چھاؤنی",
+    "name:ar": "معسكر راولبندي",
+    "name:en": "Rawalpindi Cantonment",
+    "name:hi": "रावलपिंडी छावनी",
+    "name:ur": "راولپنڈی چھاؤنی",
+    "place": "town",
+    "wikidata": "Q7296923",
+    "wikipedia": "ur:راولپنڈی چھاؤنی",
+    "wikipedia:ur": "راولپنڈی چھاؤنی"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996118,
+  "lat": 33.6062086,
+  "lon": 73.0571752,
+  "tags": {
+    "name": "گوالمنڈی",
+    "name:en": "Gawalmandi",
+    "name:hi": "ग्वालमंडी",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996120,
+  "lat": 33.6121997,
+  "lon": 73.0591430,
+  "tags": {
+    "name": "Naya Mohallah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7787996123,
+  "lat": 33.6104516,
+  "lon": 73.0687646,
+  "tags": {
+    "name": "Dhok Elahi Bakhsh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125617,
+  "lat": 33.6250439,
+  "lon": 73.0583279,
+  "tags": {
+    "name": "اقبال کالونی",
+    "name:en": "Iqbal Colony",
+    "name:ur": "اقبال کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125624,
+  "lat": 33.6248725,
+  "lon": 73.0627419,
+  "tags": {
+    "name": "کرتار پورہ",
+    "name:en": "Maqbulpura (Kartarpura)",
+    "name:hi": "करतारपुरा",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7788125645,
+  "lat": 33.6391184,
+  "lon": 73.0997719,
+  "tags": {
+    "name": "شکریال",
+    "name:en": "Shakrial",
+    "name:hi": "शकरियाल",
+    "place": "suburb",
+    "wikidata": "Q7462983",
+    "wikipedia": "en:Shakrial"
+  }
+},
+{
+  "type": "node",
+  "id": 7788165552,
+  "lat": 33.6082078,
+  "lon": 73.0906774,
+  "tags": {
+    "name": "چکلالہ کینٹ",
+    "name:ar": "معسكر شكلالة",
+    "name:en": "Chaklala Cantonment",
+    "name:hi": "चकलाला छावनी",
+    "name:ur": "چکلالہ کینٹ",
+    "place": "town"
+  }
+},
+{
+  "type": "node",
+  "id": 7802854234,
+  "lat": 33.6070846,
+  "lon": 73.0669504,
+  "tags": {
+    "name": "آریہ محلہ",
+    "name:en": "Arya Mohallah",
+    "name:hi": "आर्य मोहल्ला",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631175,
+  "lat": 33.5808894,
+  "lon": 73.0392088,
+  "tags": {
+    "name": "Tanch Bhatta",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631176,
+  "lat": 33.5838509,
+  "lon": 73.0398461,
+  "tags": {
+    "name": "Adra",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631177,
+  "lat": 33.5817399,
+  "lon": 73.0333420,
+  "tags": {
+    "name": "Dhoke Nur Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631178,
+  "lat": 33.5819382,
+  "lon": 73.0289845,
+  "tags": {
+    "name": "Dhoke Mistrian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631179,
+  "lat": 33.5788816,
+  "lon": 73.0252751,
+  "tags": {
+    "name": "Dhoke Kasbian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631180,
+  "lat": 33.5771103,
+  "lon": 73.0225493,
+  "tags": {
+    "name": "Dhoke Paharian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631181,
+  "lat": 33.5767894,
+  "lon": 73.0160632,
+  "tags": {
+    "name": "Dhoke Jalaluddin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631183,
+  "lat": 33.5814491,
+  "lon": 73.0198716,
+  "tags": {
+    "name": "ڈھوک سیداں",
+    "name:en": "Dhoke Sayidan",
+    "name:hi": "ढोक सैयदान",
+    "name:ur": "ڈھوک سیداں",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805631184,
+  "lat": 33.5867772,
+  "lon": 73.0330927,
+  "tags": {
+    "name": "اسلام آباد",
+    "name:ar": "إسلام آباد",
+    "name:en": "Islamabad",
+    "name:ks": "اسلام آباد",
+    "name:ps": "اسلام آباد",
+    "name:ur": "اسلام آباد",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632390,
+  "lat": 33.5934798,
+  "lon": 73.0328638,
+  "tags": {
+    "name": "Broadfoot Lines",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632400,
+  "lat": 33.5936788,
+  "lon": 73.0288118,
+  "tags": {
+    "name": "Dhoke Chaudhry Ashraf",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632404,
+  "lat": 33.5903769,
+  "lon": 73.0660031,
+  "tags": {
+    "name": "سول لائنز",
+    "name:en": "Civil Lines",
+    "name:hi": "सिविल लाइंस",
+    "name:ur": "سول لائنز",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 7805632405,
+  "lat": 33.6057407,
+  "lon": 73.0899861,
+  "tags": {
+    "name": "میک گریگور لائنز",
+    "name:ar": "خطوط مكغريغور",
+    "name:en": "McGregor Lines",
+    "name:es": "Líneas McGregor",
+    "name:ur": "میک گریگور لائنز",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754760,
+  "lat": 33.6097603,
+  "lon": 73.0792601,
+  "tags": {
+    "name": "Muslimabad (Dhoke Prabha Singh)",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754761,
+  "lat": 33.6185459,
+  "lon": 73.0770804,
+  "tags": {
+    "name": "Dhoke Hukamdad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754762,
+  "lat": 33.6321909,
+  "lon": 73.0874202,
+  "tags": {
+    "name": "Dhoke Tahlian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754763,
+  "lat": 33.6298542,
+  "lon": 73.0805442,
+  "tags": {
+    "name": "Rasul Nagar",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754764,
+  "lat": 33.6432782,
+  "lon": 73.0764314,
+  "tags": {
+    "name": "Dhoke Khillu Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754765,
+  "lat": 33.6449494,
+  "lon": 73.0632258,
+  "tags": {
+    "name": "Dhoke Kashmirian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754766,
+  "lat": 33.6270590,
+  "lon": 73.0691113,
+  "tags": {
+    "name": "Ahmadpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754767,
+  "lat": 33.6246704,
+  "lon": 73.0702836,
+  "tags": {
+    "name": "Mitarpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754768,
+  "lat": 33.6196525,
+  "lon": 73.0672052,
+  "tags": {
+    "name": "Chaudhry Waris Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754769,
+  "lat": 33.6176529,
+  "lon": 73.0701532,
+  "tags": {
+    "name": "Dhoke Mirza",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754770,
+  "lat": 33.6159032,
+  "lon": 73.0712448,
+  "tags": {
+    "name": "Roshan Din",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754771,
+  "lat": 33.6161653,
+  "lon": 73.0734079,
+  "tags": {
+    "name": "Choudhry Feroz",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754772,
+  "lat": 33.6171036,
+  "lon": 73.0736533,
+  "tags": {
+    "name": "Islamabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754773,
+  "lat": 33.6104972,
+  "lon": 73.0762772,
+  "tags": {
+    "name": "Dhoke Farman Ali",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754774,
+  "lat": 33.6010692,
+  "lon": 73.0817984,
+  "tags": {
+    "name": "Dhoke Kashmirian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805754776,
+  "lat": 33.6126420,
+  "lon": 73.0644986,
+  "tags": {
+    "name": "Chhachhi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778829,
+  "lat": 33.6064584,
+  "lon": 73.0525606,
+  "tags": {
+    "name": "Noshahi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778830,
+  "lat": 33.6113668,
+  "lon": 73.0526130,
+  "tags": {
+    "name": "Nanakpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778839,
+  "lat": 33.6159808,
+  "lon": 73.0615665,
+  "tags": {
+    "name": "Bhabra",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778840,
+  "lat": 33.6145090,
+  "lon": 73.0628542,
+  "tags": {
+    "name": "Mian Qutbuddin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778841,
+  "lat": 33.6163617,
+  "lon": 73.0640701,
+  "tags": {
+    "name": "Teli",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778842,
+  "lat": 33.6182215,
+  "lon": 73.0619298,
+  "tags": {
+    "name": "Jhangi",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778843,
+  "lat": 33.6212174,
+  "lon": 73.0647819,
+  "tags": {
+    "name": "Jhangi Jadid",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778844,
+  "lat": 33.6236209,
+  "lon": 73.0659271,
+  "tags": {
+    "name": "فیروز پور",
+    "name:en": "Ferozpura",
+    "name:ur": "فیروز پور",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778851,
+  "lat": 33.6274604,
+  "lon": 73.0633324,
+  "tags": {
+    "name": "Tajuddin",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778852,
+  "lat": 33.6272686,
+  "lon": 73.0607578,
+  "tags": {
+    "name": "Sardar Buta Singh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778853,
+  "lat": 33.6240719,
+  "lon": 73.0601800,
+  "tags": {
+    "name": "Banni",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778854,
+  "lat": 33.6204330,
+  "lon": 73.0616872,
+  "tags": {
+    "name": "سید پور",
+    "name:en": "Saidpur",
+    "name:ur": "سید پور",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778855,
+  "lat": 33.6176641,
+  "lon": 73.0590457,
+  "tags": {
+    "name": "Chan Chiragh",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778856,
+  "lat": 33.6221053,
+  "lon": 73.0580211,
+  "tags": {
+    "name": "Imambara",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778857,
+  "lat": 33.6231204,
+  "lon": 73.0548537,
+  "tags": {
+    "name": "Karimpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778858,
+  "lat": 33.6244689,
+  "lon": 73.0565383,
+  "tags": {
+    "name": "Krishanpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778859,
+  "lat": 33.6249523,
+  "lon": 73.0523267,
+  "tags": {
+    "name": "Sharifpura",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778860,
+  "lat": 33.6252167,
+  "lon": 73.0507205,
+  "tags": {
+    "name": "Dhoka Dalalan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778861,
+  "lat": 33.6333724,
+  "lon": 73.0599738,
+  "tags": {
+    "name": "Dhoke Sultan Muhammad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778862,
+  "lat": 33.6386291,
+  "lon": 73.0517698,
+  "tags": {
+    "name": "Dhoke Jattan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778863,
+  "lat": 33.6384461,
+  "lon": 73.0476190,
+  "tags": {
+    "name": "Dhoke Nur",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778864,
+  "lat": 33.6415259,
+  "lon": 73.0512503,
+  "tags": {
+    "name": "Dhoke Bajalian",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805778865,
+  "lat": 33.6408232,
+  "lon": 73.0493689,
+  "tags": {
+    "name": "Dhoke Najju",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7805801622,
+  "lat": 33.5736814,
+  "lon": 73.0542396,
+  "tags": {
+    "name": "Dheri Hasanabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080357,
+  "lat": 33.6221577,
+  "lon": 73.0194524,
+  "tags": {
+    "name": "یوسف کالونی",
+    "name:en": "Yousaf Colony",
+    "name:ur": "یوسف کالونی",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080554,
+  "lat": 33.6363494,
+  "lon": 73.0385378,
+  "tags": {
+    "name": "Badar Colony",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080557,
+  "lat": 33.6536015,
+  "lon": 73.0795873,
+  "tags": {
+    "name": "گلشن دادن خان",
+    "name:en": "Gulshan Daddan Khan",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 7806080558,
+  "lat": 33.6594034,
+  "lon": 73.0852559,
+  "tags": {
+    "name": "Gulistan-e-Jinnah",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 8319457715,
+  "lat": 33.7115043,
+  "lon": 73.0396002,
+  "tags": {
+    "name": "ایف-8",
+    "name:ar": "إف-8",
+    "name:en": "F-8",
+    "name:hi": "एफ-8",
+    "name:ur": "ایف-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 8523393018,
+  "lat": 33.5768844,
+  "lon": 73.2499158,
+  "tags": {
+    "name": "مکہ شہر",
+    "name:en": "Al Makka City",
+    "name:ur": "مکہ شہر",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 8887539784,
+  "lat": 33.8211465,
+  "lon": 72.8341762,
+  "tags": {
+    "name": "بھلڑتوپ",
+    "name:en": "Bhallar Top",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609064,
+  "lat": 33.7900163,
+  "lon": 72.9037157,
+  "tags": {
+    "name": "ترناوہ",
+    "name:en": "Tarnawa",
+    "name:hi": "तरनावा",
+    "place": "village",
+    "population": "1047"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609065,
+  "lat": 33.7889767,
+  "lon": 72.8521999,
+  "tags": {
+    "name": "گڑھی سیداں",
+    "name:en": "Garhi Syedan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609066,
+  "lat": 33.8046390,
+  "lon": 72.8201099,
+  "tags": {
+    "name": "احاطہ",
+    "name:en": "Ahata",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609067,
+  "lat": 33.7940634,
+  "lon": 72.8235740,
+  "tags": {
+    "name": "عثمان کھٹر ر",
+    "name:en": "Usman Khattar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609080,
+  "lat": 33.7959835,
+  "lon": 72.8021870,
+  "tags": {
+    "name": "گوہدو",
+    "name:en": "Gohdo",
+    "place": "village",
+    "population": "3272"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609101,
+  "lat": 33.7680732,
+  "lon": 72.8603626,
+  "tags": {
+    "name": "موہرا مرادو‎",
+    "name:en": "Mohra Moradu",
+    "name:hi": "मोहरा मुरादु",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887609102,
+  "lat": 33.7233394,
+  "lon": 72.8138853,
+  "tags": {
+    "name": "ڈھوک وجن",
+    "name:en": "Dhoke Wajjan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8887617219,
+  "lat": 33.7415335,
+  "lon": 72.8344708,
+  "tags": {
+    "name": "شاہپور",
+    "name:en": "Shahpur",
+    "name:hi": "शाहपुर",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8891175973,
+  "lat": 33.6681547,
+  "lon": 72.8126410,
+  "tags": {
+    "name": "ڈہوک جنڈو",
+    "name:en": "Dhoke Jandu",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8891219958,
+  "lat": 33.4637548,
+  "lon": 73.1916873,
+  "tags": {
+    "name": "بگہ شیخاں",
+    "name:en": "Bagga Shaikhan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8891219961,
+  "lat": 33.5347885,
+  "lon": 73.2778854,
+  "tags": {
+    "name": "ڈھڈوچہ",
+    "name:en": "Dadochha",
+    "name:ur": "ڈھڈوچہ",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 8998668052,
+  "lat": 33.6116096,
+  "lon": 72.9674477,
+  "tags": {
+    "name": "آئی-14",
+    "name:ar": "آي-14",
+    "name:de": "I-14",
+    "name:en": "I-14",
+    "name:es": "I-14",
+    "name:hi": "आई-14",
+    "name:ur": "آئی-14",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9073024763,
+  "lat": 33.5935779,
+  "lon": 72.9329436,
+  "tags": {
+    "name": "آئی-16",
+    "name:ar": "آئ -16",
+    "name:en": "I-16",
+    "name:hi": "आई-16",
+    "name:ur": "آئی-16",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9349088312,
+  "lat": 33.6437280,
+  "lon": 72.9919790,
+  "tags": {
+    "name": "ایچ-12",
+    "name:ar": "إتش-12",
+    "name:de": "H-12",
+    "name:es": "H-12",
+    "name:hi": "एच-12",
+    "name:ur": "ایچ-12",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9349088313,
+  "lat": 33.6366772,
+  "lon": 72.9754502,
+  "tags": {
+    "name": "ایچ-13",
+    "name:ar": "إتش-13",
+    "name:de": "H-13",
+    "name:es": "H-13",
+    "name:hi": "एच-13",
+    "name:ur": "ایچ-13",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855356,
+  "lat": 33.5139684,
+  "lon": 72.9743752,
+  "tags": {
+    "name": "ڈھوک پڑ",
+    "name:en": "Dhoke Par",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855359,
+  "lat": 33.5465539,
+  "lon": 72.9680579,
+  "tags": {
+    "name": "ڈھوک کماں خان",
+    "name:en": "Dhoke Kaman Khan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855360,
+  "lat": 33.5295370,
+  "lon": 72.9178015,
+  "tags": {
+    "name": "Pilo",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855361,
+  "lat": 33.5768419,
+  "lon": 72.8842774,
+  "tags": {
+    "name": "بجنیال",
+    "name:en": "Bajnial",
+    "name:fr": "Bajnial",
+    "name:hi": "बजनियाल",
+    "name:ur": "بجنیال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855362,
+  "lat": 33.5683503,
+  "lon": 72.8553630,
+  "tags": {
+    "name": "پنڈ رانجھا",
+    "name:en": "Pind Ranjha",
+    "name:hi": "पिंड रांझा",
+    "place": "village",
+    "wikidata": "Q7194989",
+    "wikipedia": "en:Pind Ranjha"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855363,
+  "lat": 33.5289228,
+  "lon": 72.8680266,
+  "tags": {
+    "name": "Katarian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855364,
+  "lat": 33.5324246,
+  "lon": 72.8392506,
+  "tags": {
+    "name": "Kak Chaudhry",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855365,
+  "lat": 33.5329387,
+  "lon": 72.8338239,
+  "tags": {
+    "name": "میاں رشیدہ",
+    "name:en": "Mian Rashida",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855366,
+  "lat": 33.5319768,
+  "lon": 72.8120683,
+  "tags": {
+    "name": "Pind Sultan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855367,
+  "lat": 33.5362006,
+  "lon": 72.8040332,
+  "tags": {
+    "alt_name:en": "Manewala",
+    "name": "منیانوالہ",
+    "name:en": "Manianwala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855368,
+  "lat": 33.5167628,
+  "lon": 72.8010541,
+  "tags": {
+    "alt_name:en": "Dhoke Dhillu",
+    "name": "ڈھوک ڈھلو",
+    "name:en": "Dhoke Dhullu",
+    "name:ur": "ڈھوک ڈھلو",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855371,
+  "lat": 33.5058621,
+  "lon": 72.8164745,
+  "tags": {
+    "name": "Ladhial",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855372,
+  "lat": 33.4962163,
+  "lon": 72.8105970,
+  "tags": {
+    "name": "Dhoke Millalian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855374,
+  "lat": 33.5079416,
+  "lon": 72.8824181,
+  "tags": {
+    "name": "گروٹ",
+    "name:en": "Karot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855375,
+  "lat": 33.5072688,
+  "lon": 72.8767133,
+  "tags": {
+    "name": "مورت",
+    "name:en": "Moorat",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9419855377,
+  "lat": 33.5015381,
+  "lon": 72.8754051,
+  "tags": {
+    "name": "ڈھوک پراچہ",
+    "name:en": "Dhoke Paracha",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9488769448,
+  "lat": 33.6015213,
+  "lon": 72.9520564,
+  "tags": {
+    "name": "I-15",
+    "name:en": "I-15",
+    "name:hi": "आई-15",
+    "name:ur": "15 - آئ",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489404808,
+  "lat": 33.6171887,
+  "lon": 72.9794838,
+  "tags": {
+    "name": "کوہ نور مل",
+    "name:en": "Kohinoor Mill",
+    "name:hi": "कोहिनूर मिल",
+    "name:ur": "کوہ نور مل",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489419626,
+  "lat": 33.6208077,
+  "lon": 72.9732348,
+  "tags": {
+    "name": "چشتی آباد",
+    "name:en": "Chistiabad",
+    "name:hi": "चिश्तियाबाद",
+    "name:ur": "چشتی آباد",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489440669,
+  "lat": 33.6199955,
+  "lon": 72.9636668,
+  "tags": {
+    "name": "فیصل کالونی",
+    "name:en": "Faisal Colony",
+    "name:hi": "फैसल कॉलोनी",
+    "name:ur": "فیصل کالونی",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 9489498028,
+  "lat": 33.6204227,
+  "lon": 72.9406077,
+  "tags": {
+    "name": "جھنگی سیداں",
+    "name:en": "Jhangi Sayedan",
+    "name:fa": "جهنگی سیدان",
+    "name:hi": "झंगी सैयदान",
+    "name:pnb": "جھنگی سیداں",
+    "name:ur": "جھنگی سیداں",
+    "place": "suburb",
+    "wikidata": "Q6190866",
+    "wikipedia": "ur:جھنگی سیداں"
+  }
+},
+{
+  "type": "node",
+  "id": 9490362907,
+  "lat": 33.7701394,
+  "lon": 73.1349336,
+  "tags": {
+    "name": "Rumli",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9557140172,
+  "lat": 33.8120778,
+  "lon": 72.9625604,
+  "tags": {
+    "name": "سرادھنا",
+    "name:en": "Saradna",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9557140173,
+  "lat": 33.8147722,
+  "lon": 72.9819244,
+  "tags": {
+    "name": "کھوئی کماں",
+    "name:en": "Khoi Kaman",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9557140214,
+  "lat": 33.7996004,
+  "lon": 72.9888077,
+  "tags": {
+    "alt_name:en": "Najaf Pur",
+    "name": "نجف پور",
+    "name:en": "Najafpur",
+    "name:hi": "नजफ़पुर",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 9557140215,
+  "lat": 33.8234414,
+  "lon": 72.9691633,
+  "tags": {
+    "name": "کھرالا",
+    "name:en": "Kharala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 10300115408,
+  "lat": 33.5469406,
+  "lon": 72.9455761,
+  "tags": {
+    "name": "Silver City",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 10300127535,
+  "lat": 33.5401631,
+  "lon": 72.9413499,
+  "tags": {
+    "name": "میاں محمد بخش سٹی",
+    "name:en": "Mian Muhammad Baksh City",
+    "name:pa": "ਮੀਆਂ ਮੁਹੰਮਦ ਬਖ਼ਸ਼ ਸਿਟੀ",
+    "name:pnb": "میاں محمد بخش سٹی",
+    "name:ur": "میاں محمد بخش سٹی",
+    "place": "suburb",
+    "short_name:en": "MMB City"
+  }
+},
+{
+  "type": "node",
+  "id": 10819694749,
+  "lat": 33.7698787,
+  "lon": 73.0459873,
+  "tags": {
+    "name": "تلہاڑ",
+    "name:en": "Talhaar",
+    "name:hi": "तलहाड़",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331120,
+  "lat": 33.5410328,
+  "lon": 73.1781690,
+  "tags": {
+    "alt_name:en": "Zone 5",
+    "alt_name:ur": "زون V",
+    "boundary": "administrative",
+    "name": "زون ۵",
+    "name:en": "Zone V",
+    "name:ur": "زون ۵",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331121,
+  "lat": 33.6447410,
+  "lon": 73.1650142,
+  "tags": {
+    "alt_name:en": "Zone 4",
+    "alt_name:ur": "زون IV",
+    "boundary": "administrative",
+    "name": "زون ۴",
+    "name:en": "Zone IV",
+    "name:ur": "زون ۴",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331122,
+  "lat": 33.6449331,
+  "lon": 72.8906348,
+  "tags": {
+    "boundary": "administrative",
+    "name": "زون 2",
+    "name:de": "Zone 2",
+    "name:en": "Zone 2",
+    "name:fr": "Zone 2",
+    "name:ur": "زون 2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11201331123,
+  "lat": 33.6616459,
+  "lon": 72.9868673,
+  "tags": {
+    "boundary": "administrative",
+    "name": "زون 1",
+    "name:de": "Zone 1",
+    "name:en": "Zone 1",
+    "name:fr": "Zone 1",
+    "name:ur": "زون 1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 11215003141,
+  "lat": 33.6028770,
+  "lon": 72.9974908,
+  "tags": {
+    "addr:street": "Friends Colony Street Nom 2",
+    "name": "Friends Colony Street No. 2",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11217378305,
+  "lat": 33.5300700,
+  "lon": 73.1736117,
+  "tags": {
+    "addr:street": "Sector G, DHA Phase 2, Islamabad.",
+    "name": "Sector G, DHA Phase 2, Islamabad",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11683077317,
+  "lat": 33.5090807,
+  "lon": 72.8327780,
+  "tags": {
+    "name": "Pothwarian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11683077374,
+  "lat": 33.5198542,
+  "lon": 72.8091572,
+  "tags": {
+    "name": "Dhoke Mulyaar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11685413903,
+  "lat": 33.4521128,
+  "lon": 73.0230099,
+  "tags": {
+    "name": "Jabbar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11685413935,
+  "lat": 33.4528768,
+  "lon": 73.0314544,
+  "tags": {
+    "name": "Dhoke Gujjran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226603,
+  "lat": 33.7275136,
+  "lon": 73.2287922,
+  "tags": {
+    "name": "اٹھال",
+    "name:en": "Athal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226604,
+  "lat": 33.7416320,
+  "lon": 73.2669723,
+  "tags": {
+    "name": "پرانا محلہ",
+    "name:en": "Purana Mohalla",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226605,
+  "lat": 33.7270772,
+  "lon": 73.2806639,
+  "tags": {
+    "name": "جنڈالہ",
+    "name:en": "Jandala",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226623,
+  "lat": 33.6995769,
+  "lon": 73.2406434,
+  "tags": {
+    "name": "Dhoke Jandi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226624,
+  "lat": 33.7125056,
+  "lon": 73.2419896,
+  "tags": {
+    "name": "پنڈ بیگوال",
+    "name:en": "Pind Begwal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689226625,
+  "lat": 33.6925646,
+  "lon": 73.1585381,
+  "tags": {
+    "name": "موہڑہ نور",
+    "name:en": "Mohra Noor",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689553077,
+  "lat": 33.5989530,
+  "lon": 73.2934324,
+  "tags": {
+    "name": "Dangor Syedan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689553078,
+  "lat": 33.5941632,
+  "lon": 73.2965118,
+  "tags": {
+    "name": "Dangor",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689553080,
+  "lat": 33.5795990,
+  "lon": 73.2939230,
+  "tags": {
+    "name": "Panyali Syedan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689553081,
+  "lat": 33.5680707,
+  "lon": 73.2711752,
+  "tags": {
+    "name": "Chak Kamdar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581309,
+  "lat": 33.5480084,
+  "lon": 73.2198089,
+  "tags": {
+    "name": "Hundamal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581310,
+  "lat": 33.5501840,
+  "lon": 73.2272201,
+  "tags": {
+    "name": "Kangota Gujran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581311,
+  "lat": 33.5559807,
+  "lon": 73.2390990,
+  "tags": {
+    "name": "Her Do Gher",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581312,
+  "lat": 33.5583168,
+  "lon": 73.2563393,
+  "tags": {
+    "name": "Miana Thub",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581313,
+  "lat": 33.5421527,
+  "lon": 73.2684986,
+  "tags": {
+    "name": "Sarwal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581314,
+  "lat": 33.5369393,
+  "lon": 73.2603165,
+  "tags": {
+    "name": "ڈھوک کاک",
+    "name:en": "Dhoke Kaak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581335,
+  "lat": 33.5538688,
+  "lon": 73.2783723,
+  "tags": {
+    "name": "Chatro",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581690,
+  "lat": 33.5446772,
+  "lon": 73.2808252,
+  "tags": {
+    "name": "Mughal Pari",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581696,
+  "lat": 33.5426700,
+  "lon": 73.2763830,
+  "tags": {
+    "name": "Mohra Rajgan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581697,
+  "lat": 33.5341273,
+  "lon": 73.2548660,
+  "tags": {
+    "name": "Mohra Gulab Shah",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581698,
+  "lat": 33.5363635,
+  "lon": 73.2530260,
+  "tags": {
+    "name": "ڈھوک ملکاں",
+    "name:en": "Dhok Malkan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 11689581699,
+  "lat": 33.5350699,
+  "lon": 73.2475991,
+  "tags": {
+    "name": "Dhoke Firoze Khan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13071771890,
+  "lat": 33.4510380,
+  "lon": 73.1649428,
+  "tags": {
+    "name": "چک خاص",
+    "name:en": "Chak Khas",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13071771891,
+  "lat": 33.4533955,
+  "lon": 73.1805937,
+  "tags": {
+    "name": "چھوٹا میرا",
+    "name:en": "Chota Maira",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13104340180,
+  "lat": 33.4529043,
+  "lon": 73.0997426,
+  "tags": {
+    "name": "Mohra Laghal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13104340181,
+  "lat": 33.4501509,
+  "lon": 73.0930571,
+  "tags": {
+    "name": "Bagh Rajgan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13104614005,
+  "lat": 33.5525868,
+  "lon": 72.9585214,
+  "tags": {
+    "name": "ڈھوک حمید مغل",
+    "name:en": "Dhoke Hameed Mughal",
+    "name:hi": "ढोक हमीद मुग़ल",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13243711349,
+  "lat": 33.6132190,
+  "lon": 73.1167428,
+  "tags": {
+    "name": "Dhoke Lalyal",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243749766,
+  "lat": 33.6126717,
+  "lon": 73.1200714,
+  "tags": {
+    "name": "Sangar Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243758421,
+  "lat": 33.6144245,
+  "lon": 73.1197602,
+  "tags": {
+    "name": "Azeem Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243762407,
+  "lat": 33.6170401,
+  "lon": 73.1191889,
+  "tags": {
+    "name": "Shaheen Town Phase-II",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13243768806,
+  "lat": 33.6103218,
+  "lon": 73.1222333,
+  "tags": {
+    "name": "Shaheen Town",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247805855,
+  "lat": 33.6193752,
+  "lon": 73.1164850,
+  "tags": {
+    "name": "Fazaia Colony",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247821873,
+  "lat": 33.6139519,
+  "lon": 73.1141354,
+  "tags": {
+    "name": "Dhoke Gangal",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247822381,
+  "lat": 33.6223189,
+  "lon": 73.1140003,
+  "tags": {
+    "name": "Shifa Society",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13247849603,
+  "lat": 33.6218901,
+  "lon": 73.1104812,
+  "tags": {
+    "name": "نصاح ٹاؤن",
+    "name:en": "Nussah Town",
+    "name:hi": "नुसाह टाउन",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13251927626,
+  "lat": 33.5012685,
+  "lon": 73.0872635,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 8",
+    "name:en": "Bahria Town Phase-8",
+    "name:hi": "बहरिया टाउन फेज़-8",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13251927627,
+  "lat": 33.5599548,
+  "lon": 73.1194888,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 2",
+    "name:en": "Bahria Town Phase 2",
+    "name:hi": "बहरिया टाउन फेज़-2",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13251927628,
+  "lat": 33.5701202,
+  "lon": 73.1163357,
+  "tags": {
+    "name": "بحریہ ٹاؤن فیز 1",
+    "name:en": "Bahria Town Phase 1",
+    "name:hi": "बहरिया टाउन फेज़-1",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 13417235348,
+  "lat": 33.4511479,
+  "lon": 73.2925204,
+  "tags": {
+    "name": "موہڑہ نجار",
+    "name:en": "Mohra Najjar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13417270083,
+  "lat": 33.4683274,
+  "lon": 73.2668146,
+  "tags": {
+    "name": "مجید آباد",
+    "name:en": "Majeedabad",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13898056580,
+  "lat": 33.4619767,
+  "lon": 73.2825528,
+  "tags": {
+    "name": "ڈھوک ملک",
+    "name:en": "Dhoke Malik",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13898056581,
+  "lat": 33.4575395,
+  "lon": 73.2742413,
+  "tags": {
+    "name": "بٹر",
+    "name:en": "Butter",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13898056582,
+  "lat": 33.4588977,
+  "lon": 73.2687060,
+  "tags": {
+    "name": "موہڑہ میراں",
+    "name:en": "Mohra Meeran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 13898056584,
+  "lat": 33.4597469,
+  "lon": 73.2984170,
+  "tags": {
+    "name": "اراضی بندی",
+    "name:en": "Arazi Bandi",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14041140704,
+  "lat": 33.6255166,
+  "lon": 72.8508441,
+  "tags": {
+    "name": "Halka",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14041140705,
+  "lat": 33.5980723,
+  "lon": 72.8768515,
+  "tags": {
+    "name": "Phamra",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14041150001,
+  "lat": 33.5843836,
+  "lon": 73.0232039,
+  "tags": {
+    "name": "Lakhan Qasbati",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14067836133,
+  "lat": 33.6720090,
+  "lon": 73.1405511,
+  "tags": {
+    "addr:city": "Islamabad",
+    "addr:suburb": "Chak Shahzad",
+    "name": "شہزاد ٹاؤن",
+    "name:en": "Shahzad Town",
+    "name:ur": "شہزاد ٹاؤن",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 14071164647,
+  "lat": 33.7512196,
+  "lon": 73.1730496,
+  "tags": {
+    "name": "کوٹ ہتھیال",
+    "name:en": "Kot Hathial",
+    "name:ur": "کوٹ ہتھیال",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14071197685,
+  "lat": 33.7269913,
+  "lon": 73.1721099,
+  "tags": {
+    "name": "Dhok Jilani",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14071197686,
+  "lat": 33.7284078,
+  "lon": 73.1457786,
+  "tags": {
+    "alt_name:en": "Malpur",
+    "name": "مل پور",
+    "name:en": "Mal Pur",
+    "name:ur": "مل پور",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267918,
+  "lat": 33.7659765,
+  "lon": 73.1725354,
+  "tags": {
+    "name": "Mandla",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267919,
+  "lat": 33.7689290,
+  "lon": 73.1836410,
+  "tags": {
+    "name": "Subban",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267920,
+  "lat": 33.7855747,
+  "lon": 73.1788967,
+  "tags": {
+    "name": "Arra",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267921,
+  "lat": 33.7811607,
+  "lon": 73.1607036,
+  "tags": {
+    "name": "Shahdara Khurd",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267924,
+  "lat": 33.7472930,
+  "lon": 73.2202377,
+  "tags": {
+    "name": "Phulgaran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072267926,
+  "lat": 33.7393191,
+  "lon": 73.2091227,
+  "tags": {
+    "name": "Bun Bagh",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072313527,
+  "lat": 33.7086705,
+  "lon": 73.2145290,
+  "tags": {
+    "name": "Maloot",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072313529,
+  "lat": 33.6838005,
+  "lon": 73.1602399,
+  "tags": {
+    "name": "New Mal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072313530,
+  "lat": 33.6815416,
+  "lon": 73.1786381,
+  "tags": {
+    "name": "Kuri",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072336902,
+  "lat": 33.6760595,
+  "lon": 73.1852639,
+  "tags": {
+    "name": "Muhrian",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072359394,
+  "lat": 33.6393777,
+  "lon": 73.1092686,
+  "tags": {
+    "name": "New Shakrial",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371316,
+  "lat": 33.6309638,
+  "lon": 73.1157297,
+  "tags": {
+    "name": "Khana Kak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371317,
+  "lat": 33.6315040,
+  "lon": 73.1250174,
+  "tags": {
+    "name": "Khana Dak",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371318,
+  "lat": 33.6412432,
+  "lon": 73.1535850,
+  "tags": {
+    "name": "Tarlai Kalan",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371320,
+  "lat": 33.6304049,
+  "lon": 73.1535939,
+  "tags": {
+    "name": "Soudra",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371323,
+  "lat": 33.6419115,
+  "lon": 73.1685188,
+  "tags": {
+    "name": "Tar Mary",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371324,
+  "lat": 33.6510502,
+  "lon": 73.1659092,
+  "tags": {
+    "name": "Tamma",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371325,
+  "lat": 33.6529667,
+  "lon": 73.1797878,
+  "tags": {
+    "name": "Pir Sohawa",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371327,
+  "lat": 33.6469789,
+  "lon": 73.2094687,
+  "tags": {
+    "name": "Saknal",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371329,
+  "lat": 33.6425251,
+  "lon": 73.1924908,
+  "tags": {
+    "name": "Panjguran",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371330,
+  "lat": 33.6433593,
+  "lon": 73.1846183,
+  "tags": {
+    "name": "Ali Pur",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072371331,
+  "lat": 33.6402440,
+  "lon": 73.1870107,
+  "tags": {
+    "name": "Baba Noor",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14072426624,
+  "lat": 33.6654444,
+  "lon": 73.1538000,
+  "tags": {
+    "name": "Chatta Bakhtawar",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14109204344,
+  "lat": 33.7312026,
+  "lon": 73.1785012,
+  "tags": {
+    "name": "Kurang",
+    "place": "village"
+  }
+},
+{
+  "type": "node",
+  "id": 14298965297,
+  "lat": 33.6319151,
+  "lon": 72.9385568,
+  "tags": {
+    "name": "26 Number Chungi",
+    "place": "quarter"
+  }
+}
+
+  ]
+}

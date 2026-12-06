@@ -1,0 +1,30 @@
+{
+ "x:maroof": {
+  "lat": "33.6974652",
+  "lon": "73.0118292",
+  "osm_type": "way",
+  "osm_id": 556277383,
+  "display_name": "Maroof International Hospital, 10th Avenue, ایف-10, اسلام آباد, زون 1, وفاقی دارالحکومت اسلام آباد, 44000, پاکستان"
+ },
+ "x:bbh": {
+  "lat": "33.6269891",
+  "lon": "73.0712900",
+  "osm_type": "way",
+  "osm_id": 23013910,
+  "display_name": "Benazir Bhutto Hospital, Chandni Chowk, Chandni Chowk Flyover, Ahmadpura, فیروز پور محلہ, چاہ سلطان, بلدیہ عظمی راولپنڈی, تحصیل راولپنڈی شہر, ضلع راولپنڈی, راولپنڈی ڈویژن, پنجاب, 46300, پاکستان"
+ },
+ "x:children-pims": {
+  "lat": "33.7052943",
+  "lon": "73.0556601",
+  "osm_type": "node",
+  "osm_id": 12476007297,
+  "display_name": "Children Hospital, Service Road East G8, جی-8/3, اسلام آباد, زون 1, وفاقی دارالحکومت اسلام آباد, 44000, پاکستان"
+ },
+ "x:rmu": {
+  "lat": "33.6027230",
+  "lon": "73.0684378",
+  "osm_type": "node",
+  "osm_id": 254766152,
+  "display_name": "Rawalpindi Medical College, Tipu Road, آریہ محلہ, پرانا شہر, بلدیہ عظمی راولپنڈی, تحصیل راولپنڈی شہر, ضلع راولپنڈی, راولپنڈی ڈویژن, پنجاب, 46000, پاکستان"
+ }
+}

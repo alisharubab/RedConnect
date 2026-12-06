@@ -1,0 +1,625 @@
+{
+ "meta": {
+  "source": "OpenStreetMap contributors (ODbL), place nodes",
+  "note": "Centroids are approximate. Used only to place donors on the map."
+ },
+ "areas": [
+  {
+   "id": "islamabad-bahria-town",
+   "name": "Bahria Town",
+   "city": "Islamabad",
+   "lat": 33.55022,
+   "lng": 73.12394
+  },
+  {
+   "id": "islamabad-bahria-town-phase-4",
+   "name": "Bahria Town Phase 4",
+   "city": "Islamabad",
+   "lat": 33.55038,
+   "lng": 73.12564,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-bani-gala",
+   "name": "Bani Gala",
+   "city": "Islamabad",
+   "lat": 33.71006,
+   "lng": 73.1536
+  },
+  {
+   "id": "islamabad-bhara-kahu",
+   "name": "Bhara Kahu",
+   "city": "Islamabad",
+   "lat": 33.7559,
+   "lng": 73.20991,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-blue-area",
+   "name": "Blue Area",
+   "city": "Islamabad",
+   "lat": 33.72205,
+   "lng": 73.07879
+  },
+  {
+   "id": "islamabad-chak-shahzad",
+   "name": "Chak Shahzad",
+   "city": "Islamabad",
+   "lat": 33.66426,
+   "lng": 73.14
+  },
+  {
+   "id": "islamabad-d-12",
+   "name": "D-12",
+   "city": "Islamabad",
+   "lat": 33.70181,
+   "lng": 72.94862
+  },
+  {
+   "id": "islamabad-dha-phase-ii",
+   "name": "DHA Phase II",
+   "city": "Islamabad",
+   "lat": 33.54167,
+   "lng": 73.15245,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-e-11",
+   "name": "E-11",
+   "city": "Islamabad",
+   "lat": 33.69512,
+   "lng": 72.97242
+  },
+  {
+   "id": "islamabad-e-8",
+   "name": "E-8",
+   "city": "Islamabad",
+   "lat": 33.72189,
+   "lng": 73.03492
+  },
+  {
+   "id": "islamabad-e-9",
+   "name": "E-9",
+   "city": "Islamabad",
+   "lat": 33.71553,
+   "lng": 73.02007
+  },
+  {
+   "id": "islamabad-f-10",
+   "name": "F-10",
+   "city": "Islamabad",
+   "lat": 33.69182,
+   "lng": 73.00668
+  },
+  {
+   "id": "islamabad-f-11",
+   "name": "F-11",
+   "city": "Islamabad",
+   "lat": 33.68439,
+   "lng": 72.98954
+  },
+  {
+   "id": "islamabad-f-17",
+   "name": "F-17",
+   "city": "Islamabad",
+   "lat": 33.63128,
+   "lng": 72.88028
+  },
+  {
+   "id": "islamabad-f-5",
+   "name": "F-5",
+   "city": "Islamabad",
+   "lat": 33.73221,
+   "lng": 73.08878
+  },
+  {
+   "id": "islamabad-f-6",
+   "name": "F-6",
+   "city": "Islamabad",
+   "lat": 33.72862,
+   "lng": 73.07352
+  },
+  {
+   "id": "islamabad-f-7",
+   "name": "F-7",
+   "city": "Islamabad",
+   "lat": 33.72043,
+   "lng": 73.05612
+  },
+  {
+   "id": "islamabad-f-7-4",
+   "name": "F-7/4",
+   "city": "Islamabad",
+   "lat": 33.72217,
+   "lng": 73.06391,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-f-8",
+   "name": "F-8",
+   "city": "Islamabad",
+   "lat": 33.7115,
+   "lng": 73.0396
+  },
+  {
+   "id": "islamabad-g-10",
+   "name": "G-10",
+   "city": "Islamabad",
+   "lat": 33.67772,
+   "lng": 73.0187
+  },
+  {
+   "id": "islamabad-g-11",
+   "name": "G-11",
+   "city": "Islamabad",
+   "lat": 33.66872,
+   "lng": 72.99874
+  },
+  {
+   "id": "islamabad-g-13",
+   "name": "G-13",
+   "city": "Islamabad",
+   "lat": 33.65145,
+   "lng": 72.96207
+  },
+  {
+   "id": "islamabad-g-15",
+   "name": "G-15",
+   "city": "Islamabad",
+   "lat": 33.63263,
+   "lng": 72.92302
+  },
+  {
+   "id": "islamabad-g-16",
+   "name": "G-16",
+   "city": "Islamabad",
+   "lat": 33.62635,
+   "lng": 72.91467
+  },
+  {
+   "id": "islamabad-g-4",
+   "name": "G-4",
+   "city": "Islamabad",
+   "lat": 33.7299,
+   "lng": 73.12742
+  },
+  {
+   "id": "islamabad-g-5",
+   "name": "G-5",
+   "city": "Islamabad",
+   "lat": 33.72081,
+   "lng": 73.09826
+  },
+  {
+   "id": "islamabad-g-6",
+   "name": "G-6",
+   "city": "Islamabad",
+   "lat": 33.71543,
+   "lng": 73.08564
+  },
+  {
+   "id": "islamabad-g-7",
+   "name": "G-7",
+   "city": "Islamabad",
+   "lat": 33.7066,
+   "lng": 73.06902
+  },
+  {
+   "id": "islamabad-g-8",
+   "name": "G-8",
+   "city": "Islamabad",
+   "lat": 33.69668,
+   "lng": 73.0509
+  },
+  {
+   "id": "islamabad-g-8-3",
+   "name": "G-8/3",
+   "city": "Islamabad",
+   "lat": 33.70231,
+   "lng": 73.05395,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-g-9",
+   "name": "G-9",
+   "city": "Islamabad",
+   "lat": 33.69144,
+   "lng": 73.03072
+  },
+  {
+   "id": "islamabad-g-9-1",
+   "name": "G-9/1",
+   "city": "Islamabad",
+   "lat": 33.68113,
+   "lng": 73.02868,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-g-9-3",
+   "name": "G-9/3",
+   "city": "Islamabad",
+   "lat": 33.69633,
+   "lng": 73.04191,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-ghauri-town-phase-1",
+   "name": "Ghauri Town Phase 1",
+   "city": "Islamabad",
+   "lat": 33.63139,
+   "lng": 73.11732,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-h-10",
+   "name": "H-10",
+   "city": "Islamabad",
+   "lat": 33.66253,
+   "lng": 73.02549
+  },
+  {
+   "id": "islamabad-h-11",
+   "name": "H-11",
+   "city": "Islamabad",
+   "lat": 33.65439,
+   "lng": 73.00915
+  },
+  {
+   "id": "islamabad-h-8",
+   "name": "H-8",
+   "city": "Islamabad",
+   "lat": 33.68031,
+   "lng": 73.06205
+  },
+  {
+   "id": "islamabad-h-9",
+   "name": "H-9",
+   "city": "Islamabad",
+   "lat": 33.67276,
+   "lng": 73.04437
+  },
+  {
+   "id": "islamabad-i-10",
+   "name": "I-10",
+   "city": "Islamabad",
+   "lat": 33.64821,
+   "lng": 73.03692
+  },
+  {
+   "id": "islamabad-i-11",
+   "name": "I-11",
+   "city": "Islamabad",
+   "lat": 33.64067,
+   "lng": 73.02069
+  },
+  {
+   "id": "islamabad-i-14",
+   "name": "I-14",
+   "city": "Islamabad",
+   "lat": 33.61161,
+   "lng": 72.96745
+  },
+  {
+   "id": "islamabad-i-15",
+   "name": "I-15",
+   "city": "Islamabad",
+   "lat": 33.60152,
+   "lng": 72.95206
+  },
+  {
+   "id": "islamabad-i-16",
+   "name": "I-16",
+   "city": "Islamabad",
+   "lat": 33.59358,
+   "lng": 72.93294
+  },
+  {
+   "id": "islamabad-i-9",
+   "name": "I-9",
+   "city": "Islamabad",
+   "lat": 33.65755,
+   "lng": 73.05556
+  },
+  {
+   "id": "islamabad-jagiot",
+   "name": "Jagiot",
+   "city": "Islamabad",
+   "lat": 33.67378,
+   "lng": 73.21302
+  },
+  {
+   "id": "islamabad-jinnah-garden",
+   "name": "Jinnah Garden",
+   "city": "Islamabad",
+   "lat": 33.568,
+   "lng": 73.17486
+  },
+  {
+   "id": "islamabad-mohra-noor",
+   "name": "Mohra Noor",
+   "city": "Islamabad",
+   "lat": 33.69256,
+   "lng": 73.15854
+  },
+  {
+   "id": "islamabad-naval-anchorage",
+   "name": "Naval Anchorage",
+   "city": "Islamabad",
+   "lat": 33.56958,
+   "lng": 73.19592
+  },
+  {
+   "id": "islamabad-pind-begwal",
+   "name": "Pind Begwal",
+   "city": "Islamabad",
+   "lat": 33.71251,
+   "lng": 73.24199
+  },
+  {
+   "id": "islamabad-police-foundation",
+   "name": "Police Foundation",
+   "city": "Islamabad",
+   "lat": 33.56635,
+   "lng": 73.1337,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-rawat",
+   "name": "Rawat",
+   "city": "Islamabad",
+   "lat": 33.49684,
+   "lng": 73.19443
+  },
+  {
+   "id": "islamabad-soan-garden",
+   "name": "Soan Garden",
+   "city": "Islamabad",
+   "lat": 33.56253,
+   "lng": 73.1535
+  },
+  {
+   "id": "islamabad-tarnol",
+   "name": "Tarnol",
+   "city": "Islamabad",
+   "lat": 33.65093,
+   "lng": 72.91041
+  },
+  {
+   "id": "islamabad-zone-iv",
+   "name": "Zone IV",
+   "city": "Islamabad",
+   "lat": 33.65372,
+   "lng": 73.17975,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-12",
+   "name": "ایچ-12",
+   "city": "Islamabad",
+   "lat": 33.64412,
+   "lng": 72.99787,
+   "from": "hospital_label"
+  },
+  {
+   "id": "islamabad-13",
+   "name": "ایچ-13",
+   "city": "Islamabad",
+   "lat": 33.62481,
+   "lng": 72.97283,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-afandi-colony",
+   "name": "Afandi Colony",
+   "city": "Rawalpindi",
+   "lat": 33.63594,
+   "lng": 73.07703,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-ahmadpura",
+   "name": "Ahmadpura",
+   "city": "Rawalpindi",
+   "lat": 33.62699,
+   "lng": 73.07129,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-airport-housing-society",
+   "name": "Airport Housing Society",
+   "city": "Rawalpindi",
+   "lat": 33.5941,
+   "lng": 73.13074
+  },
+  {
+   "id": "rawalpindi-arya-mohallah",
+   "name": "Arya Mohallah",
+   "city": "Rawalpindi",
+   "lat": 33.60272,
+   "lng": 73.06844,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-bahria-town-phase-8",
+   "name": "Bahria Town Phase-8",
+   "city": "Rawalpindi",
+   "lat": 33.49219,
+   "lng": 73.10005,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-civil-lines",
+   "name": "Civil Lines",
+   "city": "Rawalpindi",
+   "lat": 33.58022,
+   "lng": 73.0499,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-dhoke-hassu",
+   "name": "Dhoke Hassu",
+   "city": "Rawalpindi",
+   "lat": 33.62537,
+   "lng": 73.03511
+  },
+  {
+   "id": "rawalpindi-dhoke-hukamdad",
+   "name": "Dhoke Hukamdad",
+   "city": "Rawalpindi",
+   "lat": 33.61559,
+   "lng": 73.08064,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-dhoke-mangtal",
+   "name": "Dhoke Mangtal",
+   "city": "Rawalpindi",
+   "lat": 33.61914,
+   "lng": 73.03409,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-dhoke-tahlian",
+   "name": "Dhoke Tahlian",
+   "city": "Rawalpindi",
+   "lat": 33.63386,
+   "lng": 73.07792,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-eid-gah",
+   "name": "Eid Gah",
+   "city": "Rawalpindi",
+   "lat": 33.62615,
+   "lng": 73.05345,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-faizabad",
+   "name": "Faizabad",
+   "city": "Rawalpindi",
+   "lat": 33.66216,
+   "lng": 73.08344
+  },
+  {
+   "id": "rawalpindi-gulistan-colony",
+   "name": "Gulistan Colony",
+   "city": "Rawalpindi",
+   "lat": 33.57071,
+   "lng": 73.09205
+  },
+  {
+   "id": "rawalpindi-gulzar-e-quaid",
+   "name": "Gulzar-e-Quaid",
+   "city": "Rawalpindi",
+   "lat": 33.59891,
+   "lng": 73.13004
+  },
+  {
+   "id": "rawalpindi-jhanda",
+   "name": "Jhanda",
+   "city": "Rawalpindi",
+   "lat": 33.59247,
+   "lng": 73.06586,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-kamran-chowk",
+   "name": "Kamran Chowk",
+   "city": "Rawalpindi",
+   "lat": 33.59827,
+   "lng": 73.04612,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-mcgregor-lines",
+   "name": "McGregor Lines",
+   "city": "Rawalpindi",
+   "lat": 33.61018,
+   "lng": 73.0855,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-meharabad",
+   "name": "Meharabad",
+   "city": "Rawalpindi",
+   "lat": 33.60858,
+   "lng": 73.0119,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-nanakpura",
+   "name": "Nanakpura",
+   "city": "Rawalpindi",
+   "lat": 33.61265,
+   "lng": 73.05298,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-palm-city",
+   "name": "Palm City",
+   "city": "Rawalpindi",
+   "lat": 33.5732,
+   "lng": 73.10637,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-pia-colony",
+   "name": "Pia Colony",
+   "city": "Rawalpindi",
+   "lat": 33.59805,
+   "lng": 73.02376,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-raja-bazaar",
+   "name": "Raja Bazaar",
+   "city": "Rawalpindi",
+   "lat": 33.61231,
+   "lng": 73.05634
+  },
+  {
+   "id": "rawalpindi-saddar",
+   "name": "Saddar",
+   "city": "Rawalpindi",
+   "lat": 33.59541,
+   "lng": 73.05125
+  },
+  {
+   "id": "rawalpindi-satellite-town",
+   "name": "Satellite Town",
+   "city": "Rawalpindi",
+   "lat": 33.6384,
+   "lng": 73.06969
+  },
+  {
+   "id": "rawalpindi-satellite-town-f-block",
+   "name": "Satellite Town F Block",
+   "city": "Rawalpindi",
+   "lat": 33.64065,
+   "lng": 73.05694,
+   "from": "hospital_label"
+  },
+  {
+   "id": "rawalpindi-shakrial",
+   "name": "Shakrial",
+   "city": "Rawalpindi",
+   "lat": 33.63912,
+   "lng": 73.09977
+  },
+  {
+   "id": "rawalpindi-shamsabad",
+   "name": "Shamsabad",
+   "city": "Rawalpindi",
+   "lat": 33.65171,
+   "lng": 73.08145
+  },
+  {
+   "id": "rawalpindi-westridge",
+   "name": "Westridge",
+   "city": "Rawalpindi",
+   "lat": 33.60947,
+   "lng": 73.02218
+  }
+ ]
+}
