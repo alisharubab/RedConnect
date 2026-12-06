@@ -1,0 +1,14 @@
+# Optional: local Postgres. The API also runs on SQLite with no Docker (see .env.example).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: redconnect
+      POSTGRES_PASSWORD: redconnect
+      POSTGRES_DB: redconnect
+    ports:
+      - "5432:5432"
+    volumes:
+      - redconnect_pg:/var/lib/postgresql/data
+volumes:
+  redconnect_pg:
