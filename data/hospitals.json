@@ -1,0 +1,1996 @@
+{
+  "meta": {
+    "generated": "2026-12-06",
+    "service_area": "Islamabad Capital Territory and Rawalpindi urban area",
+    "city_rule": "Islamabad = inside the ICT boundary polygon; Rawalpindi = outside it but inside the Rawalpindi urban box",
+    "verified_means": "name and coordinates checked against map data; not surveyed on the ground",
+    "source": "OpenStreetMap contributors (ODbL) via Overpass and Nominatim",
+    "license": "ODbL 1.0, https://www.openstreetmap.org/copyright",
+    "count": 97
+  },
+  "hospitals": [
+    {
+      "id": "ali-medical",
+      "name": "Ali Medical Centre",
+      "short_name": "Ali Medical",
+      "aliases": [
+        "Ali Medical",
+        "Ali Medical Center",
+        "Ali Medical Centre",
+        "Ali Medical F-8",
+        "علی میڈیکل",
+        "علی میڈیکل سینٹر"
+      ],
+      "city": "Islamabad",
+      "area": "F-8",
+      "lat": 33.710474,
+      "lng": 73.041764,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n240218764"
+      }
+    },
+    {
+      "id": "capital-hospital",
+      "name": "Capital Hospital (CDA Hospital)",
+      "short_name": "Capital Hospital",
+      "aliases": [
+        "CDA",
+        "CDA Hospital",
+        "Capital Hospital",
+        "Capital hospital Islamabad",
+        "سی ڈی اے ہسپتال",
+        "کیپیٹل ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-6",
+      "lat": 33.716631,
+      "lng": 73.079999,
+      "type": "federal",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23635809"
+      }
+    },
+    {
+      "id": "pims-children",
+      "name": "Children's Hospital PIMS",
+      "short_name": "PIMS Children's",
+      "aliases": [
+        "Children Hospital Islamabad",
+        "Children Hospital PIMS",
+        "Children's Hospital Islamabad",
+        "PIMS Children",
+        "PIMS Children's Hospital",
+        "چلڈرن ہسپتال اسلام آباد"
+      ],
+      "city": "Islamabad",
+      "area": "G-8/3",
+      "lat": 33.705294,
+      "lng": 73.05566,
+      "type": "federal",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "nominatim",
+        "id": "node/12476007297"
+      }
+    },
+    {
+      "id": "akbar-niazi",
+      "name": "Dr. Akbar Niazi Teaching Hospital",
+      "short_name": "Niazi Hospital",
+      "aliases": [
+        "Akbar Niazi",
+        "Akbar Niazi Hospital",
+        "Niazi Hospital",
+        "Niazi Teaching Hospital",
+        "اکبر نیازی ہسپتال",
+        "نیازی ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "Bhara Kahu",
+      "lat": 33.7559,
+      "lng": 73.209906,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w1472917062"
+      }
+    },
+    {
+      "id": "polyclinic",
+      "name": "Federal Government Polyclinic Hospital",
+      "short_name": "Polyclinic",
+      "aliases": [
+        "FGPC",
+        "Federal Government Polyclinic",
+        "Federal Polyclinic",
+        "Poly Clinic",
+        "Poly Clinic Hospital",
+        "Polyclinic",
+        "Polyclinic Hospital",
+        "پولی کلینک",
+        "پولی کلینک ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-6",
+      "lat": 33.721101,
+      "lng": 73.082805,
+      "type": "federal",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n253018400"
+      }
+    },
+    {
+      "id": "kulsum",
+      "name": "Kulsum International Hospital",
+      "short_name": "Kulsum",
+      "aliases": [
+        "Kulsoom",
+        "Kulsoom International",
+        "Kulsum",
+        "Kulsum Hospital",
+        "Kulsum International",
+        "کلثوم",
+        "کلثوم انٹرنیشنل ہسپتال",
+        "کلثوم ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "F-6",
+      "lat": 33.718091,
+      "lng": 73.072752,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4954775564"
+      }
+    },
+    {
+      "id": "maroof",
+      "name": "Maroof International Hospital",
+      "short_name": "Maroof",
+      "aliases": [
+        "Maroof",
+        "Maroof F-10",
+        "Maroof Hospital",
+        "Maroof International",
+        "Marouf",
+        "معروف",
+        "معروف انٹرنیشنل ہسپتال",
+        "معروف ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "F-10",
+      "lat": 33.697465,
+      "lng": 73.011829,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "nominatim",
+        "id": "way/556277383"
+      }
+    },
+    {
+      "id": "nescom",
+      "name": "NESCOM Hospital",
+      "short_name": "NESCOM",
+      "aliases": [
+        "NESCOM",
+        "NESCOM Hospital"
+      ],
+      "city": "Islamabad",
+      "area": "H-11",
+      "lat": 33.649037,
+      "lng": 73.017412,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2656259979"
+      }
+    },
+    {
+      "id": "nori",
+      "name": "Nori Hospital",
+      "short_name": "Nori",
+      "aliases": [
+        "Nori",
+        "Nori Hospital",
+        "نوری",
+        "نوری ہسپتال",
+        "نوری ہسپتال اسلام آباد"
+      ],
+      "city": "Islamabad",
+      "area": "G-8/3",
+      "lat": 33.699421,
+      "lng": 73.053552,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w22999246"
+      }
+    },
+    {
+      "id": "paec-general",
+      "name": "PAEC General Hospital",
+      "short_name": "PAEC",
+      "aliases": [
+        "PAEC",
+        "PAEC General Hospital",
+        "PAEC Hospital"
+      ],
+      "city": "Islamabad",
+      "area": "H-11",
+      "lat": 33.652225,
+      "lng": 73.015869,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4715980289"
+      }
+    },
+    {
+      "id": "paf-hospital",
+      "name": "PAF Hospital Islamabad",
+      "short_name": "PAF Hospital",
+      "aliases": [
+        "PAF Hospital",
+        "PAF Hospital E-9",
+        "PAF Hospital Islamabad"
+      ],
+      "city": "Islamabad",
+      "area": "E-9",
+      "lat": 33.715618,
+      "lng": 73.017044,
+      "type": "military",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n312719028"
+      }
+    },
+    {
+      "id": "pims",
+      "name": "Pakistan Institute of Medical Sciences (PIMS)",
+      "short_name": "PIMS",
+      "aliases": [
+        "PIMS",
+        "PIMS G-8",
+        "Pakistan Institute for Medical Sciences",
+        "Pakistan Institute of Medical Sciences",
+        "Pims Islamabad",
+        "Pims hospital",
+        "پاکستان انسٹی ٹیوٹ آف میڈیکل سائنسز",
+        "پمز",
+        "پمز اسلام آباد",
+        "پمز ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-8/3",
+      "lat": 33.702206,
+      "lng": 73.052638,
+      "type": "federal",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w22328601"
+      }
+    },
+    {
+      "id": "pns-hafeez",
+      "name": "PNS Hafeez Naval Hospital",
+      "short_name": "PNS Hafeez",
+      "aliases": [
+        "Hafeez Naval Hospital",
+        "Naval Hospital",
+        "Naval Hospital Islamabad",
+        "PNS Hafeez"
+      ],
+      "city": "Islamabad",
+      "area": "E-8",
+      "lat": 33.719892,
+      "lng": 73.034346,
+      "type": "military",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4964168702"
+      }
+    },
+    {
+      "id": "quaid-e-azam-international",
+      "name": "Quaid-e-Azam International Hospital",
+      "short_name": "QIH",
+      "aliases": [
+        "QIH",
+        "Quaid Azam International",
+        "Quaid e Azam International Hospital",
+        "Quaid-e-Azam Hospital",
+        "Quaid-i-Azam International Hospital",
+        "قائد اعظم انٹرنیشنل ہسپتال",
+        "قائداعظم انٹرنیشنل ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "ایچ-13",
+      "lat": 33.625078,
+      "lng": 72.973032,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w235084098"
+      }
+    },
+    {
+      "id": "rawal-hospital",
+      "name": "Rawal Hospital",
+      "short_name": "Rawal Hospital",
+      "aliases": [
+        "Rawal Hospital"
+      ],
+      "city": "Islamabad",
+      "area": "Ghauri Town Phase 1",
+      "lat": 33.632435,
+      "lng": 73.12231,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w263829331"
+      }
+    },
+    {
+      "id": "reliance",
+      "name": "Reliance Hospital",
+      "short_name": "Reliance",
+      "aliases": [
+        "Reliance",
+        "Reliance Hospital",
+        "ریلائنس ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "Bahria Town Phase 4",
+      "lat": 33.550308,
+      "lng": 73.125628,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n5165252847"
+      }
+    },
+    {
+      "id": "shafi-international",
+      "name": "Shafi International Hospital",
+      "short_name": "Shafi",
+      "aliases": [
+        "Shafi Hospital",
+        "Shafi International",
+        "Shafi International Hospital",
+        "شفیع انٹرنیشنل ہسپتال",
+        "شفیع ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "Police Foundation",
+      "lat": 33.5662,
+      "lng": 73.12987,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w996254508"
+      }
+    },
+    {
+      "id": "shifa",
+      "name": "Shifa International Hospital",
+      "short_name": "Shifa",
+      "aliases": [
+        "Shifa",
+        "Shifa H-8",
+        "Shifa Hospital",
+        "Shifa International",
+        "Shifa Islamabad",
+        "شفا",
+        "شفا انٹرنیشنل",
+        "شفا انٹرنیشنل ہسپتال",
+        "شفا ہسپتال",
+        "شفاء",
+        "شفاء انٹرنیشنل ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "H-8",
+      "lat": 33.675921,
+      "lng": 73.066795,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23040333"
+      }
+    },
+    {
+      "id": "social-security",
+      "name": "Social Security Hospital Rawalpindi",
+      "short_name": "Social Security",
+      "aliases": [
+        "Social Security Hospital",
+        "Social Security Hospital Rawalpindi",
+        "سوشل سیکیورٹی ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": null,
+      "lat": 33.620815,
+      "lng": 73.0017,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w432916133"
+      }
+    },
+    {
+      "id": "abid-hospital-n6178526685",
+      "name": "Abid Hospital",
+      "short_name": null,
+      "aliases": [
+        "عابد ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "F-6",
+      "lat": 33.719107,
+      "lng": 73.075516,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6178526685"
+      }
+    },
+    {
+      "id": "advanced-international-hospital-g-8-markaz-n11217189672",
+      "name": "Advanced International Hospital G-8 Markaz",
+      "short_name": null,
+      "aliases": [
+        "ایڈوانسڈ انٹرنیشنل ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-8",
+      "lat": 33.696385,
+      "lng": 73.050289,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n11217189672"
+      }
+    },
+    {
+      "id": "al-ain-international-specialist-eye-hospital-n4889677808",
+      "name": "Al Ain International Specialist Eye Hospital",
+      "short_name": null,
+      "aliases": [
+        "العین انٹرنیشنل سپیشلسٹ آئی ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-9/1",
+      "lat": 33.686303,
+      "lng": 73.020807,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4889677808"
+      }
+    },
+    {
+      "id": "al-nafees-hospital-isra-university-n2604141784",
+      "name": "Al Nafees Hospital & ISRA University",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.655084,
+      "lng": 73.205139,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2604141784"
+      }
+    },
+    {
+      "id": "alam-hospital-n12143774524",
+      "name": "Alam Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Ghauri Town Phase 1",
+      "lat": 33.630043,
+      "lng": 73.118917,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12143774524"
+      }
+    },
+    {
+      "id": "ali-hospital-n4581586890",
+      "name": "Ali hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "I-9",
+      "lat": 33.65753,
+      "lng": 73.058007,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4581586890"
+      }
+    },
+    {
+      "id": "ali-hospital-n6199004686",
+      "name": "Ali Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-9/1",
+      "lat": 33.679457,
+      "lng": 73.033392,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6199004686"
+      }
+    },
+    {
+      "id": "amanat-eye-hospital-n5091739723",
+      "name": "Amanat Eye hospital",
+      "short_name": null,
+      "aliases": [
+        "امانت آئی ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "F-7/4",
+      "lat": 33.722171,
+      "lng": 73.063908,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n5091739723"
+      }
+    },
+    {
+      "id": "anwer-capital-hospital-n6432414579",
+      "name": "Anwer Capital Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-13",
+      "lat": 33.645296,
+      "lng": 72.964119,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6432414579"
+      }
+    },
+    {
+      "id": "aziz-hospital-n6658591446",
+      "name": "Aziz Hospital",
+      "short_name": null,
+      "aliases": [
+        "عزیز ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "DHA Phase II",
+      "lat": 33.54145,
+      "lng": 73.149584,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6658591446"
+      }
+    },
+    {
+      "id": "beewell-hospital-n4966256881",
+      "name": "Beewell Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-7",
+      "lat": 33.710028,
+      "lng": 73.058265,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4966256881"
+      }
+    },
+    {
+      "id": "begam-jan-hospital-n1668719004",
+      "name": "Begam Jan Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.645369,
+      "lng": 73.174453,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n1668719004"
+      }
+    },
+    {
+      "id": "bilquis-memorial-hospital-n2147104935",
+      "name": "Bilquis Memorial Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-9",
+      "lat": 33.692479,
+      "lng": 73.030179,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2147104935"
+      }
+    },
+    {
+      "id": "capital-institute-of-health-sciences-cihs-n6219159985",
+      "name": "Capital Institute of Health Sciences (CIHS)",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-11",
+      "lat": 33.673174,
+      "lng": 73.004025,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6219159985"
+      }
+    },
+    {
+      "id": "chohan-eye-hospital-n4963977785",
+      "name": "Chohan Eye Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "F-8",
+      "lat": 33.709071,
+      "lng": 73.050378,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4963977785"
+      }
+    },
+    {
+      "id": "dua-family-hospital-n4533827300",
+      "name": "Dua Family Hospital",
+      "short_name": null,
+      "aliases": [
+        "دعا فیملی ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "Police Foundation",
+      "lat": 33.566509,
+      "lng": 73.137535,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4533827300"
+      }
+    },
+    {
+      "id": "elaaj-international-hospital-islamabad-n12754325901",
+      "name": "Elaaj International Hospital Islamabad",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Ghauri Town Phase 1",
+      "lat": 33.630284,
+      "lng": 73.114992,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12754325901"
+      }
+    },
+    {
+      "id": "ghulam-mehdi-memorial-hospital-gmmh-n12384969502",
+      "name": "Ghulam mehdi memorial hospital GMMH",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": null,
+      "lat": 33.664388,
+      "lng": 72.861033,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12384969502"
+      }
+    },
+    {
+      "id": "golra-hospital-w560495163",
+      "name": "Golra Hospital",
+      "short_name": null,
+      "aliases": [
+        "گولڑہ ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": null,
+      "lat": 33.689697,
+      "lng": 72.975568,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w560495163"
+      }
+    },
+    {
+      "id": "hbs-general-hospital-n7417878942",
+      "name": "HBS General Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.6448,
+      "lng": 73.172651,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n7417878942"
+      }
+    },
+    {
+      "id": "health-international-hospital-n12754336401",
+      "name": "Health International Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Ghauri Town Phase 1",
+      "lat": 33.632785,
+      "lng": 73.113052,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12754336401"
+      }
+    },
+    {
+      "id": "ihs-hospital-for-children-n4961843228",
+      "name": "IHS - Hospital for Children",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "F-10",
+      "lat": 33.68625,
+      "lng": 73.005654,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4961843228"
+      }
+    },
+    {
+      "id": "iiui-medical-centre-n12229985624",
+      "name": "IIUI MEDICAL CENTRE",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "H-10",
+      "lat": 33.662189,
+      "lng": 73.021572,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12229985624"
+      }
+    },
+    {
+      "id": "international-islamic-medical-centre-n1707177004",
+      "name": "International Islamic Medical Centre",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-7",
+      "lat": 33.707021,
+      "lng": 73.078075,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n1707177004"
+      }
+    },
+    {
+      "id": "islamabad-medical-complex-w263922691",
+      "name": "Islamabad Medical Complex",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.644691,
+      "lng": 73.170594,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w263922691"
+      }
+    },
+    {
+      "id": "islamabad-private-hospital-n4954380782",
+      "name": "Islamabad Private Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "F-5",
+      "lat": 33.726387,
+      "lng": 73.088283,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4954380782"
+      }
+    },
+    {
+      "id": "isolation-hospital-and-infectious-treatment-cent-w1531420543",
+      "name": "Isolation Hospital and Infectious Treatment Center (IHITC)",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.685718,
+      "lng": 73.154589,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w1531420543"
+      }
+    },
+    {
+      "id": "k-r-l-general-hospital-n4889677811",
+      "name": "K R L General Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-9/1",
+      "lat": 33.677644,
+      "lng": 73.031829,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4889677811"
+      }
+    },
+    {
+      "id": "kkt-orthopedic-spine-center-n5251807396",
+      "name": "KKT Orthopedic Spine Center",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "ایچ-13",
+      "lat": 33.624539,
+      "lng": 72.972623,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n5251807396"
+      }
+    },
+    {
+      "id": "latif-health-centre-n6208206588",
+      "name": "Latif Health Centre",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-10",
+      "lat": 33.676462,
+      "lng": 73.015694,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6208206588"
+      }
+    },
+    {
+      "id": "life-care-international-hospital-n4958569728",
+      "name": "Life Care international Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-10",
+      "lat": 33.676802,
+      "lng": 73.01531,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4958569728"
+      }
+    },
+    {
+      "id": "max-health-hospital-n8841662156",
+      "name": "Max Health Hospital",
+      "short_name": null,
+      "aliases": [
+        "میکس ہیلتھ ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "G-8",
+      "lat": 33.697683,
+      "lng": 73.049199,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n8841662156"
+      }
+    },
+    {
+      "id": "nafees-hospital-isra-university-w254608237",
+      "name": "Nafees Hospital ISRA University",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.654968,
+      "lng": 73.205396,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w254608237"
+      }
+    },
+    {
+      "id": "national-institute-of-rehabilitation-medicine-n4899052824",
+      "name": "National Institute of Rehabilitation Medicine",
+      "short_name": null,
+      "aliases": [
+        "نیشنل انسٹی ٹیوٹ آف ری ہیبلیٹیشن میڈیسن"
+      ],
+      "city": "Islamabad",
+      "area": "G-9/3",
+      "lat": 33.696326,
+      "lng": 73.041906,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4899052824"
+      }
+    },
+    {
+      "id": "noor-generar-hospital-n12844548570",
+      "name": "noor generar hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "G-11",
+      "lat": 33.668997,
+      "lng": 73.000412,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12844548570"
+      }
+    },
+    {
+      "id": "novacare-hospital-w1503459290",
+      "name": "NovaCare Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": null,
+      "lat": 33.526259,
+      "lng": 73.204522,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w1503459290"
+      }
+    },
+    {
+      "id": "nust-medical-center-w209859224",
+      "name": "Nust Medical Center",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "ایچ-12",
+      "lat": 33.644119,
+      "lng": 72.997872,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w209859224"
+      }
+    },
+    {
+      "id": "ogdcl-medical-centre-n4963936784",
+      "name": "OGDCL Medical Centre",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "F-8",
+      "lat": 33.712958,
+      "lng": 73.037598,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4963936784"
+      }
+    },
+    {
+      "id": "shakeela-shabir-hospital-n1668718996",
+      "name": "Shakeela Shabir Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Islamabad",
+      "area": "Zone IV",
+      "lat": 33.645415,
+      "lng": 73.175398,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n1668718996"
+      }
+    },
+    {
+      "id": "standard-care-hospital-n13233399419",
+      "name": "standard care hospital",
+      "short_name": null,
+      "aliases": [
+        "اسٹینڈرڈ کیئر ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "Bahria Town Phase 4",
+      "lat": 33.550452,
+      "lng": 73.125658,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n13233399419"
+      }
+    },
+    {
+      "id": "zayneb-hospital-n6658591445",
+      "name": "Zayneb Hospital",
+      "short_name": null,
+      "aliases": [
+        "زینب ہسپتال"
+      ],
+      "city": "Islamabad",
+      "area": "DHA Phase II",
+      "lat": 33.541893,
+      "lng": 73.155323,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n6658591445"
+      }
+    },
+    {
+      "id": "afic",
+      "name": "Armed Forces Institute of Cardiology (AFIC)",
+      "short_name": "AFIC",
+      "aliases": [
+        "AFIC",
+        "AFIC NIHD",
+        "AFIC Rawalpindi",
+        "Armed Forces Institute of Cardiology",
+        "Armed Forces Institute of Cardiology Rawalpindi",
+        "آرمڈ فورسز انسٹی ٹیوٹ آف کارڈیالوجی",
+        "اے ایف آئی سی"
+      ],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.597147,
+      "lng": 73.044819,
+      "type": "military",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23615388"
+      }
+    },
+    {
+      "id": "attock-hospital",
+      "name": "Attock Hospital Rawalpindi",
+      "short_name": "Attock Hospital",
+      "aliases": [
+        "Attock Hospital",
+        "Attock Hospital Rawalpindi"
+      ],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.5542,
+      "lng": 73.080697,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w230405376"
+      }
+    },
+    {
+      "id": "benazir-bhutto",
+      "name": "Benazir Bhutto Hospital",
+      "short_name": "BBH",
+      "aliases": [
+        "BBH",
+        "BBH Rawalpindi",
+        "Benazir Bhutto",
+        "Benazir Bhutto Hospital",
+        "Benazir Hospital",
+        "Murree Road BBH",
+        "RGH",
+        "Rawalpindi General Hospital",
+        "بینظیر بھٹو ہسپتال",
+        "بینظیر ہسپتال",
+        "بے نظیر بھٹو ہسپتال",
+        "بے نظیر ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Ahmadpura",
+      "lat": 33.626989,
+      "lng": 73.07129,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "nominatim",
+        "id": "way/23013910"
+      }
+    },
+    {
+      "id": "cantonment-general",
+      "name": "Cantonment General Hospital",
+      "short_name": "Cantt General",
+      "aliases": [
+        "CBGH",
+        "Cantonment Board General Hospital",
+        "Cantonment General Hospital",
+        "Cantt General",
+        "Cantt General Hospital",
+        "کینٹ جنرل ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.598608,
+      "lng": 73.05032,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w686205092"
+      }
+    },
+    {
+      "id": "cmh-rawalpindi",
+      "name": "Combined Military Hospital (CMH) Rawalpindi",
+      "short_name": "CMH",
+      "aliases": [
+        "CMH",
+        "CMH Pindi",
+        "CMH Rawalpindi",
+        "CMH Rwp",
+        "Combined Military Hospital",
+        "Combined Military Hospital Rawalpindi",
+        "سی ایم ایچ",
+        "سی ایم ایچ راولپنڈی",
+        "کمبائنڈ ملٹری ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Civil Lines",
+      "lat": 33.580221,
+      "lng": 73.049903,
+      "type": "military",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w26270386"
+      }
+    },
+    {
+      "id": "dhq-rawalpindi",
+      "name": "District Headquarters (DHQ) Hospital Rawalpindi",
+      "short_name": "DHQ",
+      "aliases": [
+        "DHQ",
+        "DHQ Hospital",
+        "DHQ Hospital Rawalpindi",
+        "DHQ Rawalpindi",
+        "District Headquarters Hospital",
+        "District Headquarters Hospital Rawalpindi",
+        "ڈی ایچ کیو",
+        "ڈی ایچ کیو ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Nanakpura",
+      "lat": 33.612652,
+      "lng": 73.052977,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23615365"
+      }
+    },
+    {
+      "id": "fauji-foundation",
+      "name": "Fauji Foundation Hospital",
+      "short_name": "Fauji Foundation",
+      "aliases": [
+        "FFH",
+        "Fauji Foundation",
+        "Fauji Foundation Hospital",
+        "Fauji Foundation Rawalpindi",
+        "Fauji Hospital",
+        "فوجی فاؤنڈیشن",
+        "فوجی فاؤنڈیشن ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Sector B1",
+      "lat": 33.552325,
+      "lng": 73.095481,
+      "type": "private",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w998136388"
+      }
+    },
+    {
+      "id": "holy-family",
+      "name": "Holy Family Hospital",
+      "short_name": "Holy Family",
+      "aliases": [
+        "HFH",
+        "Holy Family",
+        "Holy Family Hospital",
+        "Holy Family Rawalpindi",
+        "ہولی فیملی",
+        "ہولی فیملی ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Satellite Town F Block",
+      "lat": 33.64065,
+      "lng": 73.056939,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23131106"
+      }
+    },
+    {
+      "id": "mh-rawalpindi",
+      "name": "Military Hospital (MH) Rawalpindi",
+      "short_name": "MH",
+      "aliases": [
+        "MH",
+        "MH Pindi",
+        "MH Rawalpindi",
+        "Military Hospital",
+        "Military Hospital Rawalpindi",
+        "ایم ایچ",
+        "ایم ایچ راولپنڈی",
+        "ملٹری ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.595661,
+      "lng": 73.044168,
+      "type": "military",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "r3094969"
+      }
+    },
+    {
+      "id": "railway-hospital",
+      "name": "Railway Hospital Rawalpindi",
+      "short_name": "Railway Hospital",
+      "aliases": [
+        "Railway Hospital",
+        "Railway Hospital Rawalpindi",
+        "ریلوے ہسپتال"
+      ],
+      "city": "Rawalpindi",
+      "area": "Dhoke Mangtal",
+      "lat": 33.619143,
+      "lng": 73.034085,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n5259747058"
+      }
+    },
+    {
+      "id": "ric",
+      "name": "Rawalpindi Institute of Cardiology (RIC)",
+      "short_name": "RIC",
+      "aliases": [
+        "RIC",
+        "RIC Rawalpindi",
+        "Rawalpindi Cardiology",
+        "Rawalpindi Institute of Cardiology",
+        "آر آئی سی",
+        "راولپنڈی انسٹی ٹیوٹ آف کارڈیالوجی"
+      ],
+      "city": "Rawalpindi",
+      "area": "Dhoke Hukamdad",
+      "lat": 33.615593,
+      "lng": 73.080639,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w229815093"
+      }
+    },
+    {
+      "id": "rmu",
+      "name": "Rawalpindi Medical University",
+      "short_name": "RMU",
+      "aliases": [
+        "RMC",
+        "RMU",
+        "Rawalpindi Medical College",
+        "Rawalpindi Medical University"
+      ],
+      "city": "Rawalpindi",
+      "area": "Arya Mohallah",
+      "lat": 33.602723,
+      "lng": 73.068438,
+      "type": "public",
+      "tier": "major",
+      "replacement_policy": "any_donor",
+      "verified": true,
+      "source": {
+        "provider": "nominatim",
+        "id": "node/254766152"
+      }
+    },
+    {
+      "id": "ahmad-medical-complex-n4899417047",
+      "name": "Ahmad Medical Complex",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Dhoke Tahlian",
+      "lat": 33.633878,
+      "lng": 73.076958,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4899417047"
+      }
+    },
+    {
+      "id": "al-ihsan-hospital-w23526696",
+      "name": "Al Ihsan Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.598998,
+      "lng": 73.061187,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w23526696"
+      }
+    },
+    {
+      "id": "al-sadiq-saad-shaheed-hospital-n4082300079",
+      "name": "Al Sadiq-Saad Shaheed Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.600049,
+      "lng": 73.037903,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4082300079"
+      }
+    },
+    {
+      "id": "al-syed-hospital-kidney-center-w231288591",
+      "name": "Al Syed Hospital Kidney Center",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.55923,
+      "lng": 73.087995,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w231288591"
+      }
+    },
+    {
+      "id": "al-shifa-eye-hospital-w995895934",
+      "name": "Al-Shifa Eye Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.560011,
+      "lng": 73.091935,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w995895934"
+      }
+    },
+    {
+      "id": "amjad-medical-center-w231296885",
+      "name": "Amjad Medical Center",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Meharabad",
+      "lat": 33.61458,
+      "lng": 72.995878,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w231296885"
+      }
+    },
+    {
+      "id": "anwar-hospital-n4082300074",
+      "name": "Anwar Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.600152,
+      "lng": 73.037531,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4082300074"
+      }
+    },
+    {
+      "id": "asia-kidney-hospital-n8266905517",
+      "name": "Asia kidney hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.559688,
+      "lng": 73.087582,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n8266905517"
+      }
+    },
+    {
+      "id": "bagum-akhtar-rukhsana-memorial-hospital-w441173217",
+      "name": "Bagum Akhtar Rukhsana memorial Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Bahria Town Phase-8",
+      "lat": 33.49219,
+      "lng": 73.100054,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w441173217"
+      }
+    },
+    {
+      "id": "basharat-hospital-w231288593",
+      "name": "Basharat Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.558644,
+      "lng": 73.089386,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w231288593"
+      }
+    },
+    {
+      "id": "bilal-hospital-w154535083",
+      "name": "Bilal Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Dhoke Tahlian",
+      "lat": 33.633851,
+      "lng": 73.078887,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w154535083"
+      }
+    },
+    {
+      "id": "brain-surgery-hospital-n2606410068",
+      "name": "Brain Surgery Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Afandi Colony",
+      "lat": 33.636573,
+      "lng": 73.077516,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2606410068"
+      }
+    },
+    {
+      "id": "family-hospital-n4603298715",
+      "name": "family hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Meharabad",
+      "lat": 33.614611,
+      "lng": 72.995514,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4603298715"
+      }
+    },
+    {
+      "id": "farid-family-hospital-n4590878152",
+      "name": "Farid Family Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Pia Colony",
+      "lat": 33.598053,
+      "lng": 73.023756,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4590878152"
+      }
+    },
+    {
+      "id": "gulf-medical-centre-n4899417042",
+      "name": "Gulf Medical Centre",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Afandi Colony",
+      "lat": 33.635312,
+      "lng": 73.076541,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4899417042"
+      }
+    },
+    {
+      "id": "jinnah-memorial-hospital-w476484646",
+      "name": "Jinnah Memorial Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Jhanda",
+      "lat": 33.592467,
+      "lng": 73.065864,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w476484646"
+      }
+    },
+    {
+      "id": "leprosy-hospital-rawalpindi-w833358961",
+      "name": "Leprosy Hospital Rawalpindi",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Islamabad",
+      "lat": 33.618571,
+      "lng": 73.072641,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w833358961"
+      }
+    },
+    {
+      "id": "maryam-mamorial-hospital-w230792289",
+      "name": "Maryam Mamorial Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Meharabad",
+      "lat": 33.603947,
+      "lng": 73.024568,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w230792289"
+      }
+    },
+    {
+      "id": "mega-medical-complex-n12056081581",
+      "name": "Mega Medical Complex",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Kamran Chowk",
+      "lat": 33.597299,
+      "lng": 73.046894,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n12056081581"
+      }
+    },
+    {
+      "id": "nawaz-memorial-n2382402089",
+      "name": "Nawaz Memorial",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Gulistan Colony",
+      "lat": 33.563595,
+      "lng": 73.081176,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2382402089"
+      }
+    },
+    {
+      "id": "nisar-hospital-n2452453305",
+      "name": "nisar hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Meharabad",
+      "lat": 33.605917,
+      "lng": 73.018859,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n2452453305"
+      }
+    },
+    {
+      "id": "nusrat-hospital-w231202008",
+      "name": "Nusrat Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Meharabad",
+      "lat": 33.603821,
+      "lng": 73.024688,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w231202008"
+      }
+    },
+    {
+      "id": "patient-care-centre-n4252478793",
+      "name": "Patient Care Centre",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "McGregor Lines",
+      "lat": 33.610182,
+      "lng": 73.085502,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n4252478793"
+      }
+    },
+    {
+      "id": "safari-hospital-n1362714223",
+      "name": "Safari Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Palm City",
+      "lat": 33.5732,
+      "lng": 73.106369,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "n1362714223"
+      }
+    },
+    {
+      "id": "tb-hospital-w263938546",
+      "name": "TB Hospital",
+      "short_name": null,
+      "aliases": [],
+      "city": "Rawalpindi",
+      "area": "Eid Gah",
+      "lat": 33.626155,
+      "lng": 73.053452,
+      "type": "private",
+      "tier": "minor",
+      "replacement_policy": "any_donor",
+      "verified": false,
+      "source": {
+        "provider": "openstreetmap",
+        "id": "w263938546"
+      }
+    }
+  ]
+}
