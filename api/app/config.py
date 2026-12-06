@@ -148,6 +148,32 @@ class DemoRules(BaseModel):
     agent_tick_seconds: int
 
 
+class ForecastRules(BaseModel):
+    horizon_days: int
+    history_days: int
+    level_days: int
+    season_weeks: int
+    band_z: float
+
+
+class SampleRules(BaseModel):
+    seed: int
+    units_per_day: float
+    trend_per_day: float
+    weekday: list[float]
+    hospitals: dict[str, float]
+    groups: dict[str, float]
+
+
+class AnalyticsRules(BaseModel):
+    window_days: int
+    min_bench: int
+    donors_per_unit: int
+    recommendations: int
+    forecast: ForecastRules
+    sample: SampleRules
+
+
 class Rules(BaseModel):
     eligibility: EligibilityRules
     urgency: UrgencyRules
@@ -160,6 +186,7 @@ class Rules(BaseModel):
     agent: AgentRules
     channels: ChannelRules
     demo: DemoRules
+    analytics: AnalyticsRules
 
 
 def load_rules(path: str | os.PathLike[str]) -> Rules:

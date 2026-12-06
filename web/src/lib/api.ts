@@ -275,3 +275,57 @@ export interface SimPhone {
   phone: string;
   blood_group?: Group;
 }
+
+// ---------------------------------------------------------------- analytics (api/app/services/analytics.py)
+
+export interface GridCell {
+  area: string;
+  city: string;
+  group: Group;
+  donors: number;
+  units: number;
+  target: number;
+  scarcity: number;
+  level: 0 | 1 | 2 | 3 | 4;
+}
+export interface AnalyticsOverview {
+  as_of: string;
+  window_days: number;
+  sample: boolean;
+  headline: {
+    open_requests: number;
+    covered_today: number;
+    median_first_accept_min: number | null;
+    median_covered_min: number | null;
+    offers_sent: number;
+    acceptance_rate: number | null;
+    donors: number;
+    donors_available: number;
+  };
+  donors_by_group: { group: Group; total: number; available: number }[];
+  donors_by_area: { area: string; total: number; available: number }[];
+  supply_demand: { group: Group; available: number; units_requested: number }[];
+  grid: { areas: string[]; groups: Group[]; cells: GridCell[] };
+  time_to_covered: {
+    points: { code: string; urgency: Urgency; minutes: number }[];
+    median_by_urgency: Record<Urgency, number | null>;
+  };
+  recommendations: string[];
+}
+export interface ForecastDay {
+  date: string;
+  expected: number;
+  low: number;
+  high: number;
+}
+export interface DemandForecast {
+  sample: true;
+  label: string;
+  group: Group | null;
+  area: string | null;
+  hospitals: string[];
+  history: { date: string; units: number }[];
+  forecast: ForecastDay[];
+  expected_total: number;
+  per_group: { group: Group; expected: number }[];
+}

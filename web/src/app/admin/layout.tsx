@@ -36,7 +36,7 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
     router.replace("/admin/login");
   }
 
-  const items = [{ href: "/admin", label: "Board" }, { href: "/sim", label: "Phones (simulator)" }];
+  const items = [{ href: "/admin", label: "Board" }, { href: "/admin/analytics", label: "Analytics" }, { href: "/sim", label: "Phones (simulator)" }];
   return (
     <div className="min-h-dvh lg:grid lg:grid-cols-[15rem_1fr]">
       <aside className="border-b border-line bg-surface lg:border-b-0 lg:border-e">

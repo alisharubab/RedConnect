@@ -15,7 +15,7 @@ from app.agent.executor import tick_all, tick_interval
 from app.ai.llm import TraceRecord, get_llm
 from app.config import get_rules, get_settings
 from app.privacy import redact_phones
-from app.routers import admin, channels, donors, public
+from app.routers import admin, analytics, channels, donors, public
 from app.services import reference
 
 log = logging.getLogger("redconnect")
@@ -80,7 +80,7 @@ def create_app() -> FastAPI:
         CORSMiddleware, allow_origins=[settings.web_origin], allow_credentials=True,
         allow_methods=["*"], allow_headers=["*"],
     )
-    for r in (public.router, donors.router, admin.router, channels.router):
+    for r in (public.router, donors.router, admin.router, analytics.router, channels.router):
         app.include_router(r, prefix="/api/v1")
     return app
 

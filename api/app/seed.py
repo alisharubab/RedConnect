@@ -18,6 +18,7 @@ from sqlalchemy import delete, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app import auth, clock, db, models
+from app.analytics import sample
 from app.config import get_rules
 from app.matching import eligibility
 from app.services import reference
@@ -90,6 +91,8 @@ async def seed(session: AsyncSession, *, reset: bool = False) -> dict[str, int]:
     await auth.ensure_admin(session)
     existing = await session.scalar(select(func.count()).select_from(models.Donor).where(models.Donor.is_synthetic.is_(True)))
     if existing:
+        if not await session.scalar(select(func.count()).select_from(models.DemandHistory)):
+            session.add_all(sample.make_history(clock.today()))
         await session.commit()
         return {"donors": 0, "requests": 0, "skipped": existing}
 
@@ -117,10 +120,7 @@ async def seed(session: AsyncSession, *, reset: bool = False) -> dict[str, int]:
         req_svc.add_event(session, r.id, "system", "request_confirmed", "Sample request for the demo board.")
         n_requests += 1
 
-    for day in range(90):  # synthetic demand history for the forecast chart (labelled sample data)
-        d = today - timedelta(days=day + 1)
-        for area in rng.sample(["PIMS", "Holy Family", "Shifa", "CMH", "Benazir Bhutto"], k=3):
-            session.add(models.DemandHistory(date=d, area=area, blood_group=_group(rng), units=rng.randint(1, 4)))
+    session.add_all(sample.make_history(today))  # synthetic demand history for the forecast chart (labelled sample data)
 
     await session.commit()
     return {"donors": len(donors), "requests": n_requests, "skipped": 0}

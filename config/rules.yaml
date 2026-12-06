@@ -65,3 +65,22 @@ channels:
 demo:
   time_compression: 30        # 30 minutes become 1 minute when DEMO_MODE=true
   agent_tick_seconds: 2
+
+analytics:
+  window_days: 14               # demand window for supply versus demand and the shortage grid (FR-1002)
+  min_bench: 2                  # donors wanted for every area and blood group, even with no recent demand
+  donors_per_unit: 3            # extra donors wanted per bag requested in the window (the agent asks about this many per bag)
+  recommendations: 3            # lines shown under the grid (FR-1004)
+  forecast:                     # simple model on SYNTHETIC history (FR-1003): level times a weekday factor, Poisson band
+    horizon_days: 14
+    history_days: 90
+    level_days: 28              # recent days that set the level
+    season_weeks: 8             # weeks used to learn the weekday pattern
+    band_z: 1.28                # about 80 percent band
+  sample:                       # how the synthetic history is generated (seed.py), nothing here is real demand
+    seed: 20261209
+    units_per_day: 14           # all groups and all hospitals together
+    trend_per_day: 0.002
+    weekday: [1.15, 1.1, 1.05, 1.0, 0.8, 0.75, 1.15]   # Monday first
+    hospitals: { PIMS: 0.30, Holy Family: 0.22, Shifa: 0.18, CMH: 0.18, Benazir Bhutto: 0.12 }
+    groups: { B+: 31, O+: 26, A+: 20, AB+: 8, B-: 4, O-: 4, A-: 4, AB-: 3 }

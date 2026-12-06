@@ -73,8 +73,8 @@ Do in this order, stop when time runs out:
 - [ ] **P1: Pre-donation check (FR-901 to 904)** rules plus fact sheet
 - [ ] **P1: Thalassemia circle (FR-801 to 805)** at least one seeded circle with a swap scenario
 - [ ] **P1: Trace page (FR-608)**
-- [ ] **P2: Analytics and forecast (FR-1001 to 1004)** on synthetic history, labelled
-- [ ] Urdu strings for requester and donor flows; proofread by a native speaker
+- [x] **P2: Analytics and forecast (FR-1001 to 1004)** on synthetic history, labelled (`/admin/analytics`: dashboard sentence, supply versus demand, shortage grid with recommendations, time to covered, forecast with a "Sample data" label)
+- [x] Urdu strings for requester and donor flows; proofread by a native speaker
 - [ ] **Slop audit and accessibility pass** (UI/UX section 13), record the `ai-design-tells` scores
 - [ ] Final seed reset; set `DEMO_MODE=true` for rehearsal, `false` for any judged live run unless the script needs compression
 - [ ] Pitch deck: problem (with the cited numbers), landscape slide, demo, safety split slide (what AI does and does not do), roadmap slide with all ten original modules

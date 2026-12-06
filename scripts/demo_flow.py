@@ -104,7 +104,7 @@ def main() -> int:
 
         step(9, "requester confirms the donation: bag filled, request closed")
         say(REQ, button=done)
-        sim_code = next(t.split()[1] for t in texts if t.startswith("Request ") and " khul gayi" in t)
+        sim_code = next(t.split()[1] for t in reversed(texts) if t.startswith("Request ") and " khul gayi" in t)  # the newest one
         t2 = c.get(f"/requests/track/{sim_code}").json()
         print(f"  {t2['units_covered']} of {t2['units_needed']} bags, status {t2['status']}")
         assert t2["status"] == "fulfilled" and t2["units_covered"] == 1
