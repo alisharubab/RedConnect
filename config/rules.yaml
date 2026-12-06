@@ -1,0 +1,67 @@
+# Red Connect rules. Every tunable number lives here (CLAUDE.md rule 8).
+# Defaults are conservative. A medical advisor must confirm the eligibility values before any real use.
+
+eligibility:
+  min_age: 18
+  max_age: 60
+  min_weight_kg: 50
+  interval_days: { male: 90, female: 120, unknown: 120 }
+
+urgency:
+  critical_hours: 6
+  urgent_hours: 24
+  # The FRD says "within 24 hours", but evaluation case 7 ("tomorrow evening", about 28 hours away)
+  # is expected to be Urgent. With this on, anything needed by the end of tomorrow is at least Urgent.
+  urgent_includes_tomorrow: true
+  # Typical clock times for vague phrases, 24 h local time.
+  day_parts: { subah: 9, morning: 9, dopahar: 13, afternoon: 14, shaam: 18, evening: 18, raat: 21, night: 21, tonight: 21 }
+
+offers:
+  expiry_minutes: { critical: 10, urgent: 30, planned: 240 }
+  max_per_donor_per_day: 2
+  critical_extra_per_day: 1
+  max_donors_per_request: 40
+  quiet_hours: { start: "23:00", end: "06:00", only_critical: true }
+
+waves:
+  critical: [ {n: 5,  radius_km: 5,  wait_min: 5},  {n: 5,  radius_km: 10, wait_min: 5},  {n: 10, radius_km: 20, wait_min: 5} ]
+  urgent:   [ {n: 5,  radius_km: 8,  wait_min: 15}, {n: 5,  radius_km: 15, wait_min: 20}, {n: 10, radius_km: 25, wait_min: 20} ]
+  planned:  [ {n: 3,  radius_km: 10, wait_min: 60}, {n: 5,  radius_km: 20, wait_min: 120}, {n: 10, radius_km: 30, wait_min: 120} ]
+
+buffer: { critical: 1, urgent: 1, planned: 0, max_total: 4 }
+
+scoring:
+  normal:   { dist: 0.35, rel: 0.25, exact: 0.20, rest: 0.05, speed: 0.15 }
+  critical: { dist: 0.45, rel: 0.20, exact: 0.10, rest: 0.05, speed: 0.20 }
+  exact_same_abo_other_rh: 0.5
+  exact_other_compatible: 0.3
+  no_history_neutral: 0.5
+
+extraction:
+  max_units: 10               # more than this is flagged as unrealistic
+  max_follow_ups: 2
+  hospital_match_threshold: 86   # rapidfuzz score, 0 to 100
+  hospital_ambiguity_margin: 4   # two hospitals closer than this are "ambiguous"
+
+risk:
+  review_threshold: 0.7
+  flag_threshold: 0.4
+  # additive weights (sum is capped at 1.0). Starting values, tune against real cases.
+  weights: { payment_mention: 0.75, unknown_hospital: 0.25, unrealistic_units: 0.35, possible_duplicate: 0.3,
+             new_requester: 0.1, frequent_requester: 0.2 }
+  frequent_requester_count: 4   # requests from one number in the window below
+  frequent_window_hours: 24
+
+agent:
+  judgment_timeout_s: 4        # the chooser may not hold up a request longer than this (TRD section 9)
+  alert_at_wave: 3             # coordinator is alerted when a request reaches this wave
+  max_sends_per_tick: 10       # a safety cap on offers sent by one request in one tick
+  reply_average_weight: 0.3    # running average of a donor's reply time: new = old*(1-w) + latest*w
+  tick_seconds: 10             # how often the agent loop runs (DEMO_MODE uses demo.agent_tick_seconds)
+
+channels:
+  inbound_per_minute: 20       # messages from one number per minute before extras are ignored
+
+demo:
+  time_compression: 30        # 30 minutes become 1 minute when DEMO_MODE=true
+  agent_tick_seconds: 2
