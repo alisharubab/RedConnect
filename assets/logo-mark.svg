@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Red Connect</title>
+  <rect width="512" height="512" rx="112" fill="#A81C2E"/>
+  <g transform="translate(56 52) scale(4)">
+    <path d="M50 8 C62 26 80 44 80 64 A30 30 0 0 1 20 64 C20 44 38 26 50 8 Z" fill="#FFFFFF"/>
+    <circle cx="50" cy="64" r="11" fill="none" stroke="#A81C2E" stroke-width="5"/>
+  </g>
+</svg>
