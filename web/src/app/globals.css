@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* Tokens from docs/04-UI-UX.md sections 3 to 5. Light theme only. */
+@theme {
+  --color-paper: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-sunken: #eaeef2;
+  --color-line: #d5dbe3;
+  --color-ink: #232a35;
+  --color-ink-2: #566070;
+  --color-ink-3: #7a8494;
+  --color-blood: #a81c2e;
+  --color-blood-hover: #8c1625;
+  --color-blood-tint: #f9e7ea;
+  --color-amber: #9a5b00;
+  --color-amber-tint: #fbebcf;
+  --color-green: #1f7a56;
+  --color-green-tint: #ddf1e8;
+  --color-link: #2f5f9e;
+
+  --color-grp-o: #2f6fb5;
+  --color-grp-o-tint: #e4edf7;
+  --color-grp-a: #e3a81c;
+  --color-grp-a-tint: #fbf1d6;
+  --color-grp-b: #c2456f;
+  --color-grp-b-tint: #f7e3ea;
+  --color-grp-ab: #46505f;
+  --color-grp-ab-tint: #e6e9ed;
+
+  --font-display: var(--font-familjen), "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: var(--font-public), "Segoe UI", system-ui, sans-serif;
+  --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif;
+
+  /* modular scale, ratio 1.2 from 16px (not the stock Tailwind scale) */
+  --text-caption: 0.8125rem;
+  --text-body: 1rem;
+  --text-h6: 1.1875rem;
+  --text-h5: 1.4375rem;
+  --text-h4: 1.75rem;
+  --text-h3: 2.0625rem;
+  --text-h2: 2.5rem;
+  --text-h1: 3rem;
+
+  /* radius hierarchy: tile 8, control 10, panel 14, sheet 20 */
+  --radius-tile: 8px;
+  --radius-control: 10px;
+  --radius-panel: 14px;
+  --radius-sheet: 20px;
+
+  --shadow-float: 0 8px 24px rgba(35, 42, 53, 0.12);
+
+  --breakpoint-sm: 30rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  font-size: var(--text-body);
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+/* Urdu runs one step larger with generous line height (section 4) */
+html[lang="ur"] body {
+  font-family: var(--font-body), var(--font-urdu);  /* Latin in Public Sans, Urdu script falls through to Nastaliq */
+  font-size: 1.1875rem;
+  line-height: 2.05;
+}
+html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3, html[lang="ur"] h4 {
+  font-family: var(--font-display), var(--font-urdu);
+  line-height: 1.7;
+  letter-spacing: 0;
+}
+html[lang="ur"] button, html[lang="ur"] .chip { padding-block: 0.25rem; }
+
+@layer base {
+  a { color: var(--color-link); text-decoration: underline; text-underline-offset: 3px; }
+  a.plain, nav a, .btn { text-decoration: none; }
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-link);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::placeholder { color: var(--color-ink-3); }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* the one page-load motion: the board fades in once (section 8.1) */
+@keyframes board-in { from { opacity: 0; } to { opacity: 1; } }
+.board-in { animation: board-in 200ms ease-out both; }
+
+/* the one orchestrated moment: a bag fills when a donor confirms (section 5) */
+@keyframes bag-rise { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+.bag-fill { transform-origin: bottom; animation: bag-rise 350ms ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .board-in, .bag-fill { animation: none; }
+}
+
+.skeleton { background: var(--color-sunken); border-radius: var(--radius-panel); }
+
+/* MapLibre */
+.maplibregl-map { font-family: var(--font-body); }
