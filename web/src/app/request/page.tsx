@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { UnderstandingPanel, type Edits } from "@/components/understanding";
 import { BloodTile, Button, GroupPicker, Label, Notice, TextArea, TextInput } from "@/components/ui";
-import { api, ApiError, type Group, type Hospital, type Understanding } from "@/lib/api";
+import { api, ApiError, type Hospital, type ShownGroup, type Understanding } from "@/lib/api";
 import { DRAFT_KEY } from "@/lib/draft";
 import { useI18n } from "@/lib/i18n";
 
@@ -13,7 +13,7 @@ interface Confirmed {
 }
 
 export default function RequestPage() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const router = useRouter();
   const [text, setText] = useState("");
   const [phone, setPhone] = useState("");
@@ -36,8 +36,15 @@ export default function RequestPage() {
     setBusy(true);
     setError(null);
     try {
-      const res = await api.post<Understanding>("/requests/draft", { text: text.trim(), contact_phone: phone.trim(), channel: "web" });
-      setMessages([text.trim()]);
+      // everything travels in the one message: the team format, or free text in any language
+      const full = text.trim();
+      const res = await api.post<Understanding>("/requests/draft", {
+        text: full,
+        contact_phone: phone.trim(),
+        channel: "web",
+        language: lang === "ur" ? "ur" : "en",
+      });
+      setMessages([full]);
       setU(res);
       sessionStorage.removeItem(DRAFT_KEY);
     } catch (e) {
@@ -63,7 +70,7 @@ export default function RequestPage() {
     }
   }
 
-  const group: Group | null = edits.blood_group ?? u?.blood_group.value ?? null;
+  const group: ShownGroup | null = edits.blood_group ?? u?.blood_group.value ?? null;
   const hospitalOk =
     !!edits.hospital || (!!u && !u.blocking.includes("hospital") && !(u.hospital?.ambiguous ?? false));
   const canConfirm = !!u && !!group && hospitalOk;
@@ -111,7 +118,7 @@ export default function RequestPage() {
             <Label htmlFor="text">{t("req.messageLabel")}</Label>
             <TextArea
               id="text"
-              rows={5}
+              rows={8}
               required
               minLength={3}
               value={text}
@@ -119,6 +126,12 @@ export default function RequestPage() {
               placeholder={t("home.placeholder")}
               className="mt-1.5 text-h6"
             />
+            <div className="mt-2 flex flex-wrap items-center gap-3">
+              <Button type="button" variant="outline" onClick={() => setText((v) => v.trim() || t("req.formatTemplate"))}>
+                {t("req.useFormat")}
+              </Button>
+              <p className="text-caption text-ink-2">{t("req.formatNote")}</p>
+            </div>
           </div>
           <div>
             <Label htmlFor="phone" hint={t("req.phoneHint")}>
@@ -155,6 +168,9 @@ export default function RequestPage() {
             <div>
               <p className="mb-2 font-medium">{t("req.pickGroup")}</p>
               <GroupPicker value={null} onChange={(g) => setEdits((e) => ({ ...e, blood_group: g }))} />
+              <Button type="button" variant="outline" className="mt-3" onClick={() => setEdits((e) => ({ ...e, blood_group: "Any" }))}>
+                {t("req.anyGroup")}
+              </Button>
             </div>
           )}
 

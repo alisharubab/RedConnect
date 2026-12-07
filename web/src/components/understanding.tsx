@@ -1,13 +1,13 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { api, type Group, type Hospital, type Understanding } from "@/lib/api";
+import { api, type Hospital, type ShownGroup, type Understanding } from "@/lib/api";
 import { formatWhen } from "@/lib/format";
 import { useI18n } from "@/lib/i18n";
 import { BloodTile, Button, TextInput, UrgencyChip, cx } from "./ui";
 
 export interface Edits {
-  blood_group?: Group;
+  blood_group?: ShownGroup;
   units?: number;
   hospital?: Hospital;
 }
@@ -114,6 +114,9 @@ export function UnderstandingPanel({
       ]),
     [message, u, edits],
   );
+  const patientBits = [u.patient_name.value, u.patient_age.value != null ? String(u.patient_age.value) : null, u.patient_condition.value]
+    .filter(Boolean)
+    .join(", ");
   const notMentioned = [!u.patient_label.value ? t("req.patient") : null].filter(Boolean).join(", ");
 
   return (
@@ -135,6 +138,15 @@ export function UnderstandingPanel({
           )}
         </p>
       </div>
+
+      {(patientBits || u.attendant_phone.value) && (
+        <div className="mt-3 rounded-control bg-sunken px-3.5 py-3">
+          <p className="text-caption text-ink-2">{t("req.patientUnderstood")}</p>
+          <p dir="auto" className="mt-1">{patientBits}</p>
+          {u.attendant_phone.value && <p dir="ltr" className="tnum mt-1">{u.attendant_phone.value}</p>}
+          <p className="mt-1 text-caption text-ink-2">{t("req.patientNote")}</p>
+        </div>
+      )}
 
       <dl className="mt-3">
         <Row label={t("req.field.group")} field="group" from={edits.blood_group ? null : u.blood_group.source}>
