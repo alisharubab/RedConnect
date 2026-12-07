@@ -83,6 +83,15 @@ def _update_reply_time(donor: models.Donor, seconds: float, rules: Rules) -> Non
     donor.avg_reply_seconds = round(seconds if donor.avg_reply_seconds is None else donor.avg_reply_seconds * (1 - w) + seconds * w)
 
 
+def patient_card_text(request: models.Request, lang: str) -> str:
+    """"Patient: Ambreen Ahmad, age 60. Case: ITP." from whatever fields the request has, or an empty string."""
+    who = [x for x in (request.patient_name, msg("patient_age", lang, n=request.patient_age) if request.patient_age else None) if x]
+    parts = [msg("patient_line", lang, who=", ".join(who))] if who else []
+    if request.patient_condition:
+        parts.append(msg("patient_case", lang, case=request.patient_condition))
+    return " ".join(parts)
+
+
 async def accept(session: AsyncSession, offer: models.Offer, eta_minutes: int | None, rules: Rules | None = None) -> bool:
     """Donor says yes. Returns False when the offer is no longer open (expired or request covered)."""
     rules = rules or get_rules()
@@ -107,20 +116,25 @@ async def accept(session: AsyncSession, offer: models.Offer, eta_minutes: int | 
     lang = norm_lang(donor.language)
     share = request.share_requester_phone and request.requester_id
     requester = await session.get(models.Requester, request.requester_id) if share and request.requester_id else None
-    contact = (msg("contact_number", lang, phone=requester.phone) if requester else msg("contact_shared", lang))
+    # an attendant number typed for this request is the one to call; otherwise the requester's, if they agreed to share it
+    phone = request.attendant_phone or (requester.phone if requester else None)
+    contact = msg("contact_number", lang, phone=phone) if phone else msg("contact_shared", lang)
     await notify.send(session, donor.phone, Outbound(
         text=msg("offer_accepted", lang, hospital=hospital.name if hospital else request.hospital_text,
                  area=(hospital.area if hospital and hospital.area else hospital.city if hospital else ""), contact=contact),
         purpose="offer_accepted", request_id=request.id, donor_id=donor.id))
+    card = patient_card_text(request, lang)
+    if card:  # BR-08: the patient's details go to a donor only after that donor accepts
+        await notify.send(session, donor.phone, Outbound(text=card, purpose="patient_card", request_id=request.id, donor_id=donor.id))
     if hospital:
         await notify.send(session, donor.phone, Outbound(
             kind="location", lat=hospital.lat, lng=hospital.lng, name=hospital.name, purpose="hospital_pin",
             request_id=request.id, donor_id=donor.id))
     await notify.to_requester(
-        session, request, "donor_confirmed",
+        session, request, "donor_confirmed" if eta_minutes else "donor_confirmed_no_eta",
         buttons=notify.buttons((f"donation:done:{offer.id}", msg("btn_donated", request.language)),
                                (f"donation:noshow:{offer.id}", msg("btn_noshow", request.language))),
-        name=first(donor.name), eta=eta_minutes or "?", phone=donor.phone)
+        name=first(donor.name), eta=eta_minutes, phone=donor.phone)
     return True
 
 

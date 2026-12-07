@@ -118,7 +118,9 @@ async def request_detail(request_id: str, _: models.User = Depends(auth.current_
         "sample": donors_by_id[o.donor_id].is_synthetic if o.donor_id in donors_by_id else False,
     } for o in sorted(offer_rows, key=lambda o: o.sent_at or clock.now())]
     return {
-        **_row(r, hospitals), "raw_text": r.raw_text, "risk_score": r.risk_score, "risk_explanation": risk.explain(r.risk_flags),
+        **_row(r, hospitals), "patient": {"name": r.patient_name, "age": r.patient_age, "condition": r.patient_condition,
+                                          "attendant_phone": r.attendant_phone},
+        "raw_text": r.raw_text, "risk_score": r.risk_score, "risk_explanation": risk.explain(r.risk_flags),
         "offers": offer_items, "alerted": r.alerted_at is not None, "committed": await executor.committed_count(session, r), "extraction": r.extraction, "lat": r.lat, "lng": r.lng,
         "radius_km": r.radius_km, "wave_plan": [s.model_dump() for s in rules.waves[r.urgency]],
         "candidates": candidates,
