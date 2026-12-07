@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "api"))
 sys.stdout.reconfigure(encoding="utf-8")
 
 MESSAGE = "PIMS mein kal subah tak 2 bag O+ chahiye, surgery hai"
-PHONE_RE = re.compile(r"\+?92\s?3\d{2}\s?\d{7}|03\d{2}[\s-]?\d{7}")
+PHONE_RE = re.compile(r"(?<![\w+])(?:\+?92\s?3\d{2}\s?\d{7}|03\d{2}[\s-]?\d{7})(?!\w)")  # not inside a hex id
 
 
 def step(n: int, text: str) -> None:
@@ -104,7 +104,7 @@ def main() -> int:
 
         step(9, "requester confirms the donation: bag filled, request closed")
         say(REQ, button=done)
-        sim_code = next(t.split()[1] for t in reversed(texts) if t.startswith("Request ") and " khul gayi" in t)  # the newest one
+        sim_code = next(t.split()[1] for t in reversed(texts) if t.startswith("Request ") and (" is open" in t or " khul gayi" in t))  # the newest one
         t2 = c.get(f"/requests/track/{sim_code}").json()
         print(f"  {t2['units_covered']} of {t2['units_needed']} bags, status {t2['status']}")
         assert t2["status"] == "fulfilled" and t2["units_covered"] == 1

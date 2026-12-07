@@ -57,6 +57,11 @@ Done when: a typed Roman Urdu request becomes a confirmed request with a ranked 
 - [x] **FR-411** Demo mode with time compression
 - [x] **FR-501 to 507, 509, 510** WhatsApp: webhook verification, signature check, idempotency, conversation router, buttons with typed fallbacks, location request, language matching, 24-hour window check (verified on the simulated channel and with unit tests; live Meta sending is untested)
 - [ ] Flip `CHANNEL=whatsapp` in the deployed environment and run the manual checklist (TRD section 14)
+- [x] Test channel `CHANNEL=agent`: WhatsApp Agents chats ("receiver" plays the requester, "donor" plays Demo Donor A), polling, numbered replies instead of buttons, simulated fallback (unofficial API, unverified against Meta live; not a replacement for the Cloud API)
+- [x] One-message intake in the team format (Name, Age, Case, Blood Group Required, Hospital, Attendant Contact) on web and WhatsApp; patient card shown to a donor only after they accept
+- [x] English by default on every channel; Roman Urdu or Urdu only on request ("roman urdu", "urdu", "english")
+- [x] Blood group "Any" on a request (blood bank decides) and "Unknown" for donors (registered, never matched, set later). Both need medical-advisor sign-off
+- [x] Landing page at `/` (deliberate override of UI/UX 8.1; request box now at `/request`)
 - [x] **FR-601 to 604** Duplicate detection, risk score, payment flag, review queue
 - [x] **FR-605** Console: request detail with understanding panel, ranked donors with reasons, timeline, actions; map view (UI/UX 8.9)
 - [x] **FR-102** WhatsApp donor onboarding
