@@ -61,6 +61,12 @@ agent:
 
 channels:
   inbound_per_minute: 20       # messages from one number per minute before extras are ignored
+  # WhatsApp Agents channel (testing). Numbers below are the limits reported for the unofficial agent API.
+  agent_sends_per_minute: 12   # we stay under this per agent; extras fall back to the simulated phone
+  agent_poll_timeout_s: 25     # long poll
+  agent_poll_limit: 50
+  agent_backoff_s: 10          # wait after a 429 or a network error
+  agent_text_limit: 4000       # longer replies are split
 
 demo:
   time_compression: 30        # 30 minutes become 1 minute when DEMO_MODE=true

@@ -36,7 +36,7 @@ class Settings(BaseSettings):
     llm_model_smart: str = ""
     llm_timeout_s: float = 6.0
 
-    channel: Literal["simulated", "whatsapp"] = "simulated"
+    channel: Literal["simulated", "whatsapp", "agent"] = "simulated"
     wa_api_version: str = ""
     wa_phone_number_id: str = ""
     wa_business_account_id: str = ""
@@ -44,6 +44,12 @@ class Settings(BaseSettings):
     wa_app_secret: str = ""
     wa_verify_token: str = ""
     wa_public_number: str = ""
+    # WhatsApp "Agents" (personal agent chats, testing only). One agent per demo person. Unofficial API, see channels/agent_platform.py
+    wa_agent_base_url: str = "https://api.whatsapp.com/agent/v1"
+    wa_agent_requester_key: str = ""
+    wa_agent_donor_key: str = ""
+    wa_agent_requester_phone: str = "+923005559001"   # the simulator persona each agent chat plays
+    wa_agent_donor_phone: str = "+923005559002"
 
     map_style_url: str = ""
 
@@ -141,6 +147,11 @@ class AgentRules(BaseModel):
 
 class ChannelRules(BaseModel):
     inbound_per_minute: int
+    agent_sends_per_minute: int
+    agent_poll_timeout_s: int
+    agent_poll_limit: int
+    agent_backoff_s: int
+    agent_text_limit: int
 
 
 class DemoRules(BaseModel):
