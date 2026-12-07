@@ -37,6 +37,8 @@ export function formatClock(iso: string): string {
 }
 
 export function groupName(g: string): string {
+  if (g === "Any") return "any blood group";
+  if (g === "Unknown") return "blood group not known";
   const sign = g.endsWith("+") ? "positive" : "negative";
   return `${g.slice(0, -1)} ${sign}`;
 }

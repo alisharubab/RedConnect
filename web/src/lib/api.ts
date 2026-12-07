@@ -47,6 +47,8 @@ export const api = {
 // ---------------------------------------------------------------- types (mirror api/app/schemas.py)
 
 export type Group = "A+" | "A-" | "B+" | "B-" | "AB+" | "AB-" | "O+" | "O-";
+/** A request can accept any group ("Any"); a donor may not know theirs yet ("Unknown"). Neither is ever guessed. */
+export type ShownGroup = Group | "Any" | "Unknown";
 export const GROUPS: Group[] = ["O+", "O-", "A+", "A-", "B+", "B-", "AB+", "AB-"];
 export type Urgency = "critical" | "urgent" | "planned";
 
@@ -75,8 +77,12 @@ export interface HospitalMatch {
 }
 export interface Understanding {
   draft_id: string;
+  patient_name: Field<string>;
+  patient_age: Field<number>;
+  patient_condition: Field<string>;
+  attendant_phone: Field<string>;
   language: string;
-  blood_group: Field<Group>;
+  blood_group: Field<ShownGroup>;
   component: Field<"whole_blood" | "platelets">;
   units: Field<number>;
   hospital_text: Field<string>;
@@ -97,7 +103,7 @@ export interface Understanding {
   note: string;
 }
 export interface BoardItem {
-  blood_group: Group;
+  blood_group: ShownGroup;
   component: string;
   units_needed: number;
   units_covered: number;
@@ -112,7 +118,7 @@ export interface Track {
   status: string;
   urgency: Urgency;
   urgency_reason: string | null;
-  blood_group: Group;
+  blood_group: ShownGroup;
   component: string;
   units_needed: number;
   units_covered: number;
@@ -138,7 +144,7 @@ export interface DonorProfile {
   id: string;
   name: string;
   phone: string;
-  blood_group: Group;
+  blood_group: ShownGroup;
   sex: string | null;
   dob: string;
   weight_band: string;
@@ -164,7 +170,7 @@ export interface AdminRow {
   status: string;
   urgency: Urgency;
   urgency_reason: string | null;
-  blood_group: Group;
+  blood_group: ShownGroup;
   component: string;
   units_needed: number;
   units_covered: number;
@@ -186,7 +192,7 @@ export interface Candidate {
   rank: number;
   donor_id: string;
   name: string;
-  blood_group: Group;
+  blood_group: ShownGroup;
   area: string | null;
   distance_km: number;
   score: number;
@@ -197,7 +203,13 @@ export interface Candidate {
   phone: string | null;
   sample: boolean;
 }
+export interface PatientCard {
+  name: string | null;
+  age: number | null;
+  condition: string | null;
+}
 export interface AdminDetail extends AdminRow {
+  patient: (PatientCard & { attendant_phone: string | null }) | null;
   raw_text: string;
   extraction: Record<string, unknown> | null;
   lat: number | null;
@@ -223,13 +235,14 @@ export interface MyDonor {
   sample: boolean;
 }
 export interface OfferView {
+  patient?: PatientCard | null; // only after this donor accepted
   id: string;
   status: string;
   sent_at: string | null;
   expires_at: string | null;
   eta_minutes: number | null;
   reason: string | null;
-  blood_group: Group | null;
+  blood_group: ShownGroup | null;
   urgency: Urgency | null;
   urgency_reason: string | null;
   needed_by: string | null;
@@ -248,7 +261,7 @@ export interface AdminOffer {
   id: string;
   donor_id: string;
   name: string;
-  blood_group: Group | null;
+  blood_group: ShownGroup | null;
   status: string;
   wave: number;
   score: number;
