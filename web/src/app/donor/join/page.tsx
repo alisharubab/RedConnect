@@ -12,7 +12,7 @@ export default function JoinPage() {
   const [areas, setAreas] = useState<Area[]>([]);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [group, setGroup] = useState<Group | null>(null);
+  const [group, setGroup] = useState<Group | "Unknown" | null>(null);
   const [sex, setSex] = useState<"male" | "female" | "other" | null>(null);
   const [dob, setDob] = useState("");
   const [weight, setWeight] = useState<"under_50" | "50_plus" | null>(null);
@@ -81,7 +81,17 @@ export default function JoinPage() {
         <div>
           <Label hint={t("join.groupHint")}>{t("join.group")}</Label>
           <div className="mt-2">
-            <GroupPicker value={group} onChange={setGroup} />
+            <GroupPicker value={group === "Unknown" ? null : group} onChange={setGroup} />
+            <label className="mt-3 flex items-start gap-3">
+              <input
+                type="checkbox"
+                checked={group === "Unknown"}
+                onChange={(e) => setGroup(e.target.checked ? "Unknown" : null)}
+                className="mt-1.5 h-5 w-5 accent-[#232A35]"
+              />
+              <span>{t("join.groupUnknown")}</span>
+            </label>
+            {group === "Unknown" && <p className="mt-2 max-w-[56ch] text-caption text-ink-2">{t("join.groupUnknownNote")}</p>}
           </div>
         </div>
         <div>

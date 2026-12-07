@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { BloodTile, Button, LinkButton, Notice, Skeleton, UrgencyChip } from "@/components/ui";
+import { BloodTile, Button, GroupPicker, LinkButton, Notice, Skeleton, UrgencyChip } from "@/components/ui";
 import { api, ApiError, type DonorProfile, type MyOffers, type OfferView } from "@/lib/api";
 import { formatDate, formatWhen } from "@/lib/format";
 import { useI18n } from "@/lib/i18n";
@@ -97,6 +97,21 @@ export default function DonorHome() {
         <BloodTile group={me.blood_group} size={72} />
       </div>
 
+      {me.blood_group === "Unknown" && (
+        <section className="mt-8 rounded-panel border border-line bg-sunken p-4 sm:p-5" aria-label={t("profile.setGroup")}>
+          <h2 className="text-h6">{t("profile.setGroup")}</h2>
+          <p className="mt-1 max-w-[56ch] text-ink-2">{t("profile.setGroupNote")}</p>
+          <div className="mt-3">
+            <GroupPicker
+              value={null}
+              onChange={(g) => {
+                if (window.confirm(`${t("profile.setGroup")}: ${g}?`)) void api.patch<DonorProfile>("/donors/me", { blood_group: g }).then(setMe);
+              }}
+            />
+          </div>
+        </section>
+      )}
+
       <section className="mt-8 rounded-panel border border-line bg-surface p-4 sm:p-5" aria-label={t("donor.available")}>
         <p className="font-semibold">{statusText}</p>
         <div className="mt-3 flex flex-wrap gap-2">
@@ -181,6 +196,12 @@ export default function DonorHome() {
                 <li key={o.id} className="rounded-panel border border-line bg-surface p-4">
                   <p className="font-semibold" dir="auto">{o.hospital}</p>
                   <p className="text-ink-2">{o.area}</p>
+                  {o.patient && (
+                    <p className="mt-2" dir="auto">
+                      {t("donor.patient")}:{" "}
+                      {[o.patient.name, o.patient.age != null ? String(o.patient.age) : null, o.patient.condition].filter(Boolean).join(", ")}
+                    </p>
+                  )}
                   {o.requester_phone && (
                     <p className="mt-2">
                       {t("donor.requesterPhone")}:{" "}
