@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef, type ButtonHTMLAttributes, type InputHTMLAttributes, type ReactNode, type TextareaHTMLAttributes } from "react";
-import { GROUPS, type Group, type Urgency } from "@/lib/api";
+import { GROUPS, type Group, type ShownGroup, type Urgency } from "@/lib/api";
 import { groupName } from "@/lib/format";
 import { useI18n } from "@/lib/i18n";
 
@@ -139,8 +139,8 @@ const ABO = {
   AB: { fill: "bg-grp-ab text-white", tint: "bg-grp-ab-tint border-grp-ab text-ink" },
 } as const;
 
-export function aboOf(g: Group): keyof typeof ABO {
-  return g.slice(0, -1) as keyof typeof ABO;
+export function aboOf(g: ShownGroup): keyof typeof ABO | null {
+  return g === "Any" || g === "Unknown" ? null : (g.slice(0, -1) as keyof typeof ABO);
 }
 
 const TILE_SIZE: Record<number, string> = {
@@ -150,9 +150,10 @@ const TILE_SIZE: Record<number, string> = {
   120: "h-[7.5rem] min-w-[7.5rem] px-3 text-[3rem]",
 };
 
-export function BloodTile({ group, size = 44, className }: { group: Group; size?: 28 | 44 | 72 | 120; className?: string }) {
+export function BloodTile({ group, size = 44, className }: { group: ShownGroup; size?: 28 | 44 | 72 | 120; className?: string }) {
   const positive = group.endsWith("+");
-  const abo = ABO[aboOf(group)];
+  const key = aboOf(group);
+  const abo = key ? ABO[key] : null;
   return (
     <span
       role="img"
@@ -161,11 +162,11 @@ export function BloodTile({ group, size = 44, className }: { group: Group; size?
       className={cx(
         "inline-flex shrink-0 items-center justify-center rounded-tile font-display font-bold leading-none",
         TILE_SIZE[size],
-        positive ? abo.fill : cx("border-2", abo.tint),
+        !abo ? "border-2 border-dashed border-ink-2 bg-surface text-ink" : positive ? abo.fill : cx("border-2", abo.tint),
         className,
       )}
     >
-      {group}
+      {group === "Unknown" ? "?" : group}
     </span>
   );
 }
