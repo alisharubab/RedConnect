@@ -89,10 +89,8 @@ PERSONAS: list[dict[str, Any]] = [
 ]
 
 
-@router.get("/sim/personas")
-async def personas(session: AsyncSession = Depends(get_session)) -> dict[str, Any]:
-    """The three phones on the /sim page. The two donors are synthetic rows near PIMS, created on first use."""
-    _sim_enabled()
+async def ensure_personas(session: AsyncSession) -> None:
+    """The two demo donors are synthetic rows near PIMS, created on first use (also at start-up with CHANNEL=agent)."""
     for p in PERSONAS:
         if p["role"] != "donor":
             continue
@@ -106,6 +104,13 @@ async def personas(session: AsyncSession = Depends(get_session)) -> dict[str, An
             except IntegrityError:
                 pass
     await session.commit()
+
+
+@router.get("/sim/personas")
+async def personas(session: AsyncSession = Depends(get_session)) -> dict[str, Any]:
+    """The three phones on the /sim page."""
+    _sim_enabled()
+    await ensure_personas(session)
     return {"phones": [{k: v for k, v in p.items() if k in ("role", "label", "name", "phone", "blood_group", "language")}
                        for p in PERSONAS], "sample": True, "demo_mode": get_settings().demo_mode}
 

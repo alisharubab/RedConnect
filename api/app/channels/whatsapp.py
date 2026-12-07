@@ -155,7 +155,14 @@ def get_channel() -> ChannelAdapter:
     if _channel is None:
         s = get_settings()
         sim = SimulatedChannel()
-        _channel = sim if s.channel == "simulated" else FallbackChannel(WhatsAppChannel(s), sim)
+        if s.channel == "agent":
+            from app.channels.agent_platform import (
+                AgentPlatformChannel,  # late import: it imports Inbound from here
+            )
+
+            _channel = FallbackChannel(AgentPlatformChannel(s), sim)
+        else:
+            _channel = sim if s.channel == "simulated" else FallbackChannel(WhatsAppChannel(s), sim)
     return _channel
 
 

@@ -13,6 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app import auth, db, models
 from app.agent.executor import tick_all, tick_interval
 from app.ai.llm import TraceRecord, get_llm
+from app.channels import agent_platform
 from app.config import get_rules, get_settings
 from app.privacy import redact_phones
 from app.routers import admin, analytics, channels, donors, public
@@ -65,7 +66,18 @@ async def lifespan(_: FastAPI):  # noqa: ANN201
     get_llm().trace_sink = _trace_sink
     log.info("Red Connect API ready (channel=%s)", get_settings().channel)
     loop = asyncio.create_task(_agent_loop()) if cfg.agent_enabled else None
+    pollers: list[asyncio.Task[None]] = []
+    if cfg.channel == "agent" and cfg.agent_enabled:
+        async with db.session_factory()() as s:
+            await channels.ensure_personas(s)
+        pollers = [asyncio.create_task(agent_platform.poll_forever(link, db.session_factory()))
+                   for link in agent_platform.links_from(cfg)]
+        log.info("WhatsApp Agents: polling %d agent chat(s)", len(pollers))
     yield
+    for t in pollers:
+        t.cancel()
+        with contextlib.suppress(asyncio.CancelledError):
+            await t
     if loop is not None:
         loop.cancel()
         with contextlib.suppress(asyncio.CancelledError):
