@@ -69,6 +69,10 @@ async def update_me(body: schemas.DonorPatch, donor: models.Donor = Depends(auth
         donor.name = body.name.strip()
     if body.language:
         donor.language = body.language
+    if body.blood_group:
+        if donor.blood_group != "Unknown":
+            raise HTTPException(422, {"code": "group_locked", "message": "Your blood group is already set. Ask the blood bank if it is wrong."})
+        donor.blood_group = body.blood_group  # self-reported, like at registration; the blood bank still decides
     if body.weight_band:
         res = eligibility.check_registration(donor.dob, body.weight_band, clock.today(), rules)
         if not res.ok:
@@ -112,7 +116,9 @@ async def _offer_view(session: AsyncSession, o: models.Offer) -> dict[str, Any]:
         "hospital_lat": h.lat if h and revealed else None, "hospital_lng": h.lng if h and revealed else None,
         "distance_km": (o.score_breakdown or {}).get("distance_km"),
         # the requester's number is shared with a donor only after that donor accepts
-        "requester_phone": requester.phone if revealed and requester else None,
+        "requester_phone": (r.attendant_phone or (requester.phone if requester else None)) if revealed and r else None,
+        "patient": {"name": r.patient_name, "age": r.patient_age, "condition": r.patient_condition}
+        if revealed and r and (r.patient_name or r.patient_age or r.patient_condition) else None,
     }
 
 

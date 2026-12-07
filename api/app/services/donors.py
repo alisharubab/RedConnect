@@ -14,7 +14,7 @@ from app.matching import eligibility
 from app.privacy import normalize_phone
 from app.services import reference
 
-VALID_GROUPS = {"A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"}
+VALID_GROUPS = {"A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-", "Unknown"}
 
 
 class RegistrationError(Exception):
