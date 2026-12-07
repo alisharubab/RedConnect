@@ -36,6 +36,8 @@ def _phrase(key: str, donor: DonorFacts, bd: ScoreBreakdown, today: date, lang: 
             return "bilkul same group" if ur else "exact group match"
         if bd.exact_kind == "same_abo":
             return "same ABO group" if ur else "same ABO group, other Rh"
+        if bd.exact_kind == "any":
+            return "koi bhi group chalega" if ur else "any group accepted"
         return "compatible group" if ur else "compatible group"
     if key == "rest":
         if donor.last_donation_date is None:

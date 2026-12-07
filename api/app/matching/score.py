@@ -83,7 +83,8 @@ def score_donor(
         else sc.no_history_neutral
     )
     kind = match_kind(patient_group, donor.blood_group)
-    s_exact = {"exact": 1.0, "same_abo": sc.exact_same_abo_other_rh, "other": sc.exact_other_compatible}[kind]
+    s_exact = {"exact": 1.0, "same_abo": sc.exact_same_abo_other_rh, "other": sc.exact_other_compatible,
+               "any": sc.exact_other_compatible}[kind]
     if donor.last_donation_date is None:
         s_rest = sc.no_history_neutral
     else:

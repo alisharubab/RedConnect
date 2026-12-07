@@ -11,9 +11,13 @@ from typing import Literal
 
 BloodGroup = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"]
 Component = Literal["whole_blood", "platelets"]
-MatchKind = Literal["exact", "same_abo", "other"]
+MatchKind = Literal["exact", "same_abo", "other", "any"]
 
 GROUPS: tuple[str, ...] = ("O-", "O+", "A-", "A+", "B-", "B+", "AB-", "AB+")
+# A request may say "Any": every known donor group is acceptable and the blood bank decides.
+# A donor may say "Unknown": we never guess it, so that donor is not asked until the group is set.
+ANY = "Any"
+UNKNOWN = "Unknown"
 
 # patient group -> compatible donor groups, best first (FRD BR-01)
 _WHOLE_BLOOD: dict[str, tuple[str, ...]] = {
@@ -42,6 +46,8 @@ def is_valid_group(group: str) -> bool:
 
 def compatible_donors(patient_group: str, component: str = "whole_blood") -> tuple[str, ...]:
     """Donor groups allowed for this patient, best first. Raises ValueError on an unknown group."""
+    if patient_group == ANY:
+        return GROUPS
     if patient_group not in _WHOLE_BLOOD:
         raise ValueError(f"unknown blood group: {patient_group!r}")
     if component == "platelets":
@@ -56,6 +62,8 @@ def is_compatible(patient_group: str, donor_group: str, component: str = "whole_
 
 def match_kind(patient_group: str, donor_group: str) -> MatchKind:
     """How close the donor's group is to the patient's, used by the score (S_exact) and the reason text."""
+    if patient_group == ANY:
+        return "any"
     if donor_group == patient_group:
         return "exact"
     if abo(donor_group) == abo(patient_group):
