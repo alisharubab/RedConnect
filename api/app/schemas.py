@@ -8,12 +8,15 @@ from typing import Any, Literal
 from pydantic import BaseModel, Field
 
 BloodGroup = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"]
+RequestGroup = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-", "Any"]  # a request may accept any group
+DonorGroup = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-", "Unknown"]  # a donor may not know theirs
 
 
 class DraftIn(BaseModel):
     text: str = Field(min_length=3, max_length=2000)
     contact_phone: str | None = None
     channel: Literal["web"] = "web"
+    language: Literal["en", "ur", "roman_ur"] = "en"  # the page language: replies follow it
 
 
 class AnswerIn(BaseModel):
@@ -61,6 +64,10 @@ class UnderstandingOut(BaseModel):
     urgency: Literal["critical", "urgent", "planned"]
     urgency_reason: str
     patient_label: FieldOut
+    patient_name: FieldOut
+    patient_age: FieldOut
+    patient_condition: FieldOut
+    attendant_phone: FieldOut
     mentions_payment: bool
     recurring: bool
     missing: list[str]
@@ -72,7 +79,7 @@ class UnderstandingOut(BaseModel):
 
 
 class EditsIn(BaseModel):
-    blood_group: BloodGroup | None = None
+    blood_group: RequestGroup | None = None
     units: int | None = Field(default=None, ge=1, le=50)
     hospital_id: str | None = None
     component: Literal["whole_blood", "platelets"] | None = None
@@ -98,7 +105,7 @@ class TrackAction(BaseModel):
 class DonorIn(BaseModel):
     name: str = Field(min_length=2, max_length=120)
     phone: str
-    blood_group: BloodGroup
+    blood_group: DonorGroup
     sex: Literal["male", "female", "other"]
     dob: date
     weight_band: Literal["under_50", "50_plus"]
@@ -118,6 +125,7 @@ class DonorPatch(BaseModel):
     weight_band: Literal["under_50", "50_plus"] | None = None
     last_donation_date: date | None = None
     language: Literal["en", "ur", "roman_ur"] | None = None
+    blood_group: BloodGroup | None = None  # only allowed while the stored group is "Unknown"
 
 
 class AvailabilityIn(BaseModel):

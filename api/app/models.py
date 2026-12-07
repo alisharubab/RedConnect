@@ -54,7 +54,7 @@ class Donor(IdMixin, Base):
     sex: Mapped[str | None] = mapped_column(String(10))
     dob: Mapped[date] = mapped_column(Date)
     weight_band: Mapped[str] = mapped_column(String(10), default="50_plus")
-    blood_group: Mapped[str] = mapped_column(String(3))
+    blood_group: Mapped[str] = mapped_column(String(8))  # a group, or "Unknown" (never asked until it is set)
     lat: Mapped[float] = mapped_column(Float)
     lng: Mapped[float] = mapped_column(Float)
     area_label: Mapped[str | None] = mapped_column(String(120))
@@ -107,6 +107,11 @@ class Request(IdMixin, Base):
     urgency: Mapped[str] = mapped_column(String(10), default="urgent")
     urgency_reason: Mapped[str | None] = mapped_column(String(240))
     patient_label: Mapped[str | None] = mapped_column(String(60))
+    # patient card (optional). Never in public or pre-accept views: a donor sees it only after accepting (BR-08).
+    patient_name: Mapped[str | None] = mapped_column(String(80))
+    patient_age: Mapped[int | None] = mapped_column(Integer)
+    patient_condition: Mapped[str | None] = mapped_column(String(120))
+    attendant_phone: Mapped[str | None] = mapped_column(String(20))
     replacement_required: Mapped[bool] = mapped_column(Boolean, default=False)
     recurring: Mapped[bool] = mapped_column(Boolean, default=False)
     # pending_review -> open -> covered (enough accepted) -> fulfilled (donations confirmed); or cancelled | closed | expired

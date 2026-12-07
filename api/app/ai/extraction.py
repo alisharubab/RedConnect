@@ -19,12 +19,13 @@ from pydantic import BaseModel, Field
 
 from app.ai import timeparse, urgency
 from app.ai.llm import LLM
+from app.ai.patient import parse_card
 from app.config import Rules, get_rules
 from app.hospitals.index import HospitalIndex, HospitalMatch, guess_unlisted_phrase
 from app.hospitals.normalize import _DIGITS
 
 T = TypeVar("T")
-BloodGroupStr = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"]
+BloodGroupStr = Literal["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-", "Any"]
 Language = Literal["en", "ur", "roman_ur", "mixed"]
 MissingKey = Literal["blood_group", "units", "hospital", "needed_by"]
 
@@ -49,6 +50,10 @@ class Extraction(BaseModel):
     urgency: Literal["critical", "urgent", "planned"] = "urgent"
     urgency_reason: str = ""
     patient_label: Extracted[str] = Field(default_factory=Extracted)
+    patient_name: Extracted[str] = Field(default_factory=Extracted)  # card fields: shown to a donor only after they accept
+    patient_age: Extracted[int] = Field(default_factory=Extracted)
+    patient_condition: Extracted[str] = Field(default_factory=Extracted)
+    attendant_phone: Extracted[str] = Field(default_factory=Extracted)
     replacement_required: Extracted[bool] = Field(default_factory=Extracted)
     recurring: bool = False
     mentions_payment: bool = False
@@ -246,6 +251,9 @@ def extract_with_rules(text: str, now: datetime, index: HospitalIndex, rules: Ru
     if pm:
         ex.patient_label = Extracted(value=pm.group(1), source=pm.group(1))
 
+    apply_card(ex, text)
+    apply_any_group(ex, text)
+
     # intent, gaps and the one follow-up question
     ex.intent = classify_intent(text, ex.blood_group.value is not None, hm is not None)  # type: ignore[assignment]
     if ex.intent == "new_request":
@@ -253,6 +261,35 @@ def extract_with_rules(text: str, now: datetime, index: HospitalIndex, rules: Ru
         ex.follow_up_question = follow_up_for(ex.missing, lang)
         # a follow-up is only for items we cannot assume; units alone is assumed, not asked
     return ex
+
+
+_ANY_GROUP = re.compile(r"blood\s*group(?:\s*required)?\s*[:\-]\s*(any(?:\s*group)?|koi\s*bhi(?:\s*group)?)\b|\bany\s+blood\s+group\b", re.I)
+_BAGS_LABEL = re.compile(r"\b(?:bags?|units?|quantity)\s*[:\-]\s*(\d{1,2})\b", re.I)
+
+
+def apply_any_group(ex: Extraction, text: str) -> None:
+    """"Blood Group Required: Any" means every group is acceptable. A named group in the text always wins."""
+    if ex.blood_group.value is None:
+        m = _ANY_GROUP.search(text)
+        if m:
+            ex.blood_group = Extracted(value="Any", source=m.group())  # type: ignore[arg-type]
+    if ex.units.value is None:
+        b = _BAGS_LABEL.search(text.translate(_DIGITS))
+        if b:
+            ex.units = Extracted(value=int(b.group(1)), source=b.group())
+
+
+def apply_card(ex: Extraction, text: str) -> None:
+    """Name, age, case and attendant contact from `Label: value` lines (always code, never the model)."""
+    card = parse_card(text)
+    if card.name:
+        ex.patient_name = Extracted(value=card.name, source=card.name)
+    if card.age is not None:
+        ex.patient_age = Extracted(value=card.age, source=str(card.age))
+    if card.condition:
+        ex.patient_condition = Extracted(value=card.condition, source=card.condition)
+    if card.attendant_phone:
+        ex.attendant_phone = Extracted(value=card.attendant_phone, source=None)
 
 
 def finalize(ex: Extraction, rules: Rules | None = None) -> None:
@@ -334,6 +371,8 @@ async def extract(
         out.hospital_text = rules_ex.hospital_text
     if out.units.value is None:
         out.units = rules_ex.units
+    apply_card(out, text)
+    apply_any_group(out, text)
     finalize(out, rules)
     out.follow_up_question = follow_up_for(out.missing, out.language)
     return out, False

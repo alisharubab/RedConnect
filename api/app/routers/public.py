@@ -44,6 +44,8 @@ def understanding_out(u: svc.Understanding) -> schemas.UnderstandingOut:
         hospital=match_out(u.hospital) if u.hospital else None,
         hospital_listed=u.hospital is not None, area_text=f(ex.area_text), needed_by=f(ex.needed_by),
         urgency=ex.urgency, urgency_reason=ex.urgency_reason, patient_label=f(ex.patient_label),
+        patient_name=f(ex.patient_name), patient_age=f(ex.patient_age), patient_condition=f(ex.patient_condition),
+        attendant_phone=f(ex.attendant_phone),
         mentions_payment=ex.mentions_payment, recurring=ex.recurring, missing=list(ex.missing),
         follow_up=u.follow_up, can_confirm=u.can_confirm, blocking=u.blocking, used_fallback=u.used_fallback,
         note=UNDERSTANDING_NOTE,
@@ -97,7 +99,7 @@ async def list_areas(city: str | None = None) -> list[dict[str, object]]:
 @router.post("/requests/draft")
 async def create_draft(body: schemas.DraftIn, session: AsyncSession = Depends(get_session)) -> schemas.UnderstandingOut:
     try:
-        u = await svc.create_draft(session, body.text, body.contact_phone, body.channel)
+        u = await svc.create_draft(session, body.text, body.contact_phone, body.channel, body.language)
     except svc.DraftError as exc:
         raise _draft_error(exc) from exc
     await session.commit()

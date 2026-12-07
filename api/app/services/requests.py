@@ -76,12 +76,21 @@ async def _run_extraction(text: str, request_id: str | None = None) -> tuple[ext
     return await ext.extract(text, clock.now(), get_index(), get_llm(), get_rules(), request_id=request_id)
 
 
-async def create_draft(session: AsyncSession, text: str, contact_phone: str | None, channel: str = "web") -> Understanding:
+def _use_language(ex: ext.Extraction, language: str) -> None:
+    """English unless the sender chose another language. The text is still understood in any of them; only our replies follow this."""
+    ex.language = language if language in ("en", "ur", "roman_ur") else "en"  # type: ignore[assignment]
+    ex.follow_up_question = ext.follow_up_for(ex.missing, ex.language)
+
+
+async def create_draft(
+    session: AsyncSession, text: str, contact_phone: str | None, channel: str = "web", language: str = "en",
+) -> Understanding:
     rules = get_rules()
     phone = normalize_phone(contact_phone) if contact_phone else None
     if contact_phone and phone is None:
         raise DraftError("bad_phone", "That does not look like a Pakistani mobile number.")
     ex, fallback = await _run_extraction(text)
+    _use_language(ex, language)
     draft = models.Draft(contact_phone=phone, channel=channel, texts=[text], follow_ups_asked=0)
     if ex.follow_up_question:
         draft.follow_ups_asked = 1
@@ -98,6 +107,7 @@ async def answer_draft(session: AsyncSession, draft_id: str, text: str) -> Under
     rules = get_rules()
     draft.texts = [*draft.texts, text]
     ex, fallback = await _run_extraction("\n".join(draft.texts))
+    _use_language(ex, (draft.extraction or {}).get("language", "en"))  # the language chosen at the start stays
     if ex.follow_up_question and draft.follow_ups_asked < rules.extraction.max_follow_ups:
         draft.follow_ups_asked += 1
     draft.extraction, draft.used_fallback = ex.model_dump(mode="json"), fallback
@@ -213,7 +223,8 @@ async def confirm_draft(
         hospital_id=hospital_row.id if hospital_row else None,
         hospital_text=ex.hospital_text.value if hospital is None else hospital.name,
         area_text=ex.area_text.value, lat=lat, lng=lng, needed_by=needed_by, urgency=urgency,
-        urgency_reason=reason, patient_label=ex.patient_label.value,
+        urgency_reason=reason, patient_label=ex.patient_label.value, patient_name=ex.patient_name.value,
+        patient_age=ex.patient_age.value, patient_condition=ex.patient_condition.value, attendant_phone=ex.attendant_phone.value,
         replacement_required=bool(ex.replacement_required.value), recurring=ex.recurring,
         status="open", wave=0,
         radius_km=rules.waves[urgency][0].radius_km, risk_flags=[f[0] for f in flags],
