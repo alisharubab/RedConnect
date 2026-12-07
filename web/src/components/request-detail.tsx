@@ -166,6 +166,19 @@ export function RequestDetail({ id }: { id: string }) {
         </section>
       )}
 
+      {d.patient && (d.patient.name || d.patient.age != null || d.patient.condition || d.patient.attendant_phone) && (
+        <section aria-labelledby="patient">
+          <h3 id="patient" className="text-h6">Patient card</h3>
+          <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1">
+            {d.patient.name && (<><dt className="text-ink-2">Name</dt><dd dir="auto">{d.patient.name}</dd></>)}
+            {d.patient.age != null && (<><dt className="text-ink-2">Age</dt><dd className="tnum">{d.patient.age}</dd></>)}
+            {d.patient.condition && (<><dt className="text-ink-2">Case</dt><dd dir="auto">{d.patient.condition}</dd></>)}
+            {d.patient.attendant_phone && (<><dt className="text-ink-2">Attendant</dt><dd dir="ltr" className="tnum">{d.patient.attendant_phone}</dd></>)}
+          </dl>
+          <p className="mt-2 text-caption text-ink-2">Donors see this only after they accept.</p>
+        </section>
+      )}
+
       <section aria-labelledby="msg">
         <h3 id="msg" className="text-h6">Original message</h3>
         <p dir="auto" className="mt-2 whitespace-pre-wrap rounded-control bg-sunken px-3.5 py-3">{d.raw_text}</p>
