@@ -40,15 +40,21 @@ STEPS = ("name", "group", "sex", "dob", "weight", "last", "location")
 
 # ---------------------------------------------------------------- helpers
 
+# A person switches language by asking. Everything is English until then, whatever language they write in.
+_SWITCH = re.compile(r"^\s*(?:language\s*[:\-]?\s*)?(english|inglish|انگریزی|roman\s*urdu|roman|urdu|اردو)\s*[.!]?\s*$", re.I)
+
+
+def requested_language(text: str) -> str | None:
+    m = _SWITCH.match(text)
+    if not m:
+        return None
+    w = m.group(1).lower().replace(" ", "")
+    return "en" if w in ("english", "inglish", "انگریزی") else "ur" if w in ("urdu", "اردو") else "roman_ur"
+
+
 def sender_language(text: str, conv: models.Conversation) -> str:
-    """Per-message language when the text is long enough to tell, else the conversation's last language."""
-    if len(text.strip()) < 4:
-        return norm_lang(conv.language)
-    if re.search(r"[؀-ۿ]", text):
-        return "ur"
-    if _ROMAN_WORDS.search(text):
-        return "roman_ur"
-    return "en" if len(text.split()) > 2 else norm_lang(conv.language)
+    """The conversation's language: English by default, changed only when the person asks (see requested_language)."""
+    return requested_language(text) or norm_lang(conv.language)
 
 
 async def _reply(session: AsyncSession, phone: str, lang: str, key: str, buttons: list[tuple[str, str]] | None = None,
@@ -116,6 +122,9 @@ async def handle_inbound(session: AsyncSession, inb: Inbound, channel: str = "wh
         return True
     text = inb.text.strip()
 
+    if inb.kind == "text" and requested_language(text):
+        await _reply(session, phone, lang, "language_set")  # English is the default; this is how a person switches
+        return True
     if inb.kind == "text" and donor_reply.parse_with_rules(text).action == "stop":
         await _stop(session, conv, phone, lang)
         return True
@@ -232,7 +241,7 @@ async def _donor_decision(
 
 async def _new_request(session: AsyncSession, conv: models.Conversation, phone: str, lang: str, text: str, channel: str) -> None:
     try:
-        u = await req_svc.create_draft(session, text, phone, channel)
+        u = await req_svc.create_draft(session, text, phone, channel, lang)
     except req_svc.DraftError:
         await _reply(session, phone, lang, "help")
         return
@@ -247,6 +256,14 @@ async def _new_request(session: AsyncSession, conv: models.Conversation, phone: 
         await _reply(session, phone, lang, "help")
         return
     await _after_understanding(session, conv, phone, lang, u)
+
+
+def _patient_sentence(ex: object, lang: str) -> str:
+    """"Patient: Ambreen Ahmad, age 60. Case: ITP. Donors see this only after they accept. " or an empty string."""
+    stub = models.Request(patient_name=ex.patient_name.value, patient_age=ex.patient_age.value,
+                          patient_condition=ex.patient_condition.value)
+    card = offers.patient_card_text(stub, lang)
+    return f"{card} {msg('patient_after_accept', lang)} " if card else ""
 
 
 def _hospital_name(u: req_svc.Understanding) -> str:
@@ -271,7 +288,7 @@ async def _after_understanding(session: AsyncSession, conv: models.Conversation,
         session, phone, lang, "understood",
         buttons=[(f"draft:confirm:{u.draft_id}", msg("btn_confirm", lang)), (f"draft:fix:{u.draft_id}", msg("btn_fix", lang))],
         units=ex.units.value or 1, group=ex.blood_group.value, hospital=_hospital_name(u), when=when,
-        reason=ex.urgency_reason or "")
+        reason=ex.urgency_reason or "", patient=_patient_sentence(ex, lang))
 
 
 async def _draft_step(session: AsyncSession, conv: models.Conversation, phone: str, lang: str, inb: Inbound, channel: str) -> None:
@@ -365,9 +382,10 @@ async def _onboarding(session: AsyncSession, conv: models.Conversation, phone: s
         advance("group")
         return await _reply(session, phone, lang, "join_group")
     if step == "group":
-        if text.upper() in ("SKIP", "NAHI PATA", "DON'T KNOW"):
-            _set_state(conv, "idle")
-            return await _reply(session, phone, lang, "join_group_skip")
+        if re.sub(r"[^A-Z ]", "", text.upper()).strip() in ("SKIP", "NAHI PATA", "DONT KNOW", "DO NOT KNOW", "UNKNOWN", "NOT SURE", "NAHI MALOOM"):
+            data["blood_group"] = "Unknown"  # never guessed: this donor is not asked until the group is set
+            advance("sex")
+            return await _reply(session, phone, lang, "join_sex")
         m = _BLOOD.search(text) or re.search(r"^\s*(ab|a|b|o)\s*(\+|-)?\s*$", text, re.I)
         sign = (m.group(2) if m and m.lastindex and m.lastindex >= 2 else None) or ""
         if not m or not sign:
@@ -426,5 +444,8 @@ async def _onboarding(session: AsyncSession, conv: models.Conversation, phone: s
             _set_state(conv, "idle")
             return await _free_text(session, phone, exc.message)
         _set_state(conv, "idle")
-        return await _reply(session, phone, lang, "join_done", name=req_svc.first_name(donor.name))
+        await _reply(session, phone, lang, "join_done", name=req_svc.first_name(donor.name))
+        if donor.blood_group == "Unknown":
+            await _reply(session, phone, lang, "join_group_unknown")
+        return None
 

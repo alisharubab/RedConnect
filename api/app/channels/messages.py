@@ -11,9 +11,9 @@ Lang = Literal["en", "roman_ur", "ur"]
 
 C: dict[str, dict[str, str]] = {
     "understood": {
-        "en": "I understood: {units} bag(s) of {group} at {hospital}, needed {when}. {reason}. If a donor accepts, your number is shared with them. Is this right?",
-        "roman_ur": "Maine samjha: {hospital} mein {units} bag {group}, {when}. {reason}. Agar koi donor haan karega to uske sath aap ka number share hoga. Sahi hai?",
-        "ur": "میں نے یہ سمجھا ہے: {hospital} میں {units} بیگ {group}، {when}۔ {reason}۔ اگر کوئی ڈونر ہاں کہے گا تو آپ کا نمبر اس کے ساتھ شیئر ہوگا۔ کیا یہ درست ہے؟",
+        "en": "I understood: {units} bag(s), group {group}, at {hospital}, needed {when}. {reason}. {patient}If a donor accepts, your number is shared with them. Is this right?",
+        "roman_ur": "Maine samjha: {hospital} mein {units} bag, group {group}, {when}. {reason}. {patient}Agar koi donor haan karega to uske sath aap ka number share hoga. Sahi hai?",
+        "ur": "میں نے یہ سمجھا ہے: {hospital} میں {units} بیگ، گروپ {group}، {when}۔ {reason}۔ {patient}اگر کوئی ڈونر ہاں کہے گا تو آپ کا نمبر اس کے ساتھ شیئر ہوگا۔ کیا یہ درست ہے؟",
     },
     "btn_confirm": {"en": "Looks right, send", "roman_ur": "Sahi hai, bhejein", "ur": "ٹھیک ہے، بھیجیں"},
     "btn_fix": {"en": "Fix something", "roman_ur": "Kuch theek karein", "ur": "کچھ درست کریں"},
@@ -47,6 +47,23 @@ C: dict[str, dict[str, str]] = {
         "roman_ur": "{name} ne haan kar di hai, taqreeban {eta} minute mein pohanch jayenge. Number: {phone}. Donation ke baad Donated dabayein.",
         "ur": "{name} نے ہاں کہہ دی ہے، تقریباً {eta} منٹ میں پہنچ جائیں گے۔ نمبر: {phone}۔ عطیے کے بعد Donated دبائیں۔",
     },
+    "patient_line": {  # sent to a donor only after they accept
+        "en": "Patient: {who}.",
+        "roman_ur": "Mareez: {who}.",
+        "ur": "مریض: {who}۔",
+    },
+    "patient_after_accept": {
+        "en": "Donors see these details only after they accept.",
+        "roman_ur": "Donors ko yeh tafseel sirf haan karne ke baad dikhai jati hai.",
+        "ur": "ڈونرز کو یہ تفصیل صرف ہاں کہنے کے بعد دکھائی جاتی ہے۔",
+    },
+    "patient_age": {"en": "age {n}", "roman_ur": "umar {n} saal", "ur": "عمر {n} سال"},
+    "patient_case": {"en": "Case: {case}.", "roman_ur": "Case: {case}.", "ur": "کیس: {case}۔"},
+    "donor_confirmed_no_eta": {  # the donor did not say how long they need
+        "en": "{name} has confirmed. Call: {phone}. After the donation, tap Donated.",
+        "roman_ur": "{name} ne haan kar di hai. Number: {phone}. Donation ke baad Donated dabayein.",
+        "ur": "{name} نے ہاں کہہ دی ہے۔ نمبر: {phone}۔ عطیے کے بعد Donated دبائیں۔",
+    },
     "btn_donated": {"en": "Donated", "roman_ur": "Donate kar diya", "ur": "عطیہ دے دیا"},
     "btn_noshow": {"en": "Did not come", "roman_ur": "Nahi aaye", "ur": "نہیں آئے"},
     "covered": {
@@ -70,9 +87,9 @@ C: dict[str, dict[str, str]] = {
         "ur": "درخواست {code} بند ہو گئی ہے۔ ڈونرز سے دوبارہ نہیں پوچھا جائے گا۔",
     },
     "offer": {
-        "en": "{group} blood is needed at {hospital}, {km} km from you, {when}. {reason}. Your number will be shared if you accept. Can you donate?",
-        "roman_ur": "{hospital} mein {group} khoon ki zaroorat hai, aap se {km} km door, {when}. {reason}. Agar aap haan karein to aap ka number share hoga. Kya aap de sakte hain?",
-        "ur": "{hospital} میں {group} خون کی ضرورت ہے، آپ سے {km} کلومیٹر دور، {when}۔ {reason}۔ اگر آپ ہاں کہیں گے تو آپ کا نمبر شیئر کیا جائے گا۔ کیا آپ عطیہ دے سکتے ہیں؟",
+        "en": "Blood is needed at {hospital}, {km} km from you, {when}. Group: {group}. {reason}. Your number will be shared if you accept. Can you donate?",
+        "roman_ur": "{hospital} mein khoon ki zaroorat hai, aap se {km} km door, {when}. Group: {group}. {reason}. Agar aap haan karein to aap ka number share hoga. Kya aap de sakte hain?",
+        "ur": "{hospital} میں خون کی ضرورت ہے، آپ سے {km} کلومیٹر دور، {when}۔ گروپ: {group}۔ {reason}۔ اگر آپ ہاں کہیں گے تو آپ کا نمبر شیئر کیا جائے گا۔ کیا آپ عطیہ دے سکتے ہیں؟",
     },
     "btn_donate": {"en": "I can donate", "roman_ur": "Haan, de sakta hun", "ur": "ہاں، دے سکتا ہوں"},
     "btn_cant": {"en": "I can't", "roman_ur": "Nahi de sakta", "ur": "نہیں دے سکتا"},
@@ -117,9 +134,9 @@ C: dict[str, dict[str, str]] = {
         "ur": "اب ریڈ کنیکٹ سے پیغام نہیں آئیں گے۔ دوبارہ شروع کرنے کے لیے JOIN لکھیں۔",
     },
     "help": {
-        "en": "Tell us what blood you need, for example: PIMS mein kal subah tak 2 bag O+ chahiye. To donate, send JOIN.",
-        "roman_ur": "Bataiye kis group ka khoon chahiye, masalan: PIMS mein kal subah tak 2 bag O+ chahiye. Donor banne ke liye JOIN likhein.",
-        "ur": "بتائیں کس گروپ کا خون چاہیے، مثلاً: PIMS میں کل صبح تک 2 بیگ O+ چاہیے۔ ڈونر بننے کے لیے JOIN لکھیں۔",
+        "en": "Send the details in one message, like this:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nTo donate, send JOIN. To change language, send Roman Urdu or Urdu.",
+        "roman_ur": "Tamam tafseel ek message mein bhejein, is tarah:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nDonor banne ke liye JOIN likhein. English ke liye English likhein.",
+        "ur": "تمام تفصیل ایک پیغام میں اس طرح بھیجیں:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nڈونر بننے کے لیے JOIN لکھیں۔ انگریزی کے لیے English لکھیں۔",
     },
     "text_only": {
         "en": "We can only read text messages for now. Please type your request.",
@@ -148,9 +165,19 @@ C: dict[str, dict[str, str]] = {
         "ur": "ریڈ کنیکٹ میں خوش آمدید۔ آپ کے قریب آپ کے گروپ کی ضرورت پر پیغام آئے گا، اور نمبر صرف ہاں کہنے پر شیئر ہوگا۔ آگے بڑھنے کا مطلب آپ کی رضامندی ہے۔ آپ کا پورا نام؟",
     },
     "join_group": {
-        "en": "Which blood group are you? Reply like O+ or AB-. If you do not know, reply SKIP and ask the blood bank at your next visit.",
-        "roman_ur": "Aap ka blood group? O+ ya AB- ki tarah likhein. Agar nahi pata to SKIP likhein.",
-        "ur": "آپ کا بلڈ گروپ؟ O+ یا AB- کی طرح لکھیں۔ اگر معلوم نہیں تو SKIP لکھیں۔",
+        "en": "Which blood group are you? Reply like O+ or AB-. If you do not know, reply DONT KNOW. We will not send you requests until you set it, and the blood bank can test it for you.",
+        "roman_ur": "Aap ka blood group? O+ ya AB- ki tarah likhein. Agar nahi pata to NAHI PATA likhein. Jab tak group set nahi hota, requests nahi bhejenge.",
+        "ur": "آپ کا بلڈ گروپ؟ O+ یا AB- کی طرح لکھیں۔ اگر معلوم نہیں تو NAHI PATA لکھیں۔ جب تک گروپ طے نہ ہو، درخواستیں نہیں بھیجی جائیں گی۔",
+    },
+    "join_group_unknown": {
+        "en": "No problem. You are registered, but we will not ask you to donate until your blood group is set. A blood bank can test it. Then open your profile and add it.",
+        "roman_ur": "Koi baat nahi. Aap register ho gaye hain, magar group set hone tak donation ke liye nahi poochenge. Blood bank group test kar sakta hai. Phir apni profile mein likh dein.",
+        "ur": "کوئی بات نہیں۔ آپ رجسٹر ہو گئے ہیں، مگر گروپ طے ہونے تک عطیے کے لیے نہیں پوچھیں گے۔ بلڈ بینک گروپ ٹیسٹ کر سکتا ہے۔ پھر اپنی پروفائل میں لکھ دیں۔",
+    },
+    "language_set": {
+        "en": "Language set to English. To change it, send Roman Urdu or Urdu.",
+        "roman_ur": "Zubaan Roman Urdu kar di gayi hai. English ke liye English likhein.",
+        "ur": "زبان اردو کر دی گئی ہے۔ انگریزی کے لیے English لکھیں۔",
     },
     "join_group_skip": {
         "en": "We need your blood group to match you safely. Please ask the blood bank, then send JOIN again.",
