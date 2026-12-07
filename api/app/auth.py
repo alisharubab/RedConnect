@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import timedelta
+from datetime import UTC, datetime, timedelta
 from typing import Literal
 
 import bcrypt
@@ -11,7 +11,7 @@ from fastapi import Cookie, Depends, HTTPException, Response
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app import clock, models
+from app import models
 from app.config import get_settings
 from app.db import get_session
 
@@ -33,7 +33,7 @@ def verify_password(password: str, hashed: str) -> bool:
 
 
 def make_token(subject: str, kind: Literal["admin", "donor", "requester"], hours: int) -> str:
-    exp = clock.now() + timedelta(hours=hours)
+    exp = datetime.now(UTC) + timedelta(hours=hours)  # real time: jwt checks expiry against it, not the app (demo or test) clock
     return jwt.encode({"sub": subject, "kind": kind, "exp": exp}, get_settings().secret_key, algorithm=ALGO)
 
 
