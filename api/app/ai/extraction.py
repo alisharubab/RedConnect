@@ -174,16 +174,45 @@ _FOLLOW_UPS = {
         "ur": "کتنے بیگ چاہئیں؟",
     },
 }
-_PRIORITY: list[MissingKey] = ["blood_group", "hospital", "units"]
+_PRIORITY: list[MissingKey] = ["blood_group", "hospital", "units", "needed_by"]
+
+_ITEMS = {
+    "blood_group": {
+        "en": "blood group (for example O+, A-, or Any)",
+        "roman_ur": "blood group (jaise O+, A-, ya Any)",
+        "ur": "بلڈ گروپ (مثلاً O+، A- یا Any)",
+    },
+    "hospital": {"en": "hospital name", "roman_ur": "hospital ka naam", "ur": "ہسپتال کا نام"},
+    "units": {"en": "number of bags", "roman_ur": "kitne bag chahiye", "ur": "بیگ کی تعداد"},
+    "needed_by": {
+        "en": "date and time it is needed by (for example tonight 9 pm, or tomorrow 10 am)",
+        "roman_ur": "kab tak chahiye, tareekh aur waqt (jaise aaj raat 9 baje)",
+        "ur": "کب تک چاہیے، تاریخ اور وقت (مثلاً آج رات 9 بجے)",
+    },
+}
+_STILL_NEEDED = {
+    "en": "Still needed for the blood request: {items}. Reply with them in one message, for example: 2 bags, tonight 9 pm.",
+    "roman_ur": "Blood request ke liye abhi chahiye: {items}. Ek message mein bhejein, jaise: 2 bags, aaj raat 9 baje.",
+    "ur": "خون کی درخواست کے لیے ابھی درکار ہے: {items}۔ ایک پیغام میں بھیجیں، مثلاً: 2 بیگ، آج رات 9 بجے۔",
+}
 
 
-def follow_up_for(missing: list[MissingKey], language: Language) -> str | None:
-    """One question, about the most important missing item (FR-204)."""
+_SKIP_HINT = {
+    "en": " Reply SKIP to continue without them.",
+    "roman_ur": " Chorna ho to SKIP likhein.",
+    "ur": " چھوڑنا ہو تو SKIP لکھیں۔",
+}
+
+
+def follow_up_for(missing: list[MissingKey], language: Language, skip_hint: bool = True) -> str | None:
+    """One message that lists everything still missing, by name (FR-204)."""
     lang = "ur" if language == "ur" else "roman_ur" if language == "roman_ur" else "en"
-    for key in _PRIORITY:
-        if key in missing:
-            return _FOLLOW_UPS[key][lang]
-    return None
+    items = [_ITEMS[k][lang] for k in _PRIORITY if k in missing]
+    if not items:
+        return None
+    text = _STILL_NEEDED[lang].format(items="; ".join(items))
+    optional_only = "blood_group" not in missing and "hospital" not in missing
+    return text + (_SKIP_HINT[lang] if skip_hint and optional_only else "")
 
 
 # ------------------------------------------------------------------ the rules extractor
@@ -264,7 +293,7 @@ def extract_with_rules(text: str, now: datetime, index: HospitalIndex, rules: Ru
 
 
 _ANY_GROUP = re.compile(r"blood\s*group(?:\s*required)?\s*[:\-]\s*(any(?:\s*group)?|koi\s*bhi(?:\s*group)?)\b|\bany\s+blood\s+group\b", re.I)
-_BAGS_LABEL = re.compile(r"\b(?:bags?|units?|quantity)\s*[:\-]\s*(\d{1,2})\b", re.I)
+_BAGS_LABEL = re.compile(r"\b(?:bags?|units?|quantity)(?:\s+(?:required|needed))?\s*[:\-]\s*(\d{1,2})\b", re.I)
 
 
 def apply_any_group(ex: Extraction, text: str) -> None:
@@ -301,10 +330,9 @@ def finalize(ex: Extraction, rules: Rules | None = None) -> None:
     if ex.hospital_text.value is None:
         missing.append("hospital")
     if ex.units.value is None:
-        if "blood_group" in missing or "hospital" in missing:
-            missing.append("units")  # ask about the others first; the count is assumed after the follow-ups
-        else:
-            ex.units = Extracted(value=1, source=None, assumed=True)
+        missing.append("units")  # asked; if it stays unanswered, apply_assumptions uses 1 and flags it
+    if ex.needed_by.value is None:
+        missing.append("needed_by")  # asked; if it stays unanswered the request is treated as needed soon
     ex.missing = missing
 
 
@@ -312,8 +340,7 @@ def apply_assumptions(ex: Extraction) -> None:
     """After the follow-ups are used up: proceed with flagged assumptions (FR-204)."""
     if ex.units.value is None:
         ex.units = Extracted(value=1, source=None, assumed=True)
-        if "units" in ex.missing:
-            ex.missing.remove("units")
+    ex.missing = [m for m in ex.missing if m not in ("units", "needed_by")]
 
 
 # ------------------------------------------------------------------ the pipeline (LLM first, rules as safety net)
