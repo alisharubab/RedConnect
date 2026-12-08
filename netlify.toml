@@ -1,0 +1,10 @@
+# The Next.js app lives in web/. Without this file Netlify builds from the repo root,
+# finds no package.json and publishes nothing, which shows "Page not found".
+[build]
+  base = "web"
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Set API_INTERNAL_URL in Netlify > Site configuration > Environment variables
+  # to the public URL of the FastAPI server (for example https://redconnect-api.onrender.com).
