@@ -15,6 +15,9 @@ from app.privacy import normalize_phone
 _LABELS = {
     "patient name": "name", "name": "name", "age": "age",
     "case": "condition", "condition": "condition", "diagnosis": "condition", "disease": "condition",
+    "attendent contact": "contact", "attendent phone": "contact", "attendant mobile": "contact", "attendant no": "contact",
+    "bags required": "_skip", "bags needed": "_skip", "bags": "_skip", "units": "_skip", "quantity": "_skip",
+    "needed by": "_skip", "required by": "_skip", "date and time": "_skip", "time": "_skip", "date": "_skip",
     "attendant contact": "contact", "attendant phone": "contact", "attendant number": "contact", "contact": "contact",
     "blood group required": "_skip", "blood group": "_skip", "blood": "_skip", "hospital": "_skip",
 }
