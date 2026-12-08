@@ -60,9 +60,34 @@ def sender_language(text: str, conv: models.Conversation) -> str:
 async def _reply(session: AsyncSession, phone: str, lang: str, key: str, buttons: list[tuple[str, str]] | None = None,
                  kind: str | None = None, *, force: bool = False, **vars: object) -> None:
     text = msg(key, lang, **vars)
+    if key.startswith("join_") and key not in _UNTAGGED:
+        text = msg("tag_donor", lang) + text  # say which flow this question belongs to
+    elif key in _REQUEST_KEYS:
+        text = msg("tag_request", lang) + text
     out = Outbound(kind=kind or ("buttons" if buttons else "text"), text=text, buttons=notify.buttons(*(buttons or [])),
                    purpose=f"reply:{key}")
     await notify.send(session, phone, out, force=force)
+
+
+_UNTAGGED = {"join_done", "join_exists", "join_group_unknown", "join_group_skip", "join_bad"}
+_REQUEST_KEYS = {"understood", "fix_prompt", "ambiguous_hospital", "request_open"}
+
+
+def _agent_role(phone: str) -> str | None:
+    """On the WhatsApp Agents test channel each chat plays one fixed person. None on every other channel."""
+    s = get_settings()
+    if s.channel != "agent":
+        return None
+    if phone == normalize_phone(s.wa_agent_donor_phone):
+        return "donor"
+    if phone == normalize_phone(s.wa_agent_requester_phone):
+        return "receiver"
+    return None
+
+
+async def _help(session: AsyncSession, phone: str, lang: str) -> None:
+    role = _agent_role(phone)
+    await _reply(session, phone, lang, f"help_{role}" if role else "help")
 
 
 async def _free_text(session: AsyncSession, phone: str, text: str) -> None:
@@ -160,7 +185,7 @@ async def handle_inbound(session: AsyncSession, inb: Inbound, channel: str = "wh
         await _status(session, phone, lang)
         return True
     if not text or _GREETING.match(text):
-        await _reply(session, phone, lang, "help")
+        await _help(session, phone, lang)
         return True
     await _new_request(session, conv, phone, lang, text, channel)
     return True
@@ -255,6 +280,8 @@ async def _new_request(session: AsyncSession, conv: models.Conversation, phone: 
     if intent != "new_request":
         await _reply(session, phone, lang, "help")
         return
+    if _agent_role(phone) == "donor":
+        await _reply(session, phone, lang, "role_note_donor")
     await _after_understanding(session, conv, phone, lang, u)
 
 
@@ -278,9 +305,9 @@ async def _after_understanding(session: AsyncSession, conv: models.Conversation,
         _set_state(conv, "awaiting_follow_up", draft_id=u.draft_id)
         await _reply(session, phone, lang, "ambiguous_hospital", options=options)
         return
-    if u.blocking or not u.can_confirm:
+    if u.blocking or not u.can_confirm or u.follow_up:
         _set_state(conv, "awaiting_follow_up", draft_id=u.draft_id)
-        await _free_text(session, phone, u.follow_up or msg("fix_prompt", lang))
+        await _free_text(session, phone, msg("tag_request", lang) + (u.follow_up or msg("fix_prompt", lang)))
         return
     when = notify.when_phrase(datetime.fromisoformat(ex.needed_by.value) if ex.needed_by.value else None, lang)
     _set_state(conv, "awaiting_confirmation", draft_id=u.draft_id)
