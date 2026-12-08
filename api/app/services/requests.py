@@ -76,10 +76,13 @@ async def _run_extraction(text: str, request_id: str | None = None) -> tuple[ext
     return await ext.extract(text, clock.now(), get_index(), get_llm(), get_rules(), request_id=request_id)
 
 
-def _use_language(ex: ext.Extraction, language: str) -> None:
+def _use_language(ex: ext.Extraction, language: str, channel: str = "web") -> None:
     """English unless the sender chose another language. The text is still understood in any of them; only our replies follow this."""
     ex.language = language if language in ("en", "ur", "roman_ur") else "en"  # type: ignore[assignment]
-    ex.follow_up_question = ext.follow_up_for(ex.missing, ex.language)
+    ex.follow_up_question = ext.follow_up_for(ex.missing, ex.language, skip_hint=channel != "web")
+
+
+_SKIP_WORDS = {"skip", "no", "nahi", "continue", "chor do", "chordo"}
 
 
 async def create_draft(
@@ -90,7 +93,7 @@ async def create_draft(
     if contact_phone and phone is None:
         raise DraftError("bad_phone", "That does not look like a Pakistani mobile number.")
     ex, fallback = await _run_extraction(text)
-    _use_language(ex, language)
+    _use_language(ex, language, channel)
     draft = models.Draft(contact_phone=phone, channel=channel, texts=[text], follow_ups_asked=0)
     if ex.follow_up_question:
         draft.follow_ups_asked = 1
@@ -105,10 +108,14 @@ async def answer_draft(session: AsyncSession, draft_id: str, text: str) -> Under
     if draft is None or draft.confirmed_request_id:
         raise DraftError("draft_not_found", "This request draft is no longer open.")
     rules = get_rules()
-    draft.texts = [*draft.texts, text]
+    skip = text.strip().lower() in _SKIP_WORDS
+    if not skip:
+        draft.texts = [*draft.texts, text]
     ex, fallback = await _run_extraction("\n".join(draft.texts))
-    _use_language(ex, (draft.extraction or {}).get("language", "en"))  # the language chosen at the start stays
-    if ex.follow_up_question and draft.follow_ups_asked < rules.extraction.max_follow_ups:
+    _use_language(ex, (draft.extraction or {}).get("language", "en"), draft.channel)  # the language chosen at the start stays
+    if skip:
+        draft.follow_ups_asked = rules.extraction.max_follow_ups  # the person chose to continue with what they gave
+    elif ex.follow_up_question and draft.follow_ups_asked < rules.extraction.max_follow_ups:
         draft.follow_ups_asked += 1
     draft.extraction, draft.used_fallback = ex.model_dump(mode="json"), fallback
     await session.flush()
