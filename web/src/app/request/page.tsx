@@ -194,7 +194,7 @@ export default function RequestPage() {
             </div>
           )}
 
-          {u.follow_up && !canConfirm && (
+          {u.follow_up && (
             <form
               className="rounded-panel border border-line bg-surface p-4"
               onSubmit={(e) => {
