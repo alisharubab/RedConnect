@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from app.ai.extraction import Extraction, extract_with_rules
+from app.ai.extraction import Extraction, apply_assumptions, extract_with_rules
 from app.config import Rules, get_rules
 from app.hospitals.index import HospitalIndex
 
@@ -75,7 +75,9 @@ def evaluate(cases: list[dict[str, Any]], index: HospitalIndex, rules: Rules | N
             got = _hospital_id(ex, index)
             _score(rep, "hospital", got == e["hospital"], c, got, e["hospital"])
         if "units" in e:
-            _score(rep, "units", ex.units.value == e["units"], c, ex.units.value, e["units"])
+            final = ex.model_copy(deep=True)
+            apply_assumptions(final)  # an unstated count is asked once, then assumed 1 and flagged
+            _score(rep, "units", final.units.value == e["units"], c, final.units.value, e["units"])
         if "urgency" in e:
             _score(rep, "urgency", ex.urgency == e["urgency"], c, ex.urgency, e["urgency"])
         if "component" in e:
@@ -88,11 +90,10 @@ def evaluate(cases: list[dict[str, Any]], index: HospitalIndex, rules: Rules | N
             if ok and "needed_by_hour" in e:
                 ok = got_dt.hour == e["needed_by_hour"]
             _score(rep, "needed_by", ok, c, got_dt.isoformat() if got_dt else None, (e["needed_by_date"], e.get("needed_by_hour")))
-        if e.get("asks") is not None or ex.follow_up_question is not None:
+        blocking = [k for k in ("blood_group", "hospital") if k in ex.missing]  # bags and time are asked too, but never block
+        if e.get("asks") is not None or blocking:
             want = e.get("asks")
-            first = ex.missing[0] if ex.missing else None
-            # the follow-up is about the most important missing item (blood group, then hospital, then units)
-            got = next((k for k in ("blood_group", "hospital", "units") if k in ex.missing), first)
+            got = blocking[0] if blocking else None
             _score(rep, "follow_up", got == want, c, got, want)
     return rep
 
