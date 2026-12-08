@@ -53,7 +53,10 @@ def test_conflicting_blood_groups_are_not_resolved_by_guessing():
 
 def test_units_assumed_when_group_and_hospital_known():
     ex = rules_extract("PIMS mein A+ blood chahiye")
-    assert ex.units.value == 1 and ex.units.assumed and ex.follow_up_question is None
+    assert ex.units.value is None and {"units", "needed_by"} <= set(ex.missing)  # asked first, by name
+    assert "bag" in ex.follow_up_question
+    ext.apply_assumptions(ex)  # after the questions are used up
+    assert ex.units.value == 1 and ex.units.assumed and ex.missing == []
 
 
 def test_units_stay_empty_while_other_items_are_missing():
@@ -68,9 +71,9 @@ def test_follow_up_is_in_the_senders_language_and_one_question():
     ro = rules_extract("blood chahiye PIMS").follow_up_question
     ur = rules_extract("پمز میں خون چاہیے").follow_up_question
     en = rules_extract("Need blood at PIMS urgently").follow_up_question
-    assert "Kaunsa" in ro and ro.count("?") == 1
+    assert "blood group" in ro and "Blood request" in ro and "SKIP" not in ro  # blood group is blocking, so no skip
     assert "بلڈ گروپ" in ur
-    assert en.startswith("Which blood group") and en.count("?") == 1
+    assert en.startswith("Still needed for the blood request:") and "blood group" in en and "number of bags" in en
 
 
 def test_source_phrases_are_exact_substrings():
@@ -88,6 +91,8 @@ def test_payment_mention_flagged():
 
 def test_unrealistic_numbers_do_not_become_units():
     ex = rules_extract("O+ blood PIMS, will pay 5000 for donor")
+    assert ex.units.value is None
+    ext.apply_assumptions(ex)
     assert ex.units.value == 1 and ex.units.assumed
 
 
