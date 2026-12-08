@@ -134,10 +134,21 @@ C: dict[str, dict[str, str]] = {
         "ur": "اب ریڈ کنیکٹ سے پیغام نہیں آئیں گے۔ دوبارہ شروع کرنے کے لیے JOIN لکھیں۔",
     },
     "help": {
-        "en": "Send the details in one message, like this:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nTo donate, send JOIN. To change language, send Roman Urdu or Urdu.",
-        "roman_ur": "Tamam tafseel ek message mein bhejein, is tarah:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nDonor banne ke liye JOIN likhein. English ke liye English likhein.",
-        "ur": "تمام تفصیل ایک پیغام میں اس طرح بھیجیں:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nڈونر بننے کے لیے JOIN لکھیں۔ انگریزی کے لیے English لکھیں۔",
+        "en": "Send the details in one message, like this:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+ (or Any)\nBags Required: 2\nNeeded By: tonight 9 pm\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nTo donate, send JOIN. To change language, send Roman Urdu or Urdu.",
+        "roman_ur": "Tamam tafseel ek message mein bhejein, is tarah:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+ (ya Any)\nBags Required: 2\nNeeded By: aaj raat 9 baje\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nDonor banne ke liye JOIN likhein. English ke liye English likhein.",
+        "ur": "تمام تفصیل ایک پیغام میں اس طرح بھیجیں:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+ (یا Any)\nBags Required: 2\nNeeded By: آج رات 9 بجے\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nڈونر بننے کے لیے JOIN لکھیں۔ زبان بدلنے کے لیے English لکھیں۔",
     },
+    "help_receiver": {
+        "en": "You are in the RECEIVER test chat. This chat is for asking for blood. Send the request in one message:\nName: Ambreen Ahmad\nAge: 60\nCase: ITP\nBlood Group Required: O+ (or Any)\nBags Required: 2\nNeeded By: tonight 9 pm\nHospital: Shifa International\nAttendant Contact: 0313 5037478\n\nDonor steps happen in the DONOR chat. To change language, send Roman Urdu or Urdu.",
+    },
+    "help_donor": {
+        "en": "You are in the DONOR test chat. This chat is for giving blood. Send JOIN to register as a donor (name, blood group, sex, date of birth, weight, last donation, location). When a request matches you, an offer arrives here: reply 1 to accept or 2 to decline. To ask for blood, use the RECEIVER chat. To change language, send Roman Urdu or Urdu.",
+    },
+    "role_note_donor": {
+        "en": "Note: this is the DONOR test chat, so this request is being created by the donor. Blood requests are normally sent from the RECEIVER chat.",
+    },
+    "tag_donor": {"en": "Donor registration: ", "roman_ur": "Donor registration: ", "ur": "ڈونر رجسٹریشن: "},
+    "tag_request": {"en": "Blood request: ", "roman_ur": "Blood request: ", "ur": "خون کی درخواست: "},
     "text_only": {
         "en": "We can only read text messages for now. Please type your request.",
         "roman_ur": "Abhi hum sirf likha hua paigham parh sakte hain. Barah e karam likh kar bhejein.",
