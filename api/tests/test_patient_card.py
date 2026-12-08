@@ -12,6 +12,8 @@ TEAM_MESSAGE = """Name: Ambreen Ahmad
 Age: 60
 Case: ITP
 Blood Group Required: O+
+Bags Required: 1
+Needed By: tonight 9 pm
 Hospital: PIMS
 Attendant Contact: 0313 5037478"""
 
@@ -79,7 +81,7 @@ async def test_web_donor_view_hides_the_card_until_accepted(c):  # noqa: F811
 async def test_blood_group_any_is_accepted_and_matches_every_group(c):  # noqa: F811
     from app.matching.compat import GROUPS, compatible_donors
 
-    await say(c, REQ, "Name: A B\nAge: 30\nCase: ITP\nBlood Group Required: Any\nHospital: PIMS")
+    await say(c, REQ, "Name: A B\nAge: 30\nCase: ITP\nBlood Group Required: Any\nBags Required: 1\nNeeded By: tonight 9 pm\nHospital: PIMS")
     reply = (await outs(c, REQ))[-1]["body"]
     assert any(b["id"].startswith("draft:confirm:") for b in reply.get("buttons", []))
     assert set(compatible_donors("Any")) == set(GROUPS)
@@ -115,3 +117,29 @@ async def test_donor_who_does_not_know_their_group_is_registered_but_never_match
     assert d is not None and d.blood_group == "Unknown"
     for g in ("O+", "A-", "AB+", "Any"):
         assert "Unknown" not in compatible_donors(g)
+
+
+async def test_missing_bags_and_time_are_asked_by_name_then_skippable(c):  # noqa: F811
+    await say(c, REQ, "Name: A B\nAge: 30\nCase: ITP\nBlood Group Required: O+\nHospital: PIMS")
+    ask = (await outs(c, REQ))[-1]["body"]["text"]
+    assert ask.startswith("Blood request:") and "number of bags" in ask and "date and time" in ask and "SKIP" in ask
+    await say(c, REQ, "2 bags, tonight 9 pm")
+    last = (await outs(c, REQ))[-1]["body"]
+    assert "2 bag(s)" in last["text"] and any(b["id"].startswith("draft:confirm:") for b in last.get("buttons", []))
+
+
+async def test_skip_continues_with_flagged_assumptions(c):  # noqa: F811
+    await say(c, REQ, "Name: A B\nAge: 30\nCase: ITP\nBlood Group Required: O+\nHospital: PIMS")
+    await say(c, REQ, "skip")
+    last = (await outs(c, REQ))[-1]["body"]
+    assert "1 bag(s)" in last["text"] and any(b["id"].startswith("draft:confirm:") for b in last.get("buttons", []))
+
+
+async def test_test_chats_say_which_role_they_are(c, monkeypatch):  # noqa: F811
+    from app import config
+
+    monkeypatch.setattr(config.get_settings(), "channel", "agent")
+    await say(c, REQ, "hi")
+    assert "RECEIVER test chat" in (await outs(c, REQ))[-1]["body"]["text"]
+    await say(c, DA, "hi")
+    assert "DONOR test chat" in (await outs(c, DA))[-1]["body"]["text"]
